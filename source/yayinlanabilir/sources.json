@@ -590,6 +590,19 @@
       "note": "Adrese dayali mahalle sinirlari GeoJSON olarak indirildi. Ilce atamasi normalize asamasinda ilce geometrisi ile yapilir."
     },
     {
+      "province": "Nevşehir",
+      "province_code": 50,
+      "source_name": "Manuel Kaynak",
+      "source_url": null,
+      "province_geometry": false,
+      "district_geometry": false,
+      "settlement_geometry": true,
+      "formats": ["KML"],
+      "publishable": true,
+      "local_manifests": [],
+      "note": "8 ilçe; 130 mahalle, 147 köy ve 1 OSB. Kaynak adları ve kullanıcı tarafından doğrulanan kimlikler kullanıldı. Ürgüp'te mülki idaredeki Bahçelievler, Esentepe ve Eski için ayrı kaynak poligonu bulunmuyor."
+    },
+    {
       "province": "Aksaray",
       "province_code": 68,
       "source_name": "Manuel Kaynak",

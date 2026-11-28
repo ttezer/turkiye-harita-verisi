@@ -1,6 +1,6 @@
 {
-  "source_count": 46,
-  "geometry_count": 29514,
+  "source_count": 47,
+  "geometry_count": 29792,
   "geometry_repair_count": 5,
   "geometry_repairs": [
     {
@@ -2670,6 +2670,26 @@
           "district_id": "TR-D-68-002",
           "district_name": "Aksaray",
           "osb_id": "TR-Y-68-002-OSB-SRC-487116"
+        }
+      ]
+    },
+    {
+      "province_id": "TR-P-50",
+      "province_name": "Nevşehir",
+      "source_name": "Manuel Kaynak",
+      "source_label": "Manuel Kaynak",
+      "format": "local_kml",
+      "source_feature_count": 278,
+      "matched_count": 278,
+      "unmatched": [],
+      "ambiguous": [],
+      "skipped": [],
+      "osb_areas": [
+        {
+          "raw_name": "Organize Sanayi Bölgesi",
+          "district_id": "TR-D-50-001",
+          "district_name": "Acıgöl",
+          "osb_id": "TR-Y-50-001-OSB-SRC-99978"
         }
       ]
     }
