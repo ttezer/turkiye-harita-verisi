@@ -61,7 +61,7 @@ kaynağı bulunan illerin ilçe kapsamını gösterir.
 | Adıyaman | 1/9 | %11,1 |
 | Afyonkarahisar | 18/18 | %100,0 |
 | Ağrı | 0/8 | %0,0 |
-| Aksaray | 0/8 | %0,0 |
+| Aksaray | 8/8 | %100,0 |
 | Amasya | 0/7 | %0,0 |
 | Ankara | 25/25 | %100,0 |
 | Antalya | 19/19 | %100,0 |
