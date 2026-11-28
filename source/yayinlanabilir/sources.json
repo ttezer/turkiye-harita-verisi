@@ -590,6 +590,19 @@
       "note": "Adrese dayali mahalle sinirlari GeoJSON olarak indirildi. Ilce atamasi normalize asamasinda ilce geometrisi ile yapilir."
     },
     {
+      "province": "Eskişehir",
+      "province_code": 26,
+      "source_name": "Manuel Kaynak",
+      "source_url": null,
+      "province_geometry": false,
+      "district_geometry": false,
+      "settlement_geometry": true,
+      "formats": ["KML"],
+      "publishable": true,
+      "local_manifests": [],
+      "note": "14 ilçe; 540 mahalle ve 2 OSB. Beş çok parçalı geometri kullanıcı tarafından doğrulandı."
+    },
+    {
       "province": "Osmaniye",
       "province_code": 80,
       "source_name": "Manuel Kaynak",

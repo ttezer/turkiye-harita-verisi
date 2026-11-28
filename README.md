@@ -88,7 +88,7 @@ kaynağı bulunan illerin ilçe kapsamını gösterir.
 | Elazığ | 0/11 | %0,0 |
 | Erzurum | 20/20 | %100,0 |
 | Erzincan | 0/9 | %0,0 |
-| Eskişehir | 0/14 | %0,0 |
+| Eskişehir | 14/14 | %100,0 |
 | Gaziantep | 9/9 | %100,0 |
 | Giresun | 0/16 | %0,0 |
 | Gümüşhane | 0/6 | %0,0 |
