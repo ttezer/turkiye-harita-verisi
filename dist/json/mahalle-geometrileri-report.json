@@ -1,6 +1,6 @@
 {
-  "source_count": 43,
-  "geometry_count": 28647,
+  "source_count": 44,
+  "geometry_count": 28939,
   "geometry_repair_count": 5,
   "geometry_repairs": [
     {
@@ -2604,6 +2604,26 @@
           "district_id": "TR-D-26-010",
           "district_name": "Odunpazarı",
           "osb_id": "TR-Y-26-010-OSB-SRC-30149"
+        }
+      ]
+    },
+    {
+      "province_id": "TR-P-70",
+      "province_name": "Karaman",
+      "source_name": "Manuel Kaynak",
+      "source_label": "Manuel Kaynak",
+      "format": "local_kml",
+      "source_feature_count": 292,
+      "matched_count": 292,
+      "unmatched": [],
+      "ambiguous": [],
+      "skipped": [],
+      "osb_areas": [
+        {
+          "raw_name": "Organize Sanayii Bölgesi",
+          "district_id": "TR-D-70-004",
+          "district_name": "Karaman",
+          "osb_id": "TR-Y-70-004-OSB-SRC-90216"
         }
       ]
     }

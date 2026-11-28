@@ -100,7 +100,7 @@ kaynağı bulunan illerin ilçe kapsamını gösterir.
 | İzmir | 30/30 | %100,0 |
 | Kahramanmaraş | 11/11 | %100,0 |
 | Karabük | 0/6 | %0,0 |
-| Karaman | 0/6 | %0,0 |
+| Karaman | 6/6 | %100,0 |
 | Kars | 0/8 | %0,0 |
 | Kastamonu | 0/20 | %0,0 |
 | Kayseri | 16/16 | %100,0 |

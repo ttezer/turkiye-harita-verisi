@@ -590,6 +590,19 @@
       "note": "Adrese dayali mahalle sinirlari GeoJSON olarak indirildi. Ilce atamasi normalize asamasinda ilce geometrisi ile yapilir."
     },
     {
+      "province": "Karaman",
+      "province_code": 70,
+      "source_name": "Manuel Kaynak",
+      "source_url": null,
+      "province_geometry": false,
+      "district_geometry": false,
+      "settlement_geometry": true,
+      "formats": ["KML"],
+      "publishable": true,
+      "local_manifests": [],
+      "note": "6 ilçe; 133 mahalle, 158 köy ve 1 OSB. Üç çok parçalı geometri doğrulandı; Yeşildere Toki Yunus Emre ayrı standart kimlikle korundu."
+    },
+    {
       "province": "Eskişehir",
       "province_code": 26,
       "source_name": "Manuel Kaynak",
