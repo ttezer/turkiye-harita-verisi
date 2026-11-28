@@ -1,6 +1,6 @@
 {
-  "source_count": 47,
-  "geometry_count": 29792,
+  "source_count": 48,
+  "geometry_count": 30062,
   "geometry_repair_count": 5,
   "geometry_repairs": [
     {
@@ -2692,6 +2692,19 @@
           "osb_id": "TR-Y-50-001-OSB-SRC-99978"
         }
       ]
+    },
+    {
+      "province_id": "TR-P-71",
+      "province_name": "Kırıkkale",
+      "source_name": "Manuel Kaynak",
+      "source_label": "Manuel Kaynak",
+      "format": "local_kml",
+      "source_feature_count": 270,
+      "matched_count": 270,
+      "unmatched": [],
+      "ambiguous": [],
+      "skipped": [],
+      "osb_areas": []
     }
   ]
 }

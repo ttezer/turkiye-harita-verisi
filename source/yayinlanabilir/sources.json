@@ -590,6 +590,19 @@
       "note": "Adrese dayali mahalle sinirlari GeoJSON olarak indirildi. Ilce atamasi normalize asamasinda ilce geometrisi ile yapilir."
     },
     {
+      "province": "Kırıkkale",
+      "province_code": 71,
+      "source_name": "Manuel Kaynak",
+      "source_url": null,
+      "province_geometry": false,
+      "district_geometry": false,
+      "settlement_geometry": true,
+      "formats": ["KML"],
+      "publishable": true,
+      "local_manifests": [],
+      "note": "9 ilçe; 85 mahalle ve 185 köy. Balışeyh İzzettinköy iki parçalı geometri doğrulandı. Delice'de mülki idaredeki Fevzi Çakmak, Gündüz ve Hürriyet için ayrı kaynak poligonu bulunmuyor."
+    },
+    {
       "province": "Nevşehir",
       "province_code": 50,
       "source_name": "Manuel Kaynak",

@@ -104,7 +104,7 @@ kaynağı bulunan illerin ilçe kapsamını gösterir.
 | Kars | 0/8 | %0,0 |
 | Kastamonu | 0/20 | %0,0 |
 | Kayseri | 16/16 | %100,0 |
-| Kırıkkale | 0/9 | %0,0 |
+| Kırıkkale | 9/9 | %100,0 |
 | Kırklareli | 8/8 | %100,0 |
 | Kırşehir | 7/7 | %100,0 |
 | Kilis | 0/4 | %0,0 |
