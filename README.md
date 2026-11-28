@@ -120,7 +120,7 @@ kaynağı bulunan illerin ilçe kapsamını gösterir.
 | Nevşehir | 0/8 | %0,0 |
 | Niğde | 0/6 | %0,0 |
 | Ordu | 19/19 | %100,0 |
-| Osmaniye | 0/7 | %0,0 |
+| Osmaniye | 7/7 | %100,0 |
 | Rize | 0/12 | %0,0 |
 | Sakarya | 16/16 | %100,0 |
 | Samsun | 0/17 | %0,0 |

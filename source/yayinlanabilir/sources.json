@@ -590,6 +590,19 @@
       "note": "Adrese dayali mahalle sinirlari GeoJSON olarak indirildi. Ilce atamasi normalize asamasinda ilce geometrisi ile yapilir."
     },
     {
+      "province": "Osmaniye",
+      "province_code": 80,
+      "source_name": "Manuel Kaynak",
+      "source_url": null,
+      "province_geometry": false,
+      "district_geometry": false,
+      "settlement_geometry": true,
+      "formats": ["KML"],
+      "publishable": true,
+      "local_manifests": [],
+      "note": "7 ilçe; 137 mahalle, 158 köy. Düziçi / Ellek ayrı standart kimlikle korundu. Böcekli Abacılar Mahallesi için açık kaynaklarda ayrı poligon tespit edilemedi."
+    },
+    {
       "province": "Kahramanmaraş",
       "province_code": 46,
       "source_name": "Manuel Kaynak",
