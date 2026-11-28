@@ -118,7 +118,7 @@ kaynağı bulunan illerin ilçe kapsamını gösterir.
 | Muğla | 13/13 | %100,0 |
 | Muş | 0/6 | %0,0 |
 | Nevşehir | 0/8 | %0,0 |
-| Niğde | 0/6 | %0,0 |
+| Niğde | 6/6 | %100,0 |
 | Ordu | 19/19 | %100,0 |
 | Osmaniye | 7/7 | %100,0 |
 | Rize | 0/12 | %0,0 |

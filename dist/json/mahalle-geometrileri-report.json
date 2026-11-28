@@ -1,6 +1,6 @@
 {
-  "source_count": 44,
-  "geometry_count": 28939,
+  "source_count": 45,
+  "geometry_count": 29179,
   "geometry_repair_count": 5,
   "geometry_repairs": [
     {
@@ -2624,6 +2624,26 @@
           "district_id": "TR-D-70-004",
           "district_name": "Karaman",
           "osb_id": "TR-Y-70-004-OSB-SRC-90216"
+        }
+      ]
+    },
+    {
+      "province_id": "TR-P-51",
+      "province_name": "Niğde",
+      "source_name": "Manuel Kaynak",
+      "source_label": "Manuel Kaynak",
+      "format": "local_kml",
+      "source_feature_count": 240,
+      "matched_count": 240,
+      "unmatched": [],
+      "ambiguous": [],
+      "skipped": [],
+      "osb_areas": [
+        {
+          "raw_name": "Organize Sanayi Bölgesi",
+          "district_id": "TR-D-51-002",
+          "district_name": "Bor",
+          "osb_id": "TR-Y-51-002-OSB-SRC-98720"
         }
       ]
     }
