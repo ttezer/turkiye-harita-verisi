@@ -136,7 +136,7 @@ kaynağı bulunan illerin ilçe kapsamını gösterir.
 | Uşak | 6/6 | %100,0 |
 | Van | 0/13 | %0,0 |
 | Yalova | 6/6 | %100,0 |
-| Yozgat | 0/14 | %0,0 |
+| Yozgat | 14/14 | %100,0 |
 | Zonguldak | 8/8 | %100,0 |
 
 ## Veri kaynakları ve kullanım koşulları

@@ -590,6 +590,19 @@
       "note": "Adrese dayali mahalle sinirlari GeoJSON olarak indirildi. Ilce atamasi normalize asamasinda ilce geometrisi ile yapilir."
     },
     {
+      "province": "Yozgat",
+      "province_code": 66,
+      "source_name": "Manuel Kaynak",
+      "source_url": null,
+      "province_geometry": false,
+      "district_geometry": false,
+      "settlement_geometry": true,
+      "formats": ["KML"],
+      "publishable": true,
+      "local_manifests": [],
+      "note": "14 ilçe; 242 mahalle ve 550 köy. Üç çok parçalı geometri doğrulandı. Mülki idaredeki Boğazlıyan Özler mahalle ve ikinci Çandır Eşrefpaşa mahalle kaydı için ayrı kaynak poligonu yoktur; Kadışehri Akçakale ve Sorgun Erkekli kaynak poligonları kullanıcı doğrulamasına göre mahalledir."
+    },
+    {
       "province": "Kırıkkale",
       "province_code": 71,
       "source_name": "Manuel Kaynak",
