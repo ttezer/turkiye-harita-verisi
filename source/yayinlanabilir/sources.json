@@ -841,7 +841,7 @@
       ],
       "publishable": true,
       "local_manifests": [],
-      "note": "8 ilçe; 64 mahalle ve 243 köy. Üç OSB alanı yerleşim geometrisi katmanına dahil edilmez."
+      "note": "8 ilçe; 64 mahalle, 243 köy ve resmi yerleşim toplamına dahil olmayan ayrı türde 3 OSB poligonu."
     }
   ],
   "partial_sources": []

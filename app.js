@@ -1702,6 +1702,7 @@ function getFormatAvailability() {
 
 async function render() {
   const requestId = ++renderRequestId;
+  let dataReady = true;
   try {
     await ensureLevelGeometry(state.level);
     if (state.level === 'mahalle') {
@@ -1709,6 +1710,7 @@ async function render() {
     }
     await ensureActiveMahalleGeometries();
   } catch (error) {
+    dataReady = false;
     console.error('Harita verisi yüklenemedi', error);
     updateDataLoadStatus('error');
   }
@@ -1737,6 +1739,9 @@ async function render() {
   syncDownloadState();
   syncQualityIndicator(visibleFeatures);
   renderDetail();
+  if (dataReady) {
+    updateDataLoadStatus('ready');
+  }
 }
 
 function limitPreviewFeatures(features) {
@@ -2130,6 +2135,7 @@ function renderMap(features) {
     const item = getActiveMetadataMap().get(id);
     const path = document.createElementNS('http://www.w3.org/2000/svg', 'path');
     path.setAttribute('class', getFeatureClass(id, matchedIds));
+    if (item?.type === 'osb') path.classList.add('is-osb');
     path.setAttribute('fill-rule', 'evenodd');
     path.setAttribute('d', projection.path(feature));
     path.dataset.id = id;
@@ -2412,8 +2418,12 @@ function applyPreviewTheme() {
 
 function applyPreviewFeatureStyle(path, item) {
   const theme = getCurrentVisualTheme();
-  const fill = resolveFeatureFill(item, theme);
-  const regionStroke = state.level === 'region' ? 'transparent' : (theme.stroke || '');
+  const fill = item?.type === 'osb' && !['svg', 'png'].includes(state.format)
+    ? '#ffd28a'
+    : resolveFeatureFill(item, theme);
+  const regionStroke = state.level === 'region'
+    ? 'transparent'
+    : item?.type === 'osb' ? '#a85d00' : (theme.stroke || '');
   const regionStrokeWidth = state.level === 'region' ? '0' : (theme.strokeWidth || '');
   path.style.setProperty('--feature-fill', fill || '');
   path.style.setProperty('--feature-stroke', regionStroke);
@@ -2645,6 +2655,7 @@ function getStyleLabel(style) {
 
 function getLevelLabel(level, type) {
   if (level === 'yerlesim') {
+    if (type === 'osb') return 'OSB';
     return type === 'koy' ? 'Köy' : 'Mahalle';
   }
 
