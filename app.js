@@ -169,7 +169,7 @@ async function loadDatasets() {
     ['./dist/geojson/regions.geojson', 'Bölge geometrisi'],
   ];
   const optionalRequests = [
-    ['./source/reference/quality-overrides.json', 'Kalite notlari'],
+    ['./source/reference/quality-overrides.json?v=2026-11-29', 'Kalite notlari'],
     ['./dist/json/mahalle-geometrileri-report.json', 'Geometri raporu'],
     ['./dist/json/mahalle-geometrileri-coverage.json', 'Geometri kapsam listesi'],
   ];
@@ -2539,12 +2539,16 @@ function renderDetailEmpty(message) {
 
 function buildProjection(featureCollection, viewport = defaultExportViewport) {
   const { width, height, padding } = viewport;
+  const d3FeatureCollection = {
+    ...featureCollection,
+    features: (featureCollection.features || []).map(orientFeatureForD3),
+  };
   const projection = window.d3.geoMercator().fitExtent(
     [
       [padding, padding],
       [width - padding, height - padding],
     ],
-    featureCollection,
+    d3FeatureCollection,
   );
   const pathDigits = state.level === 'mahalle'
     ? 2
@@ -2556,7 +2560,42 @@ function buildProjection(featureCollection, viewport = defaultExportViewport) {
   return {
     projection,
     path(feature) {
-      return path(feature) || '';
+      return path(orientFeatureForD3(feature)) || '';
+    },
+  };
+}
+
+function orientFeatureForD3(feature) {
+  if (!feature?.geometry) {
+    return feature;
+  }
+
+  const geometry = feature.geometry;
+  const polygons = geometry.type === 'Polygon'
+    ? [geometry.coordinates]
+    : geometry.type === 'MultiPolygon'
+      ? geometry.coordinates
+      : null;
+
+  if (!polygons) {
+    return feature;
+  }
+
+  const coordinates = polygons.map((polygon) => polygon.map((ring, ringIndex) => {
+    const signedArea = ring.reduce((sum, point, index) => {
+      const next = ring[(index + 1) % ring.length];
+      return sum + (point[0] * next[1]) - (next[0] * point[1]);
+    }, 0);
+    const shouldBePositive = ringIndex > 0;
+    const needsReverse = shouldBePositive ? signedArea < 0 : signedArea > 0;
+    return needsReverse ? [...ring].reverse() : ring;
+  }));
+
+  return {
+    ...feature,
+    geometry: {
+      ...geometry,
+      coordinates: geometry.type === 'Polygon' ? coordinates[0] : coordinates,
     },
   };
 }
