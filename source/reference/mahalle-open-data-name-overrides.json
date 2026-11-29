@@ -3809,281 +3809,6 @@
     "note": "YENİ -> Yenimahalle"
   },
   {
-    "province_id": "TR-P-61",
-    "district_id": "TR-D-61-004",
-    "raw_key": "besikdag",
-    "action": "include",
-    "id": "TR-Y-61-004-M-SRC-BESIKDAG",
-    "name": "Beşi̇kdağ",
-    "note": "source_only: e-icisleri'nde karsiligi yok"
-  },
-  {
-    "province_id": "TR-P-61",
-    "district_id": "TR-D-61-011",
-    "raw_key": "kamisli",
-    "action": "include",
-    "id": "TR-Y-61-011-M-SRC-KAMISLI",
-    "name": "Kamişli",
-    "note": "source_only: e-icisleri'nde karsiligi yok"
-  },
-  {
-    "province_id": "TR-P-61",
-    "district_id": "TR-D-61-011",
-    "raw_key": "orta",
-    "settlement_id": "TR-Y-61-011-M-0050",
-    "note": "ORTA -> Ortaköy"
-  },
-  {
-    "province_id": "TR-P-61",
-    "district_id": "TR-D-61-004",
-    "raw_key": "dolanli",
-    "action": "include",
-    "id": "TR-Y-61-004-M-SRC-DOLANLI",
-    "name": "Dolanli",
-    "note": "source_only: e-icisleri'nde karsiligi yok"
-  },
-  {
-    "province_id": "TR-P-61",
-    "district_id": "TR-D-61-008",
-    "raw_key": "yeni",
-    "settlement_id": "TR-Y-61-008-M-0021",
-    "note": "YENİ -> Yenimahalle"
-  },
-  {
-    "province_id": "TR-P-61",
-    "district_id": "TR-D-61-005",
-    "raw_key": "demirci",
-    "action": "include",
-    "id": "TR-Y-61-005-M-SRC-DEMIRCI",
-    "name": "Demi̇rci̇",
-    "note": "source_only: e-icisleri'nde karsiligi yok"
-  },
-  {
-    "province_id": "TR-P-61",
-    "district_id": "TR-D-61-012",
-    "raw_key": "onur",
-    "action": "include",
-    "id": "TR-Y-61-012-M-SRC-ONUR",
-    "name": "Onur",
-    "note": "source_only: e-icisleri'nde karsiligi yok"
-  },
-  {
-    "province_id": "TR-P-61",
-    "district_id": "TR-D-61-012",
-    "raw_key": "yirca",
-    "action": "include",
-    "id": "TR-Y-61-012-M-SRC-YIRCA",
-    "name": "Yirca",
-    "note": "source_only: e-icisleri'nde karsiligi yok"
-  },
-  {
-    "province_id": "TR-P-61",
-    "district_id": "TR-D-61-007",
-    "raw_key": "ulucami",
-    "action": "include",
-    "id": "TR-Y-61-007-M-SRC-ULUCAMI",
-    "name": "Ulucami̇",
-    "note": "source_only: e-icisleri'nde karsiligi yok"
-  },
-  {
-    "province_id": "TR-P-61",
-    "district_id": "TR-D-61-010",
-    "raw_key": "yazioba",
-    "action": "include",
-    "id": "TR-Y-61-010-M-SRC-YAZIOBA",
-    "name": "Yazioba",
-    "note": "source_only: e-icisleri'nde karsiligi yok"
-  },
-  {
-    "province_id": "TR-P-61",
-    "district_id": "TR-D-61-005",
-    "raw_key": "merkez",
-    "action": "include",
-    "id": "TR-Y-61-005-M-SRC-MERKEZ",
-    "name": "Merkez",
-    "note": "source_only: e-icisleri'nde karsiligi yok"
-  },
-  {
-    "province_id": "TR-P-61",
-    "district_id": "TR-D-61-018",
-    "raw_key": "maden",
-    "settlement_id": "TR-Y-61-018-M-0013",
-    "note": "MADEN -> Madenköy"
-  },
-  {
-    "province_id": "TR-P-61",
-    "district_id": "TR-D-61-001",
-    "raw_key": "yeni",
-    "action": "include",
-    "id": "TR-Y-61-001-M-SRC-YENI",
-    "name": "Yeni̇",
-    "note": "source_only: e-icisleri'nde karsiligi yok"
-  },
-  {
-    "province_id": "TR-P-61",
-    "district_id": "TR-D-61-005",
-    "raw_key": "yavuz",
-    "settlement_id": "TR-Y-61-005-M-0021",
-    "note": "YAVUZ -> Yavuzköy"
-  },
-  {
-    "province_id": "TR-P-61",
-    "district_id": "TR-D-61-016",
-    "raw_key": "buyuk",
-    "settlement_id": "TR-Y-61-016-M-0002",
-    "note": "BÜYÜK -> Büyükmahalle"
-  },
-  {
-    "province_id": "TR-P-61",
-    "district_id": "TR-D-61-012",
-    "raw_key": "kiraz",
-    "settlement_id": "TR-Y-61-012-M-0038",
-    "note": "KİRAZ -> Kirazköy"
-  },
-  {
-    "province_id": "TR-P-61",
-    "district_id": "TR-D-61-005",
-    "raw_key": "kucukdere",
-    "action": "include",
-    "id": "TR-Y-61-005-M-SRC-KUCUKDERE",
-    "name": "Küçükdere",
-    "note": "source_only: e-icisleri'nde karsiligi yok"
-  },
-  {
-    "province_id": "TR-P-61",
-    "district_id": "TR-D-61-017",
-    "raw_key": "vardalli",
-    "action": "include",
-    "id": "TR-Y-61-017-M-SRC-VARDALLI",
-    "name": "Vardalli",
-    "note": "source_only: e-icisleri'nde karsiligi yok"
-  },
-  {
-    "province_id": "TR-P-61",
-    "district_id": "TR-D-61-001",
-    "raw_key": "orta",
-    "action": "include",
-    "id": "TR-Y-61-001-M-SRC-ORTA",
-    "name": "Orta",
-    "note": "source_only: e-icisleri'nde karsiligi yok"
-  },
-  {
-    "province_id": "TR-P-61",
-    "district_id": "TR-D-61-014",
-    "raw_key": "orta",
-    "action": "include",
-    "id": "TR-Y-61-014-M-SRC-ORTA",
-    "name": "Orta",
-    "note": "source_only: e-icisleri'nde karsiligi yok"
-  },
-  {
-    "province_id": "TR-P-61",
-    "district_id": "TR-D-61-011",
-    "raw_key": "cayirbagiorta",
-    "action": "include",
-    "id": "TR-Y-61-011-M-SRC-CAYIRBAGIORTA",
-    "name": "Çayirbaği orta",
-    "note": "source_only: e-icisleri'nde karsiligi yok"
-  },
-  {
-    "province_id": "TR-P-61",
-    "district_id": "TR-D-61-008",
-    "raw_key": "buyuk",
-    "settlement_id": "TR-Y-61-008-M-0003",
-    "note": "BÜYÜK -> Büyükmahalle"
-  },
-  {
-    "province_id": "TR-P-61",
-    "district_id": "TR-D-61-011",
-    "raw_key": "yerlice",
-    "action": "include",
-    "id": "TR-Y-61-011-M-SRC-YERLICE",
-    "name": "Yerli̇ce",
-    "note": "source_only: e-icisleri'nde karsiligi yok"
-  },
-  {
-    "province_id": "TR-P-61",
-    "district_id": "TR-D-61-012",
-    "raw_key": "yenikoy",
-    "settlement_id": "TR-Y-61-012-M-0067",
-    "note": "YENİKÖY -> Yenimahalle"
-  },
-  {
-    "province_id": "TR-P-61",
-    "district_id": "TR-D-61-009",
-    "raw_key": "yeni",
-    "action": "include",
-    "id": "TR-Y-61-009-M-SRC-YENI",
-    "name": "Yeni̇",
-    "note": "source_only: e-icisleri'nde karsiligi yok"
-  },
-  {
-    "province_id": "TR-P-61",
-    "district_id": "TR-D-61-016",
-    "raw_key": "orta",
-    "settlement_id": "TR-Y-61-016-M-0017",
-    "note": "ORTA -> Ortamahalle"
-  },
-  {
-    "province_id": "TR-P-61",
-    "district_id": "TR-D-61-016",
-    "raw_key": "yeni",
-    "settlement_id": "TR-Y-61-016-M-0022",
-    "note": "YENİ -> Yenimahalle"
-  },
-  {
-    "province_id": "TR-P-61",
-    "district_id": "TR-D-61-001",
-    "raw_key": "serpilkoy",
-    "action": "include",
-    "id": "TR-Y-61-001-M-SRC-SERPILKOY",
-    "name": "Serpi̇lköy",
-    "note": "source_only: e-icisleri'nde karsiligi yok"
-  },
-  {
-    "province_id": "TR-P-61",
-    "district_id": "TR-D-61-012",
-    "raw_key": "yeni",
-    "settlement_id": "TR-Y-61-012-M-0067",
-    "note": "YENİ -> Yenimahalle"
-  },
-  {
-    "province_id": "TR-P-61",
-    "district_id": "TR-D-61-003",
-    "raw_key": "yeni",
-    "action": "include",
-    "id": "TR-Y-61-003-M-SRC-YENI",
-    "name": "Yeni̇",
-    "note": "source_only: e-icisleri'nde karsiligi yok"
-  },
-  {
-    "province_id": "TR-P-61",
-    "district_id": "TR-D-61-007",
-    "raw_key": "bolumlu",
-    "action": "include",
-    "id": "TR-Y-61-007-M-SRC-BOLUMLU",
-    "name": "Bölümlü",
-    "note": "source_only: e-icisleri'nde karsiligi yok"
-  },
-  {
-    "province_id": "TR-P-61",
-    "district_id": "TR-D-61-003",
-    "raw_key": "senkaya",
-    "action": "include",
-    "id": "TR-Y-61-003-M-SRC-SENKAYA",
-    "name": "Şenkaya",
-    "note": "source_only: e-icisleri'nde karsiligi yok"
-  },
-  {
-    "province_id": "TR-P-61",
-    "district_id": "TR-D-61-004",
-    "raw_key": "anbarli",
-    "action": "include",
-    "id": "TR-Y-61-004-M-SRC-ANBARLI",
-    "name": "Anbarli",
-    "note": "source_only: e-icisleri'nde karsiligi yok"
-  },
-  {
     "province_id": "TR-P-42",
     "district_id": "TR-D-42-015",
     "raw_key": "emirhan",
@@ -4562,7 +4287,7 @@
     "raw_key": "cene",
     "action": "include",
     "id": "TR-Y-59-004-M-SRC-CENE",
-    "name": "\u00c7ene",
+    "name": "Çene",
     "note": "Hayrabolu'da dogru mahalle kaydi olarak source-only dahil edildi"
   },
   {
@@ -4571,7 +4296,7 @@
     "raw_key": "dugcali",
     "action": "include",
     "id": "TR-Y-59-004-M-SRC-DUGCALI",
-    "name": "Du\u011fcal\u0131",
+    "name": "Duğcalı",
     "note": "Hayrabolu'da dogru mahalle kaydi olarak source-only dahil edildi"
   },
   {
@@ -4580,7 +4305,7 @@
     "raw_key": "hacilli",
     "action": "include",
     "id": "TR-Y-59-004-M-SRC-HACILLI",
-    "name": "Hac\u0131ll\u0131",
+    "name": "Hacıllı",
     "note": "Hayrabolu'da dogru mahalle kaydi olarak source-only dahil edildi"
   },
   {
@@ -4589,7 +4314,7 @@
     "raw_key": "orey",
     "action": "include",
     "id": "TR-Y-59-004-M-SRC-OREY",
-    "name": "\u00d6rey",
+    "name": "Örey",
     "note": "Hayrabolu'da dogru mahalle kaydi olarak source-only dahil edildi"
   },
   {
@@ -4651,7 +4376,7 @@
     "raw_key": "kozyoruk",
     "action": "include",
     "id": "TR-Y-59-006-M-SRC-KOZYORUK",
-    "name": "KOZY\u00d6R\u00dcK",
+    "name": "KOZYÖRÜK",
     "note": "Malkara'da dogru mahalle kaydi olarak source-only dahil edildi"
   },
   {
@@ -4660,7 +4385,7 @@
     "raw_key": "sarnic",
     "action": "include",
     "id": "TR-Y-59-006-M-SRC-SARNIC",
-    "name": "SARNI\u00c7",
+    "name": "SARNIÇ",
     "note": "Malkara'da dogru mahalle kaydi olarak source-only dahil edildi"
   },
   {
@@ -4678,7 +4403,7 @@
     "raw_key": "kazimdirikturan",
     "action": "include",
     "id": "TR-Y-59-008-M-SRC-KAZIMDIRIKTURAN",
-    "name": "KAZIM D\u0130R\u0130K-TURAN",
+    "name": "KAZIM DİRİK-TURAN",
     "note": "Muratli'da dogru mahalle kaydi olarak source-only dahil edildi"
   },
   {
@@ -4696,7 +4421,7 @@
     "raw_key": "dogrukaracamurat",
     "action": "include",
     "id": "TR-Y-59-010-M-SRC-DOGRUKARACAMURAT",
-    "name": "DO\u011eRUKARACAMURAT",
+    "name": "DOĞRUKARACAMURAT",
     "note": "Suleymanpasa'da dogru mahalle kaydi olarak source-only dahil edildi"
   },
   {
@@ -4705,7 +4430,7 @@
     "raw_key": "guvecli",
     "action": "include",
     "id": "TR-Y-59-010-M-SRC-GUVECLI",
-    "name": "G\u00dcVE\u00c7L\u0130",
+    "name": "GÜVEÇLİ",
     "note": "Suleymanpasa'da dogru mahalle kaydi olarak source-only dahil edildi"
   },
   {
@@ -4721,7 +4446,7 @@
     "raw_key": "askeribolge",
     "action": "include",
     "id": "TR-Y-34-008-M-SRC-ASKERIBOLGE",
-    "name": "ASKER\u0130 B\u00d6LGE",
+    "name": "ASKERİ BÖLGE",
     "note": "Basaksehir'de ozel alan source-only dahil edildi"
   },
   {
@@ -4779,7 +4504,7 @@
     "raw_key": "piripasa",
     "action": "include",
     "id": "TR-Y-34-013-M-SRC-PIRIPASA",
-    "name": "P\u0130R\u0130PA\u015eA",
+    "name": "PİRİPAŞA",
     "note": "Beyoglu'nda dogrudan source-only dahil edildi"
   },
   {
@@ -4821,7 +4546,7 @@
     "raw_key": "askeribolge",
     "action": "include",
     "id": "TR-Y-34-017-M-SRC-ASKERIBOLGE",
-    "name": "ASKER\u0130 B\u00d6LGE",
+    "name": "ASKERİ BÖLGE",
     "note": "Esenler'de ozel alan source-only dahil edildi"
   },
   {
@@ -4897,7 +4622,7 @@
     "raw_key": "kavaklihurriyet",
     "action": "include",
     "id": "TR-Y-34-031-M-SRC-KAVAKLIHURRIYET",
-    "name": "KAVAKLI H\u00dcRR\u0130YET",
+    "name": "KAVAKLI HÜRRİYET",
     "note": "Silivri kaydinda source-only dahil edildi"
   },
   {
@@ -4913,7 +4638,7 @@
     "raw_key": "salgamlidevletormani",
     "action": "include",
     "id": "TR-Y-34-032-M-SRC-SALGAMLIDEVLETORMANI",
-    "name": "\u015eALGAMLI DEVLET ORMANI",
+    "name": "ŞALGAMLI DEVLET ORMANI",
     "note": "Sultanbeyli'de ozel alan source-only dahil edildi"
   },
   {
@@ -4922,7 +4647,7 @@
     "raw_key": "teferructepeormani",
     "action": "include",
     "id": "TR-Y-34-032-M-SRC-TEFERRUCTEPEORMANI",
-    "name": "TEFERR\u00dc\u00c7 TEPE ORMANI",
+    "name": "TEFERRÜÇ TEPE ORMANI",
     "note": "Sultanbeyli'de ozel alan source-only dahil edildi"
   },
   {
@@ -5535,8 +5260,7 @@
     "id": "TR-Y-09-017-M-SRC-CAVDAR",
     "name": "Çavdar",
     "note": "Yenipazar / Çavdar source-only dahil edildi"
-  }
-  ,
+  },
   {
     "province_id": "TR-P-77",
     "district_id": "TR-D-77-001",
@@ -5640,13 +5364,6 @@
     "raw_key": "ovakent",
     "settlement_id": "TR-Y-35-025-M-0076",
     "name": "Ovakent"
-  },
-  {
-    "province_id": "TR-P-61",
-    "district_id": "TR-D-61-011",
-    "raw_key": "yesiltepe",
-    "settlement_id": "TR-Y-61-011-M-0063",
-    "name": "Yeşiltepe"
   },
   {
     "province_id": "TR-P-16",

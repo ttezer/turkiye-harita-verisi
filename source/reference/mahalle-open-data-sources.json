@@ -61,19 +61,4 @@
     "included_in_repo": false,
     "note": "Kamuya açık kent rehberi üzerinden derlenmiştir; doğruluk ve kullanım sorumluluğu kullanıcıya aittir."
   }
-  ,
-  {
-    "province_id": "TR-P-61",
-    "province_name": "Trabzon",
-    "source_name": "Trabzon BÃ¼yÃ¼kÅŸehir Belediyesi AÃ§Ä±k Veri PortalÄ± - Adrese DayalÄ± Mahalle SÄ±nÄ±rlarÄ±",
-    "source_label": "Kamuya aï¿½?k veri ve kent rehberi servisleri",
-    "source_url": "https://acikveri.trabzon.bel.tr/dataset/adrese-dayali-mahalle-sinirlari/resource/1957c719-5c32-4bf9-874d-e9769c2d0ef9",
-    "accessed_at": "2026-04-24",
-    "source_date": "2026-01-27",
-    "format": "GeoJSON",
-    "local_path": "source/yayinlanabilir/municipal/61-trabzon/mahalle/raw/trabzon-mahalle.geojson",
-    "included_in_repo": true,
-    "note": "Kaynakta ilce alani yer almiyor; mahalleler ilce sinirlari ile geometri kesistirmesi yapilarak eslenir."
-  }
 ]
-

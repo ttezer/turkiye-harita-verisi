@@ -574,20 +574,17 @@
     {
       "province": "Trabzon",
       "province_code": 61,
-      "source_name": "Trabzon Buyuksehir Belediyesi Acik Veri Portali",
-      "source_url": "https://acikveri.trabzon.bel.tr/",
-      "license": "Trabzon Acik Veri Portali kaynak lisansi kontrol edildi, yeniden yayim icin uygun kabul edildi",
+      "source_name": "Manuel Kaynak",
+      "source_url": null,
       "province_geometry": false,
       "district_geometry": false,
       "settlement_geometry": true,
       "formats": [
-        "GeoJSON"
+        "KML"
       ],
       "publishable": true,
-      "local_manifests": [
-        "source/yayinlanabilir/municipal/61-trabzon/mahalle/manifest.json"
-      ],
-      "note": "Adrese dayali mahalle sinirlari GeoJSON olarak indirildi. Ilce atamasi normalize asamasinda ilce geometrisi ile yapilir."
+      "local_manifests": [],
+      "note": "18 ilçe; 716 mahalle ve 2 OSB kaydı. Mahalle adları mülki idare kayıtlarıyla ilçe içinde birebir eşleştirilmiştir; OSB kayıtları mahalle katmanına dahil edilmez."
     },
     {
       "province": "Yozgat",
