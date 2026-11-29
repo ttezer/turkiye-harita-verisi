@@ -335,33 +335,6 @@
       "max_dist_deg": 0.111
     },
     {
-      "id": "TR-Y-61-011-M-0050",
-      "name": "Ortaköy",
-      "province_id": "TR-P-61",
-      "district_id": "TR-D-61-011",
-      "district_name": "Maçka",
-      "polygon_count": 2,
-      "max_dist_deg": 0.171
-    },
-    {
-      "id": "TR-Y-61-002-M-0042",
-      "name": "Yeniköy",
-      "province_id": "TR-P-61",
-      "district_id": "TR-D-61-002",
-      "district_name": "Araklı",
-      "polygon_count": 2,
-      "max_dist_deg": 0.122
-    },
-    {
-      "id": "TR-Y-61-012-M-0067",
-      "name": "Yenimahalle",
-      "province_id": "TR-P-61",
-      "district_id": "TR-D-61-012",
-      "district_name": "Of",
-      "polygon_count": 2,
-      "max_dist_deg": 0.148
-    },
-    {
       "id": "TR-Y-17-003-M-0003",
       "name": "Cumhuriyet",
       "province_id": "TR-P-17",
@@ -1599,9 +1572,9 @@
     {
       "province_id": "TR-P-61",
       "province_name": "Trabzon",
-      "source_name": "Trabzon BÃ¼yÃ¼kÅŸehir Belediyesi AÃ§Ä±k Veri PortalÄ± - Adrese DayalÄ± Mahalle SÄ±nÄ±rlarÄ±",
-      "source_label": "Açık Veri",
-      "format": "local_geojson",
+      "source_name": "Manuel Kaynak",
+      "source_label": "Manuel Kaynak",
+      "format": "KML",
       "source_feature_count": 716,
       "matched_count": 716,
       "unmatched": [],

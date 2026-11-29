@@ -169,7 +169,7 @@ async function loadDatasets() {
     ['./dist/geojson/regions.geojson', 'Bölge geometrisi'],
   ];
   const optionalRequests = [
-    ['./source/reference/quality-overrides.json?v=2026-11-29', 'Kalite notlari'],
+    ['./source/reference/quality-overrides.json?v=2026-11-29-review-2', 'Kalite notlari'],
     ['./dist/json/mahalle-geometrileri-report.json', 'Geometri raporu'],
     ['./dist/json/mahalle-geometrileri-coverage.json', 'Geometri kapsam listesi'],
   ];
@@ -361,7 +361,7 @@ function normalizeMahalleGeometryCoverage(payload) {
 
 function normalizeQualityNotes(payload) {
   const notes = Array.isArray(payload?.notes) ? payload.notes : Array.isArray(payload) ? payload : [];
-  return notes.map((note) => {
+  return notes.filter((note) => note.status !== 'resolved').map((note) => {
     const affectedIds = [];
     const settlementNames = [];
 

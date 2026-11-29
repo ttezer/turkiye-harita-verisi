@@ -196,9 +196,9 @@
       "settlement_id": "TR-Y-61-008-M-0011",
       "settlement_name": "Çayırbağı Zeliha",
       "issue": "unverified_geometry",
-      "status": "open",
+      "status": "resolved",
       "reviewed_at": "2026-11-29",
-      "note": "Yeni Manuel Kaynak poligonu Düzköy ilçe geometrisinin tamamında kalmıyor; poligon alanının yaklaşık %57,1'i ilçe geometrisiyle kesişiyor. İlçe eşleşmesi veya kaynak geometri manuel doğrulama bekliyor."
+      "note": "Kullanıcı kontrolünde Çayırbağı Zeliha poligonunda hata görülmedi. Düzköy ilçe poligonu mahalle geometrilerinin çoğuyla tam örtüşmediğinden önceki karşılaştırma Zeliha'ya özgü hata kanıtı sayılmadı; not kapatıldı."
     }
   ]
 }
