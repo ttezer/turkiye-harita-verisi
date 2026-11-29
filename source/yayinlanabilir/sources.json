@@ -1,6 +1,6 @@
 {
   "description": "Yayinlanabilir acik veri adaylari. Ham veri yerine kaynak ve karar manifesti tutulur.",
-  "last_reviewed": "2026-11-24",
+  "last_reviewed": "2026-11-29",
   "policy": {
     "publishable": "Acik veri portali/lisansli indirilebilir kaynak olarak teyit edilen veri.",
     "verification_only": "Goruntulenebilir veya teknik olarak erisilebilir ama yeniden yayim izni net olmayan kaynak.",
@@ -594,7 +594,9 @@
       "province_geometry": false,
       "district_geometry": false,
       "settlement_geometry": true,
-      "formats": ["KML"],
+      "formats": [
+        "KML"
+      ],
       "publishable": true,
       "local_manifests": [],
       "note": "14 ilçe; 242 mahalle ve 550 köy. Üç çok parçalı geometri doğrulandı. Mülki idaredeki Boğazlıyan Özler mahalle ve ikinci Çandır Eşrefpaşa mahalle kaydı için ayrı kaynak poligonu yoktur; Kadışehri Akçakale ve Sorgun Erkekli kaynak poligonları kullanıcı doğrulamasına göre mahalledir."
@@ -607,7 +609,9 @@
       "province_geometry": false,
       "district_geometry": false,
       "settlement_geometry": true,
-      "formats": ["KML"],
+      "formats": [
+        "KML"
+      ],
       "publishable": true,
       "local_manifests": [],
       "note": "9 ilçe; 85 mahalle ve 185 köy. Balışeyh İzzettinköy iki parçalı geometri doğrulandı. Delice'de mülki idaredeki Fevzi Çakmak, Gündüz ve Hürriyet için ayrı kaynak poligonu bulunmuyor."
@@ -620,7 +624,9 @@
       "province_geometry": false,
       "district_geometry": false,
       "settlement_geometry": true,
-      "formats": ["KML"],
+      "formats": [
+        "KML"
+      ],
       "publishable": true,
       "local_manifests": [],
       "note": "8 ilçe; 130 mahalle, 147 köy ve 1 OSB. Kaynak adları ve kullanıcı tarafından doğrulanan kimlikler kullanıldı. Ürgüp'te mülki idaredeki Bahçelievler, Esentepe ve Eski için ayrı kaynak poligonu bulunmuyor."
@@ -633,7 +639,9 @@
       "province_geometry": false,
       "district_geometry": false,
       "settlement_geometry": true,
-      "formats": ["KML"],
+      "formats": [
+        "KML"
+      ],
       "publishable": true,
       "local_manifests": [],
       "note": "8 ilçe; 159 mahalle, 174 köy ve 2 OSB. Aynı adlı mahalleler kaynak yerleşim adlarıyla ayrıldı. Hacımahmutuşağı için kullanıcı onayıyla ana poligon tutuldu; diğer üç çok parçalı geometri doğrulandı."
@@ -646,7 +654,9 @@
       "province_geometry": false,
       "district_geometry": false,
       "settlement_geometry": true,
-      "formats": ["KML"],
+      "formats": [
+        "KML"
+      ],
       "publishable": true,
       "local_manifests": [],
       "note": "6 ilçe; 108 mahalle, 131 köy ve 1 OSB. Kısaltılmış mülki idare adları kaynakta açık adlarla eşleştirildi; aynı adlı mahalleler kaynak yerleşim adlarıyla ayrıldı."
@@ -659,7 +669,9 @@
       "province_geometry": false,
       "district_geometry": false,
       "settlement_geometry": true,
-      "formats": ["KML"],
+      "formats": [
+        "KML"
+      ],
       "publishable": true,
       "local_manifests": [],
       "note": "6 ilçe; 133 mahalle, 158 köy ve 1 OSB. Üç çok parçalı geometri doğrulandı; Yeşildere Toki Yunus Emre ayrı standart kimlikle korundu."
@@ -672,7 +684,9 @@
       "province_geometry": false,
       "district_geometry": false,
       "settlement_geometry": true,
-      "formats": ["KML"],
+      "formats": [
+        "KML"
+      ],
       "publishable": true,
       "local_manifests": [],
       "note": "14 ilçe; 540 mahalle ve 2 OSB. Beş çok parçalı geometri kullanıcı tarafından doğrulandı."
@@ -685,7 +699,9 @@
       "province_geometry": false,
       "district_geometry": false,
       "settlement_geometry": true,
-      "formats": ["KML"],
+      "formats": [
+        "KML"
+      ],
       "publishable": true,
       "local_manifests": [],
       "note": "7 ilçe; 137 mahalle, 158 köy. Düziçi / Ellek ayrı standart kimlikle korundu. Böcekli Abacılar Mahallesi için açık kaynaklarda ayrı poligon tespit edilemedi."
@@ -698,7 +714,9 @@
       "province_geometry": false,
       "district_geometry": false,
       "settlement_geometry": true,
-      "formats": ["KML"],
+      "formats": [
+        "KML"
+      ],
       "publishable": true,
       "local_manifests": [],
       "note": "11 ilçe; 721 mahalle ve 3 OSB. Elbistan / Tepebaşı Gücük ayrı kaynak kaydı olarak korundu. Ekinözü / Anbar iki parçalı geometri olarak doğrulandı."
@@ -808,6 +826,22 @@
       ],
       "publishable": true,
       "note": "Kullanici onayi ile yayin adayi. Kaynak sayfada resmi is ve islemlerde kullanilmaz notu var; kalite uyarisi gosterilmeli."
+    },
+    {
+      "province": "Bilecik",
+      "province_code": 11,
+      "source_name": "Manuel Kaynak",
+      "source_url": null,
+      "license": "Kamu verisi",
+      "province_geometry": false,
+      "district_geometry": false,
+      "settlement_geometry": true,
+      "formats": [
+        "GeoJSON"
+      ],
+      "publishable": true,
+      "local_manifests": [],
+      "note": "8 ilçe; 64 mahalle ve 243 köy. Üç OSB alanı yerleşim geometrisi katmanına dahil edilmez."
     }
   ],
   "partial_sources": []

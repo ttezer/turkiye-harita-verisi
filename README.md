@@ -72,7 +72,7 @@ kaynağı bulunan illerin ilçe kapsamını gösterir.
 | Bartın | 0/4 | %0,0 |
 | Batman | 0/6 | %0,0 |
 | Bayburt | 0/3 | %0,0 |
-| Bilecik | 0/8 | %0,0 |
+| Bilecik | 8/8 | %100,0 |
 | Bingöl | 0/8 | %0,0 |
 | Bitlis | 0/7 | %0,0 |
 | Bolu | 9/9 | %100,0 |
