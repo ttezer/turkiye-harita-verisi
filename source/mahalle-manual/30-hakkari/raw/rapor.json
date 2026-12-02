@@ -1,0 +1,52 @@
+{
+  "status": "completed",
+  "source": "Açık Kaynak",
+  "provinceId": "TR-P-30",
+  "plateCode": "30",
+  "province": "Hakkari",
+  "retrievedAt": "2026-11-23T22:02:28.414Z",
+  "countyCount": 5,
+  "totalFeatures": 199,
+  "counties": [
+    {
+      "countyId": 1261,
+      "county": "Çukurca",
+      "featureCount": 19,
+      "geometryTypes": [
+        "Polygon"
+      ]
+    },
+    {
+      "countyId": 1377,
+      "county": "Hakkari",
+      "featureCount": 59,
+      "geometryTypes": [
+        "Polygon"
+      ]
+    },
+    {
+      "countyId": 1656,
+      "county": "Şemdinli",
+      "featureCount": 27,
+      "geometryTypes": [
+        "Polygon"
+      ]
+    },
+    {
+      "countyId": 1737,
+      "county": "Yüksekova",
+      "featureCount": 80,
+      "geometryTypes": [
+        "Polygon"
+      ]
+    },
+    {
+      "countyId": 2107,
+      "county": "Derecik",
+      "featureCount": 14,
+      "geometryTypes": [
+        "Polygon"
+      ]
+    }
+  ]
+}

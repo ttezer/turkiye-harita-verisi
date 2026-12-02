@@ -842,6 +842,25 @@
       "publishable": true,
       "local_manifests": [],
       "note": "8 ilçe; 64 mahalle, 243 köy ve resmi yerleşim toplamına dahil olmayan ayrı türde 3 OSB poligonu."
+    },
+    {
+      "province": "Hakkari",
+      "province_code": 30,
+      "source_name": "Açık Kaynak",
+      "source_url": null,
+      "province_geometry": false,
+      "district_geometry": false,
+      "settlement_geometry": true,
+      "formats": [
+        "GeoJSON",
+        "KML"
+      ],
+      "publishable": true,
+      "local_manifests": [
+        "source/mahalle-manual/30-hakkari/manifest.json"
+      ],
+      "note": "5 ilçe; 62 mahalle, 136 köy ve mülki idare sayımına dahil olmayan ayrı türde 1 OSB poligonu.",
+      "license": "Belirtilmemiş; sağlanan kaynak raporunda lisans adı/URL yok"
     }
   ],
   "partial_sources": []

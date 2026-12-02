@@ -1,6 +1,6 @@
 {
-  "source_count": 50,
-  "geometry_count": 31164,
+  "source_count": 51,
+  "geometry_count": 31362,
   "geometry_repair_count": 5,
   "geometry_repairs": [
     {
@@ -2741,6 +2741,38 @@
           "district_name": "Pazaryeri",
           "osb_id": "TR-Y-11-006-OSB-SRC-10661"
         }
+      ]
+    },
+    {
+      "province_id": "TR-P-30",
+      "province_name": "Hakkari",
+      "source_name": "Açık Kaynak",
+      "source_label": "Açık Kaynak",
+      "format": "local_geojson",
+      "source_feature_count": 199,
+      "matched_count": 198,
+      "unmatched": [],
+      "ambiguous": [],
+      "skipped": [
+        {
+          "raw_name": "Otluca Osb",
+          "district_id": "TR-D-30-002",
+          "district_name": "Hakkari",
+          "reason": "özel alan; type osb olarak ayrı yayımlandı ve mülki idare yerleşim sayımına katılmadı"
+        }
+      ],
+      "osb_areas": [
+        {
+          "raw_name": "Otluca Osb",
+          "district_id": "TR-D-30-002",
+          "district_name": "Hakkari",
+          "osb_id": "TR-Y-30-002-OSB-SRC-38202"
+        }
+      ],
+      "notes": [
+        "Five user-confirmed village/mahalle pairs were merged into single mahalle geometries.",
+        "Beşpınar was merged into Karlı per user confirmation.",
+        "Source records use the canonical district label Hakkari."
       ]
     }
   ]

@@ -1,0 +1,83 @@
+{
+  "dataset_id": "hakkari-mahalle-poligonlari",
+  "source_role": "manual_settlement_geometry",
+  "scope": "province",
+  "country": "TR",
+  "province_code": 30,
+  "province_name": "Hakkari",
+  "admin_levels": [
+    "settlement"
+  ],
+  "source_name": "Açık Kaynak",
+  "source_url": null,
+  "accessed_at": "2026-12-02",
+  "retrieval_method": "User-designated local GeoJSON snapshots from _local/data/external/acikkaynak/eksik-iller-ilce-bazli/30-hakkari/ilce/",
+  "license_name": "Not specified in supplied source report",
+  "license_id": null,
+  "license_url": null,
+  "publishability_status": "publishable",
+  "primary_for": [
+    "hakkari_settlement_geometry"
+  ],
+  "source_feature_count": 199,
+  "settlement_geometry_count": 198,
+  "osb_geometry_count": 1,
+  "district_count": 5,
+  "feature_types": {
+    "mahalle": 62,
+    "koy": 136,
+    "osb": 1
+  },
+  "geometry_types": [
+    "Polygon"
+  ],
+  "resources": [
+    {
+      "path": "source/mahalle-manual/30-hakkari/raw/30-hakkari-1261-cukurca-mahalle-poligonlari.geojson",
+      "format": "GeoJSON",
+      "source_path": "_local/data/external/acikkaynak/eksik-iller-ilce-bazli/30-hakkari/ilce/30-hakkari-1261-cukurca-mahalle-poligonlari.geojson",
+      "bytes": 46152,
+      "sha256": "31702c5d27715002dbe39275e61a56ceb4cd10703e6d0d8d7c55cdbbb1c9716a"
+    },
+    {
+      "path": "source/mahalle-manual/30-hakkari/raw/30-hakkari-1377-merkez-mahalle-poligonlari.geojson",
+      "format": "GeoJSON",
+      "source_path": "_local/data/external/acikkaynak/eksik-iller-ilce-bazli/30-hakkari/ilce/30-hakkari-1377-merkez-mahalle-poligonlari.geojson",
+      "bytes": 185076,
+      "sha256": "85e4f970e933b4666008ea301e295f22749b2c26af46ca16f2347ed223f7a953"
+    },
+    {
+      "path": "source/mahalle-manual/30-hakkari/raw/30-hakkari-1656-semdinli-mahalle-poligonlari.geojson",
+      "format": "GeoJSON",
+      "source_path": "_local/data/external/acikkaynak/eksik-iller-ilce-bazli/30-hakkari/ilce/30-hakkari-1656-semdinli-mahalle-poligonlari.geojson",
+      "bytes": 80370,
+      "sha256": "231ad0f865115f9c78f474e068501e8adbe81536a23511634e4494b0cbfc8b0a"
+    },
+    {
+      "path": "source/mahalle-manual/30-hakkari/raw/30-hakkari-1737-yuksekova-mahalle-poligonlari.geojson",
+      "format": "GeoJSON",
+      "source_path": "_local/data/external/acikkaynak/eksik-iller-ilce-bazli/30-hakkari/ilce/30-hakkari-1737-yuksekova-mahalle-poligonlari.geojson",
+      "bytes": 224729,
+      "sha256": "79338d26f6a09b32bdc8caab41baa86347812e291695090d033df70c863c217f"
+    },
+    {
+      "path": "source/mahalle-manual/30-hakkari/raw/30-hakkari-2107-derecik-mahalle-poligonlari.geojson",
+      "format": "GeoJSON",
+      "source_path": "_local/data/external/acikkaynak/eksik-iller-ilce-bazli/30-hakkari/ilce/30-hakkari-2107-derecik-mahalle-poligonlari.geojson",
+      "bytes": 50970,
+      "sha256": "43a6c09c1a1c0de3b5e8901c5e3734d4738916b8627bc56253f15a57967caaf8"
+    },
+    {
+      "path": "source/mahalle-manual/30-hakkari/raw/hakkari-mahalle.kml",
+      "format": "KML",
+      "bytes": 176156,
+      "sha256": "f68b60105cb05f8f96866ef92284853f6bd9efc580ae57874528705fc31ffcee",
+      "derived_from": "the five district GeoJSON snapshots"
+    }
+  ],
+  "notes": [
+    "All 199 source features are represented in the district/province outputs; Otluca Osb is retained as type osb and excluded from municipal settlement counts.",
+    "User-confirmed names and merges are applied: Yeşil Çeşme; Yeni Durankaya; Esen Yurt; Eski Kışla; Büyükçiftlik Merkez; Esendere Merkez; Altınoluk, Güllüce, Aksu, Beşbulak, Bölük each merged to one mahalle; Beşpınar merged into Karlı.",
+    "The source report names the source Açık Kaynak but does not state a specific license name or URL; this is recorded as unspecified rather than inferred."
+  ]
+}
