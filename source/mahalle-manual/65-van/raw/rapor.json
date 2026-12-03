@@ -1,0 +1,117 @@
+{
+  "status": "completed",
+  "source": "Açık Kaynak",
+  "provinceId": "TR-P-65",
+  "plateCode": "65",
+  "province": "Van",
+  "retrievedAt": "2026-11-23T22:09:48.800Z",
+  "countyCount": 13,
+  "totalFeatures": 697,
+  "counties": [
+    {
+      "countyId": 1175,
+      "county": "Başkale",
+      "featureCount": 69,
+      "geometryTypes": [
+        "Polygon"
+      ]
+    },
+    {
+      "countyId": 1236,
+      "county": "Çatak",
+      "featureCount": 33,
+      "geometryTypes": [
+        "Polygon"
+      ]
+    },
+    {
+      "countyId": 1309,
+      "county": "Erciş",
+      "featureCount": 102,
+      "geometryTypes": [
+        "Polygon"
+      ]
+    },
+    {
+      "countyId": 1350,
+      "county": "Gevaş",
+      "featureCount": 41,
+      "geometryTypes": [
+        "Polygon"
+      ]
+    },
+    {
+      "countyId": 1372,
+      "county": "Gürpınar",
+      "featureCount": 79,
+      "geometryTypes": [
+        "Polygon"
+      ]
+    },
+    {
+      "countyId": 1533,
+      "county": "Muradiye",
+      "featureCount": 48,
+      "geometryTypes": [
+        "Polygon"
+      ]
+    },
+    {
+      "countyId": 1565,
+      "county": "Özalp",
+      "featureCount": 58,
+      "geometryTypes": [
+        "Polygon"
+      ]
+    },
+    {
+      "countyId": 1770,
+      "county": "Bahçesaray",
+      "featureCount": 20,
+      "geometryTypes": [
+        "Polygon"
+      ]
+    },
+    {
+      "countyId": 1786,
+      "county": "Çaldıran",
+      "featureCount": 70,
+      "geometryTypes": [
+        "Polygon"
+      ]
+    },
+    {
+      "countyId": 1918,
+      "county": "Edremit",
+      "featureCount": 30,
+      "geometryTypes": [
+        "Polygon"
+      ]
+    },
+    {
+      "countyId": 1980,
+      "county": "Saray",
+      "featureCount": 27,
+      "geometryTypes": [
+        "Polygon"
+      ]
+    },
+    {
+      "countyId": 2098,
+      "county": "İpekyolu",
+      "featureCount": 52,
+      "geometryTypes": [
+        "Polygon"
+      ]
+    },
+    {
+      "countyId": 2099,
+      "county": "Tuşba",
+      "featureCount": 68,
+      "geometryTypes": [
+        "Polygon",
+        "MultiPolygon"
+      ]
+    }
+  ]
+}

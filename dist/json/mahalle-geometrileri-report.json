@@ -1,6 +1,6 @@
 {
-  "source_count": 52,
-  "geometry_count": 31702,
+  "source_count": 53,
+  "geometry_count": 32398,
   "geometry_repair_count": 5,
   "geometry_repairs": [
     {
@@ -2818,6 +2818,38 @@
         "Şırnak Çadırlı larger polygon is village; smaller polygon is Kumçatı - Çadırlı mahalle.",
         "Pınarönü two-part geometry and Cizre Dicle / Silopi Cudi low-vertex geometries were confirmed correct by the user.",
         "Central district is labeled Şırnak."
+      ]
+    },
+    {
+      "province_id": "TR-P-65",
+      "province_name": "Van",
+      "source_name": "Manuel Kaynak",
+      "source_label": "Manuel Kaynak",
+      "format": "local_geojson",
+      "source_feature_count": 697,
+      "matched_count": 696,
+      "unmatched": [],
+      "ambiguous": [],
+      "skipped": [
+        {
+          "raw_name": "Şemsibey Osb",
+          "district_id": "TR-D-65-013",
+          "district_name": "Tuşba",
+          "reason": "özel alan; type osb olarak ayrı yayımlandı ve mülki idare yerleşim sayımına katılmadı"
+        }
+      ],
+      "osb_areas": [
+        {
+          "raw_name": "Şemsibey Osb",
+          "district_id": "TR-D-65-013",
+          "district_name": "Tuşba",
+          "osb_id": "TR-Y-65-013-OSB-SRC-80573"
+        }
+      ],
+      "notes": [
+        "All 46 source/reference name mappings were user-confirmed and applied.",
+        "Tuşba / Ayanıs small polygon is inside Özyurt; removed from Ayanıs; Özyurt remains one Polygon.",
+        "The source report provider label is Açık Kaynak; publication source label is Manuel Kaynak."
       ]
     }
   ]

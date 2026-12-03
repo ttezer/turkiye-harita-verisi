@@ -1,0 +1,147 @@
+{
+  "dataset_id": "van-mahalle-poligonlari",
+  "source_role": "manual_settlement_geometry",
+  "scope": "province",
+  "country": "TR",
+  "province_code": 65,
+  "province_name": "Van",
+  "admin_levels": [
+    "settlement"
+  ],
+  "source_name": "Manuel Kaynak",
+  "source_provider_name": "Açık Kaynak",
+  "source_url": null,
+  "accessed_at": "2026-12-03",
+  "retrieval_method": "User-designated local GeoJSON snapshots from _local/data/external/acikkaynak/eksik-iller-ilce-bazli/65-van/ilce/",
+  "license_name": "Not specified in supplied source report",
+  "license_id": null,
+  "license_url": null,
+  "publishability_status": "publishable",
+  "primary_for": [
+    "van_settlement_geometry"
+  ],
+  "source_feature_count": 697,
+  "settlement_geometry_count": 696,
+  "source_only_feature_count": 0,
+  "osb_geometry_count": 1,
+  "district_count": 13,
+  "feature_types": {
+    "mahalle": 696,
+    "osb": 1
+  },
+  "geometry_types": [
+    "Polygon"
+  ],
+  "resources": [
+    {
+      "path": "source/mahalle-manual/65-van/raw/65-van-1175-baskale-mahalle-poligonlari.geojson",
+      "format": "GeoJSON",
+      "bytes": 459261,
+      "sha256": "ff23cf49efcc8af97afe941c8a5f1daeeb954be5c4c58d38c43ebb3226ea80c2",
+      "source_path": "_local/data/external/acikkaynak/eksik-iller-ilce-bazli/65-van/ilce/65-van-1175-baskale-mahalle-poligonlari.geojson"
+    },
+    {
+      "path": "source/mahalle-manual/65-van/raw/65-van-1236-catak-mahalle-poligonlari.geojson",
+      "format": "GeoJSON",
+      "bytes": 202246,
+      "sha256": "0750316ab495b992f5e9516d4b744736d6ef0f087700c4b5335095f8f3081cb5",
+      "source_path": "_local/data/external/acikkaynak/eksik-iller-ilce-bazli/65-van/ilce/65-van-1236-catak-mahalle-poligonlari.geojson"
+    },
+    {
+      "path": "source/mahalle-manual/65-van/raw/65-van-1309-ercis-mahalle-poligonlari.geojson",
+      "format": "GeoJSON",
+      "bytes": 482571,
+      "sha256": "454ca719d9ead5851e50baea1e4332c3434e6dd43a73157904a55f5a4c829d13",
+      "source_path": "_local/data/external/acikkaynak/eksik-iller-ilce-bazli/65-van/ilce/65-van-1309-ercis-mahalle-poligonlari.geojson"
+    },
+    {
+      "path": "source/mahalle-manual/65-van/raw/65-van-1350-gevas-mahalle-poligonlari.geojson",
+      "format": "GeoJSON",
+      "bytes": 170686,
+      "sha256": "ecaaeed7325a596e1a5596a512b4c437f93ce227d4e456dfe41118ea4d4f8367",
+      "source_path": "_local/data/external/acikkaynak/eksik-iller-ilce-bazli/65-van/ilce/65-van-1350-gevas-mahalle-poligonlari.geojson"
+    },
+    {
+      "path": "source/mahalle-manual/65-van/raw/65-van-1372-gurpinar-mahalle-poligonlari.geojson",
+      "format": "GeoJSON",
+      "bytes": 588881,
+      "sha256": "defeb8735d884c149234a4045238533f88cc2f915ff5cbeb439295200da3ea31",
+      "source_path": "_local/data/external/acikkaynak/eksik-iller-ilce-bazli/65-van/ilce/65-van-1372-gurpinar-mahalle-poligonlari.geojson"
+    },
+    {
+      "path": "source/mahalle-manual/65-van/raw/65-van-1533-muradiye-mahalle-poligonlari.geojson",
+      "format": "GeoJSON",
+      "bytes": 259348,
+      "sha256": "82570b42bf2feb24c972b1f2ac179fd1060b1e42875be042b28cc1745e84630b",
+      "source_path": "_local/data/external/acikkaynak/eksik-iller-ilce-bazli/65-van/ilce/65-van-1533-muradiye-mahalle-poligonlari.geojson"
+    },
+    {
+      "path": "source/mahalle-manual/65-van/raw/65-van-1565-ozalp-mahalle-poligonlari.geojson",
+      "format": "GeoJSON",
+      "bytes": 372708,
+      "sha256": "a10c5eef1cf476c098803a89e291e3a9086efff68a6009d55c1dd9262fa4a641",
+      "source_path": "_local/data/external/acikkaynak/eksik-iller-ilce-bazli/65-van/ilce/65-van-1565-ozalp-mahalle-poligonlari.geojson"
+    },
+    {
+      "path": "source/mahalle-manual/65-van/raw/65-van-1770-bahcesaray-mahalle-poligonlari.geojson",
+      "format": "GeoJSON",
+      "bytes": 97188,
+      "sha256": "ff3fc7b7a3312024d2b1625f9e04eacce5658580b48263ec914fa0796026decb",
+      "source_path": "_local/data/external/acikkaynak/eksik-iller-ilce-bazli/65-van/ilce/65-van-1770-bahcesaray-mahalle-poligonlari.geojson"
+    },
+    {
+      "path": "source/mahalle-manual/65-van/raw/65-van-1786-caldiran-mahalle-poligonlari.geojson",
+      "format": "GeoJSON",
+      "bytes": 399379,
+      "sha256": "03bdcd70806c2c9617d8a29b054d72e90c45379951530e3aa31b6d2eb88568f4",
+      "source_path": "_local/data/external/acikkaynak/eksik-iller-ilce-bazli/65-van/ilce/65-van-1786-caldiran-mahalle-poligonlari.geojson"
+    },
+    {
+      "path": "source/mahalle-manual/65-van/raw/65-van-1918-edremit-mahalle-poligonlari.geojson",
+      "format": "GeoJSON",
+      "bytes": 123281,
+      "sha256": "67f6c0b680e7c122d58c3895b448bd673a8341027a1daac89caeb15f6a299920",
+      "source_path": "_local/data/external/acikkaynak/eksik-iller-ilce-bazli/65-van/ilce/65-van-1918-edremit-mahalle-poligonlari.geojson"
+    },
+    {
+      "path": "source/mahalle-manual/65-van/raw/65-van-1980-saray-mahalle-poligonlari.geojson",
+      "format": "GeoJSON",
+      "bytes": 184675,
+      "sha256": "265ebd1e49111071a1a063ed0d56201f4bcd764c70211b2e3d42a710b86ae761",
+      "source_path": "_local/data/external/acikkaynak/eksik-iller-ilce-bazli/65-van/ilce/65-van-1980-saray-mahalle-poligonlari.geojson"
+    },
+    {
+      "path": "source/mahalle-manual/65-van/raw/65-van-2098-ipekyolu-mahalle-poligonlari.geojson",
+      "format": "GeoJSON",
+      "bytes": 211787,
+      "sha256": "5e687a7e279fe84845a34609c49c9be13403325f8b51162e939c564730e1630d",
+      "source_path": "_local/data/external/acikkaynak/eksik-iller-ilce-bazli/65-van/ilce/65-van-2098-ipekyolu-mahalle-poligonlari.geojson"
+    },
+    {
+      "path": "source/mahalle-manual/65-van/raw/65-van-2099-tusba-mahalle-poligonlari.geojson",
+      "format": "GeoJSON",
+      "bytes": 294826,
+      "sha256": "b605504889cb72bfa2d5eb5bf84610805a619d9806851640b89f3dad1480767f",
+      "source_path": "_local/data/external/acikkaynak/eksik-iller-ilce-bazli/65-van/ilce/65-van-2099-tusba-mahalle-poligonlari.geojson"
+    },
+    {
+      "path": "source/mahalle-manual/65-van/raw/rapor.json",
+      "format": "JSON",
+      "bytes": 2101,
+      "sha256": "6f0b58521f19f8a1d20c9a6fe45230b866e9942e8d50d6e12478c2ef15fd91ac"
+    },
+    {
+      "path": "source/mahalle-manual/65-van/raw/van-mahalle.kml",
+      "format": "KML",
+      "bytes": 1253303,
+      "sha256": "6af332ff14f1aaee2298c574f8edb4787eaf4cff9707835703c3f63ac0eaff69",
+      "derived_from": "13 district polygon snapshots with user-confirmed name and geometry decisions"
+    }
+  ],
+  "notes": [
+    "All 697 source features are represented: 696 mahalle geometries and one Şemsibey Osb feature retained as type osb.",
+    "All 46 user-confirmed source/reference name mappings are applied; original names remain in source_raw_name.",
+    "Tuşba / Ayanıs small component was removed because it is already within Özyurt; Özyurt remains one Polygon. Raw source snapshots are preserved.",
+    "The supplied source report provider label is Açık Kaynak and supplies no license name or URL."
+  ]
+}

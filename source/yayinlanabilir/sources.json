@@ -232,6 +232,25 @@
       "note": "Kullanici tarafindan saglanan manuel Izmir mahalle KML dosyasi. Normalize asamasinda KML icindeki district alani ile ilce eslesmesi yapilir."
     },
     {
+      "province": "Van",
+      "province_code": 65,
+      "source_name": "Manuel Kaynak",
+      "source_url": null,
+      "province_geometry": false,
+      "district_geometry": false,
+      "settlement_geometry": true,
+      "formats": [
+        "GeoJSON",
+        "KML"
+      ],
+      "publishable": true,
+      "local_manifests": [
+        "source/mahalle-manual/65-van/manifest.json"
+      ],
+      "note": "13 ilçe; 696 mahalle ve mahalle sayımına dahil olmayan ayrı türde 1 OSB. 46 kullanıcı-onaylı ad eşleşmesi uygulandı.",
+      "license": "Belirtilmemiş; sağlanan kaynak raporunda lisans adı/URL yok"
+    },
+    {
       "province": "Yalova",
       "province_code": 77,
       "source_name": "Yalova Mahalle KML - kullanici tarafindan saglandi",

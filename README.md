@@ -134,7 +134,7 @@ kaynağı bulunan illerin ilçe kapsamını gösterir.
 | Trabzon | 18/18 | %100,0 |
 | Tunceli | 0/8 | %0,0 |
 | Uşak | 6/6 | %100,0 |
-| Van | 0/13 | %0,0 |
+| Van | 13/13 | %100,0 |
 | Yalova | 6/6 | %100,0 |
 | Yozgat | 14/14 | %100,0 |
 | Zonguldak | 8/8 | %100,0 |
