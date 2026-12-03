@@ -1,0 +1,115 @@
+{
+  "status": "completed",
+  "source": "Açık Kaynak",
+  "provinceId": "TR-P-73",
+  "plateCode": "73",
+  "province": "Şırnak",
+  "retrievedAt": "2026-11-23T22:08:50.475Z",
+  "countyCount": 7,
+  "totalFeatures": 340,
+  "settlementGeometryCount": 339,
+  "sourceOnlyFeatureCount": 1,
+  "osbGeometryCount": 1,
+  "typeCounts": {
+    "koy": 238,
+    "mahalle": 101,
+    "osb": 1
+  },
+  "counties": [
+    {
+      "countyId": 1189,
+      "county": "Beytüşşebap",
+      "featureCount": 35,
+      "typeCounts": {
+        "koy": 31,
+        "mahalle": 4
+      },
+      "geometryTypes": [
+        "Polygon"
+      ]
+    },
+    {
+      "countyId": 1223,
+      "county": "Cizre",
+      "featureCount": 49,
+      "typeCounts": {
+        "koy": 30,
+        "mahalle": 18,
+        "osb": 1
+      },
+      "geometryTypes": [
+        "Polygon"
+      ]
+    },
+    {
+      "countyId": 1931,
+      "county": "Güçlükonak",
+      "featureCount": 31,
+      "typeCounts": {
+        "koy": 25,
+        "mahalle": 6
+      },
+      "geometryTypes": [
+        "Polygon"
+      ]
+    },
+    {
+      "countyId": 1623,
+      "county": "Silopi",
+      "featureCount": 55,
+      "typeCounts": {
+        "koy": 33,
+        "mahalle": 22
+      },
+      "geometryTypes": [
+        "MultiPolygon",
+        "Polygon"
+      ]
+    },
+    {
+      "countyId": 1698,
+      "county": "Uludere",
+      "featureCount": 34,
+      "typeCounts": {
+        "koy": 16,
+        "mahalle": 18
+      },
+      "geometryTypes": [
+        "Polygon"
+      ]
+    },
+    {
+      "countyId": 1403,
+      "county": "İdil",
+      "featureCount": 74,
+      "typeCounts": {
+        "koy": 65,
+        "mahalle": 9
+      },
+      "geometryTypes": [
+        "Polygon"
+      ]
+    },
+    {
+      "countyId": 1661,
+      "county": "Şırnak",
+      "featureCount": 62,
+      "typeCounts": {
+        "mahalle": 24,
+        "koy": 38
+      },
+      "geometryTypes": [
+        "Polygon"
+      ]
+    }
+  ],
+  "sourceUrl": null,
+  "license": "Kaynak raporunda belirtilmemiş",
+  "userConfirmed": [
+    "Silopi Pınarönü iki parçalı geometri doğru; Cizre Dicle (6 koordinat) ve Silopi Cudi (5 koordinat) doğru.",
+    "Cizre Osb ayrı osb; İdil Ozan köy türünde kaynak-ilave kaydı.",
+    "Ad ve tür eşleştirmelerinde 2026-12-03 tarihli kullanıcı kararları uygulandı.",
+    "Kuzey Silopi Başak köy, güney Silopi Başak mahalle; büyük Şırnak Çadırlı köy, küçük Kumçatı - Çadırlı mahalle.",
+    "Aynı adlı resmî kayıtlar ayrı özellikler olarak korundu."
+  ]
+}

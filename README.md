@@ -128,7 +128,7 @@ kaynağı bulunan illerin ilçe kapsamını gösterir.
 | Sinop | 0/9 | %0,0 |
 | Sivas | 1/17 | %5,9 |
 | Şanlıurfa | 0/13 | %0,0 |
-| Şırnak | 0/7 | %0,0 |
+| Şırnak | 7/7 | %100,0 |
 | Tekirdağ | 11/11 | %100,0 |
 | Tokat | 0/12 | %0,0 |
 | Trabzon | 18/18 | %100,0 |

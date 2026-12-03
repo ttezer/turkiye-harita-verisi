@@ -1,6 +1,6 @@
 {
   "description": "Yayinlanabilir acik veri adaylari. Ham veri yerine kaynak ve karar manifesti tutulur.",
-  "last_reviewed": "2026-11-29",
+  "last_reviewed": "2026-12-03",
   "policy": {
     "publishable": "Acik veri portali/lisansli indirilebilir kaynak olarak teyit edilen veri.",
     "verification_only": "Goruntulenebilir veya teknik olarak erisilebilir ama yeniden yayim izni net olmayan kaynak.",
@@ -861,6 +861,25 @@
       ],
       "note": "5 ilçe; 62 mahalle, 136 köy ve mülki idare sayımına dahil olmayan ayrı türde 1 OSB poligonu.",
       "license": "Belirtilmemiş; sağlanan kaynak raporunda lisans adı/URL yok"
+    },
+    {
+      "province": "Şırnak",
+      "province_code": 73,
+      "source_name": "Açık Kaynak",
+      "source_url": null,
+      "license": "Belirtilmemiş; sağlanan kaynak raporunda lisans adı/URL yok",
+      "province_geometry": false,
+      "district_geometry": false,
+      "settlement_geometry": true,
+      "formats": [
+        "GeoJSON",
+        "KML"
+      ],
+      "publishable": true,
+      "local_manifests": [
+        "source/mahalle-manual/73-sirnak/manifest.json"
+      ],
+      "note": "7 ilçe; 101 mahalle, 238 köy ve mülki idare sayımına dahil olmayan ayrı türde 1 OSB. İdil Ozan kaydı kullanıcı kararıyla kaynak-ilave köy olarak tutuldu."
     }
   ],
   "partial_sources": []

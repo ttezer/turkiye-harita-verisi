@@ -1,0 +1,108 @@
+{
+  "dataset_id": "sirnak-mahalle-poligonlari",
+  "source_role": "manual_settlement_geometry",
+  "scope": "province",
+  "country": "TR",
+  "province_code": 73,
+  "province_name": "Şırnak",
+  "admin_levels": [
+    "settlement"
+  ],
+  "source_name": "Açık Kaynak",
+  "source_url": null,
+  "accessed_at": "2026-12-03",
+  "retrieval_method": "User-designated local GeoJSON snapshots from _local/data/external/acikkaynak/eksik-iller-ilce-bazli/73-sirnak/ilce/",
+  "license_name": "Not specified in supplied source report",
+  "license_id": null,
+  "license_url": null,
+  "publishability_status": "publishable",
+  "primary_for": [
+    "sirnak_settlement_geometry"
+  ],
+  "source_feature_count": 340,
+  "settlement_geometry_count": 339,
+  "source_only_feature_count": 1,
+  "osb_geometry_count": 1,
+  "district_count": 7,
+  "feature_types": {
+    "koy": 238,
+    "mahalle": 101,
+    "osb": 1
+  },
+  "geometry_types": [
+    "MultiPolygon",
+    "Polygon"
+  ],
+  "official_reference_count": 338,
+  "notes": [
+    "Adlar ve türler kullanıcı tarafından doğrulanan kararlara göre normalize edildi.",
+    "İdil / Ozan kullanıcı onayıyla kaynak-ilave köy olarak tutuldu.",
+    "Cizre Osb ayrı türde tutulur ve mahalle/köy toplamına katılmaz.",
+    "Merkez ilçe adı Şırnak kullanılır.",
+    "Kaynak raporunda URL ve lisans bilgisi bulunmuyor."
+  ],
+  "resources": [
+    {
+      "path": "source/mahalle-manual/73-sirnak/raw/73-sirnak-1189-beytussebap-mahalle-poligonlari.geojson",
+      "format": "GeoJSON",
+      "bytes": 158241,
+      "sha256": "e9e5db4e164457d33e7ca60c7d1e9ede27246049707e0ffc2086931d30a25a4f",
+      "source_path": "_local/data/external/acikkaynak/eksik-iller-ilce-bazli/73-sirnak/ilce/73-sirnak-1189-beytussebap-mahalle-poligonlari.geojson"
+    },
+    {
+      "path": "source/mahalle-manual/73-sirnak/raw/73-sirnak-1223-cizre-mahalle-poligonlari.geojson",
+      "format": "GeoJSON",
+      "bytes": 154439,
+      "sha256": "735f5e00d850f94e156471b96c4fe348559e61db285aa0175ccb0719f9758e17",
+      "source_path": "_local/data/external/acikkaynak/eksik-iller-ilce-bazli/73-sirnak/ilce/73-sirnak-1223-cizre-mahalle-poligonlari.geojson"
+    },
+    {
+      "path": "source/mahalle-manual/73-sirnak/raw/73-sirnak-1403-idil-mahalle-poligonlari.geojson",
+      "format": "GeoJSON",
+      "bytes": 332908,
+      "sha256": "9d34d9f7d13af528d8d56232d5895365b0ccafdc606ebb90cc8919b806d5b894",
+      "source_path": "_local/data/external/acikkaynak/eksik-iller-ilce-bazli/73-sirnak/ilce/73-sirnak-1403-idil-mahalle-poligonlari.geojson"
+    },
+    {
+      "path": "source/mahalle-manual/73-sirnak/raw/73-sirnak-1623-silopi-mahalle-poligonlari.geojson",
+      "format": "GeoJSON",
+      "bytes": 214497,
+      "sha256": "c8445202fa3046dd2c4fc94178e03fc15156aaffe6d148380fb74db3fe205c7c",
+      "source_path": "_local/data/external/acikkaynak/eksik-iller-ilce-bazli/73-sirnak/ilce/73-sirnak-1623-silopi-mahalle-poligonlari.geojson"
+    },
+    {
+      "path": "source/mahalle-manual/73-sirnak/raw/73-sirnak-1661-merkez-mahalle-poligonlari.geojson",
+      "format": "GeoJSON",
+      "bytes": 269279,
+      "sha256": "7983cafb56f37171d8d521f69d603ea0353bda8ed3b610af99b897e28ad7b548",
+      "source_path": "_local/data/external/acikkaynak/eksik-iller-ilce-bazli/73-sirnak/ilce/73-sirnak-1661-merkez-mahalle-poligonlari.geojson"
+    },
+    {
+      "path": "source/mahalle-manual/73-sirnak/raw/73-sirnak-1698-uludere-mahalle-poligonlari.geojson",
+      "format": "GeoJSON",
+      "bytes": 135990,
+      "sha256": "72fe0885d956550198d7bc5599839197b76b2cc4022ab99348cca7b8f23a06d4",
+      "source_path": "_local/data/external/acikkaynak/eksik-iller-ilce-bazli/73-sirnak/ilce/73-sirnak-1698-uludere-mahalle-poligonlari.geojson"
+    },
+    {
+      "path": "source/mahalle-manual/73-sirnak/raw/73-sirnak-1931-guclukonak-mahalle-poligonlari.geojson",
+      "format": "GeoJSON",
+      "bytes": 137940,
+      "sha256": "b340731d5abc0259139c6594811119a960e073d2c4aa5e3711a1683d349bf530",
+      "source_path": "_local/data/external/acikkaynak/eksik-iller-ilce-bazli/73-sirnak/ilce/73-sirnak-1931-guclukonak-mahalle-poligonlari.geojson"
+    },
+    {
+      "path": "source/mahalle-manual/73-sirnak/raw/sirnak-mahalle.kml",
+      "format": "KML",
+      "bytes": 431559,
+      "sha256": "ae4a2feb853c3085236faa524aa867497886617dc7571f04b2a071f6d8613bcf"
+    },
+    {
+      "path": "source/mahalle-manual/73-sirnak/raw/rapor.json",
+      "format": "JSON",
+      "bytes": 2530,
+      "sha256": "7eab58e97d3803d1681b52b7e6cba0ef4555a09a6720fb68290019f9f4cfae17",
+      "source_path": "_local/data/external/acikkaynak/eksik-iller-ilce-bazli/73-sirnak/rapor.json"
+    }
+  ]
+}
