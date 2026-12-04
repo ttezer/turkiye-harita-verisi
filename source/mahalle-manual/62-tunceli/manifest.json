@@ -1,0 +1,113 @@
+{
+  "dataset_id": "tunceli-mahalle-poligonlari",
+  "source_role": "manual_settlement_geometry",
+  "scope": "province",
+  "country": "TR",
+  "province_code": 62,
+  "province_name": "Tunceli",
+  "admin_levels": [
+    "settlement"
+  ],
+  "source_name": "Manuel Kaynak",
+  "source_url": null,
+  "accessed_at": "2026-12-04",
+  "retrieval_method": "User-designated local GeoJSON snapshots from _local/data/external/acikkaynak/eksik-iller-ilce-bazli/62-tunceli/ilce/",
+  "license_name": "Belirtilmemiş; kaynak raporunda lisans adı/URL yok",
+  "license_id": null,
+  "license_url": null,
+  "publishability_status": "publishable",
+  "primary_for": [
+    "tunceli_settlement_geometry"
+  ],
+  "source_feature_count": 410,
+  "settlement_geometry_count": 409,
+  "source_only_feature_count": 0,
+  "osb_geometry_count": 1,
+  "district_count": 8,
+  "feature_types": {
+    "mahalle": 47,
+    "koy": 362,
+    "osb": 1
+  },
+  "geometry_types": [
+    "Polygon"
+  ],
+  "resources": [
+    {
+      "path": "source/mahalle-manual/62-tunceli/raw/62-tunceli-1247-cemisgezek-mahalle-poligonlari.geojson",
+      "format": "GeoJSON",
+      "bytes": 209325,
+      "sha256": "0666ebd0a020c33b837f628b55d92c5965f4291098f1fb9d0ecbdbc9a7376fad",
+      "source_path": "_local/data/external/acikkaynak/eksik-iller-ilce-bazli/62-tunceli/ilce/62-tunceli-1247-cemisgezek-mahalle-poligonlari.geojson"
+    },
+    {
+      "path": "source/mahalle-manual/62-tunceli/raw/62-tunceli-1397-hozat-mahalle-poligonlari.geojson",
+      "format": "GeoJSON",
+      "bytes": 138596,
+      "sha256": "433be9d5c2d8d5b3b3a8f14a4e2b2497118665c1628e51fc56d9c38a3da269af",
+      "source_path": "_local/data/external/acikkaynak/eksik-iller-ilce-bazli/62-tunceli/ilce/62-tunceli-1397-hozat-mahalle-poligonlari.geojson"
+    },
+    {
+      "path": "source/mahalle-manual/62-tunceli/raw/62-tunceli-1518-mazgirt-mahalle-poligonlari.geojson",
+      "format": "GeoJSON",
+      "bytes": 410229,
+      "sha256": "4770794702edef78ef29b46419a8572a3846f455c7bd20eaafddb45c0f30fc00",
+      "source_path": "_local/data/external/acikkaynak/eksik-iller-ilce-bazli/62-tunceli/ilce/62-tunceli-1518-mazgirt-mahalle-poligonlari.geojson"
+    },
+    {
+      "path": "source/mahalle-manual/62-tunceli/raw/62-tunceli-1541-nazimiye-mahalle-poligonlari.geojson",
+      "format": "GeoJSON",
+      "bytes": 119877,
+      "sha256": "12ee868253912b4b06b9388fa3088741c1e75d594ac85b3bf2c057e5744bfce1",
+      "source_path": "_local/data/external/acikkaynak/eksik-iller-ilce-bazli/62-tunceli/ilce/62-tunceli-1541-nazimiye-mahalle-poligonlari.geojson"
+    },
+    {
+      "path": "source/mahalle-manual/62-tunceli/raw/62-tunceli-1562-ovacik-mahalle-poligonlari.geojson",
+      "format": "GeoJSON",
+      "bytes": 270607,
+      "sha256": "8a6f1d87cf6c29ce3e3e42eeebe8032cb51b5dc1953a6ce2811a93ea7d7bfde4",
+      "source_path": "_local/data/external/acikkaynak/eksik-iller-ilce-bazli/62-tunceli/ilce/62-tunceli-1562-ovacik-mahalle-poligonlari.geojson"
+    },
+    {
+      "path": "source/mahalle-manual/62-tunceli/raw/62-tunceli-1574-pertek-mahalle-poligonlari.geojson",
+      "format": "GeoJSON",
+      "bytes": 271444,
+      "sha256": "2c3c15266506aaa253bfe40f31aa2d73817d05a241a2e8cbc034dc7bf0dd1341",
+      "source_path": "_local/data/external/acikkaynak/eksik-iller-ilce-bazli/62-tunceli/ilce/62-tunceli-1574-pertek-mahalle-poligonlari.geojson"
+    },
+    {
+      "path": "source/mahalle-manual/62-tunceli/raw/62-tunceli-1581-pulumur-mahalle-poligonlari.geojson",
+      "format": "GeoJSON",
+      "bytes": 258972,
+      "sha256": "7b3154060c8e769407bb4987a0aa036399147bd1ee8fd8ce3b9655f611e43bca",
+      "source_path": "_local/data/external/acikkaynak/eksik-iller-ilce-bazli/62-tunceli/ilce/62-tunceli-1581-pulumur-mahalle-poligonlari.geojson"
+    },
+    {
+      "path": "source/mahalle-manual/62-tunceli/raw/62-tunceli-1688-merkez-mahalle-poligonlari.geojson",
+      "format": "GeoJSON",
+      "bytes": 273809,
+      "sha256": "d1ba05c762571b6aa52982527f0aed12c3976e6e41bfb41097c389c0040de256",
+      "source_path": "_local/data/external/acikkaynak/eksik-iller-ilce-bazli/62-tunceli/ilce/62-tunceli-1688-merkez-mahalle-poligonlari.geojson"
+    },
+    {
+      "path": "source/mahalle-manual/62-tunceli/raw/rapor.json",
+      "format": "JSON",
+      "bytes": 1404,
+      "sha256": "39b0b5032d859c027c28ad06fbf5be65361a1d23f53dc9a5262d23d10bb1b977",
+      "source_path": "_local/data/external/acikkaynak/eksik-iller-ilce-bazli/62-tunceli/rapor.json"
+    },
+    {
+      "path": "source/mahalle-manual/62-tunceli/raw/tunceli-mahalle.kml",
+      "format": "KML",
+      "bytes": 652881,
+      "sha256": "571268b288afcf3e608c7d91d65f7b541464705f8e56c0758e50226dcae49338",
+      "derived_from": "410 source features with user-confirmed Mazgirt / Yeni → Yenimahalle mapping"
+    }
+  ],
+  "notes": [
+    "410 kaynak poligonunun tamamı temsil edildi: 47 mahalle, 362 köy ve mahalle/köy sayımına dahil olmayan ayrı türde 1 OSB.",
+    "Mazgirt / Yeni kaydı kullanıcı onayıyla Yenimahalle olarak eşleştirildi; kaynak adı source_raw_name alanında korunuyor.",
+    "Merkez ilçe haritada Tunceli olarak adlandırılır.",
+    "Kaynak raporunda lisans adı veya URL belirtilmemiş."
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "status": "completed",
+  "source": "Manuel Kaynak",
+  "provinceId": "TR-P-62",
+  "plateCode": "62",
+  "province": "Tunceli",
+  "retrievedAt": "2026-11-23T22:07:10.594Z",
+  "countyCount": 8,
+  "totalFeatures": 410,
+  "counties": [
+    {
+      "countyId": 1247,
+      "county": "Çemişgezek",
+      "featureCount": 41,
+      "geometryTypes": [
+        "Polygon"
+      ]
+    },
+    {
+      "countyId": 1397,
+      "county": "Hozat",
+      "featureCount": 34,
+      "geometryTypes": [
+        "Polygon"
+      ]
+    },
+    {
+      "countyId": 1518,
+      "county": "Mazgirt",
+      "featureCount": 78,
+      "geometryTypes": [
+        "Polygon"
+      ]
+    },
+    {
+      "countyId": 1541,
+      "county": "Nazımiye",
+      "featureCount": 26,
+      "geometryTypes": [
+        "Polygon"
+      ]
+    },
+    {
+      "countyId": 1562,
+      "county": "Ovacık",
+      "featureCount": 65,
+      "geometryTypes": [
+        "Polygon"
+      ]
+    },
+    {
+      "countyId": 1574,
+      "county": "Pertek",
+      "featureCount": 50,
+      "geometryTypes": [
+        "Polygon"
+      ]
+    },
+    {
+      "countyId": 1581,
+      "county": "Pülümür",
+      "featureCount": 54,
+      "geometryTypes": [
+        "Polygon"
+      ]
+    },
+    {
+      "countyId": 1688,
+      "county": "Merkez",
+      "featureCount": 62,
+      "geometryTypes": [
+        "Polygon"
+      ]
+    }
+  ],
+  "license": "Belirtilmemiş"
+}

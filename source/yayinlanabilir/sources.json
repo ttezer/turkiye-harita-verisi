@@ -1,6 +1,6 @@
 {
   "description": "Yayinlanabilir acik veri adaylari. Ham veri yerine kaynak ve karar manifesti tutulur.",
-  "last_reviewed": "2026-12-03",
+  "last_reviewed": "2026-12-04",
   "policy": {
     "publishable": "Acik veri portali/lisansli indirilebilir kaynak olarak teyit edilen veri.",
     "verification_only": "Goruntulenebilir veya teknik olarak erisilebilir ama yeniden yayim izni net olmayan kaynak.",
@@ -899,6 +899,25 @@
         "source/mahalle-manual/73-sirnak/manifest.json"
       ],
       "note": "7 ilçe; 101 mahalle, 238 köy ve mülki idare sayımına dahil olmayan ayrı türde 1 OSB. İdil Ozan kaydı kullanıcı kararıyla kaynak-ilave köy olarak tutuldu."
+    },
+    {
+      "province": "Tunceli",
+      "province_code": 62,
+      "source_name": "Manuel Kaynak",
+      "source_url": null,
+      "province_geometry": false,
+      "district_geometry": false,
+      "settlement_geometry": true,
+      "formats": [
+        "GeoJSON",
+        "KML"
+      ],
+      "publishable": true,
+      "local_manifests": [
+        "source/mahalle-manual/62-tunceli/manifest.json"
+      ],
+      "note": "8 ilçe; 47 mahalle, 362 köy ve mahalle/köy sayımına dahil olmayan ayrı türde 1 OSB. Mazgirt Yeni kaydı kullanıcı onayıyla Yenimahalle olarak eşleştirildi.",
+      "license": "Belirtilmemiş; kaynak raporunda lisans adı/URL yok"
     }
   ],
   "partial_sources": []

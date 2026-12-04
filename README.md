@@ -132,7 +132,7 @@ kaynağı bulunan illerin ilçe kapsamını gösterir.
 | Tekirdağ | 11/11 | %100,0 |
 | Tokat | 0/12 | %0,0 |
 | Trabzon | 18/18 | %100,0 |
-| Tunceli | 0/8 | %0,0 |
+| Tunceli | 8/8 | %100,0 |
 | Uşak | 6/6 | %100,0 |
 | Van | 13/13 | %100,0 |
 | Yalova | 6/6 | %100,0 |
