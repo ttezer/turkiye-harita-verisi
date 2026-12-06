@@ -1,0 +1,134 @@
+{
+  "dataset_id": "tokat-mahalle-poligonlari",
+  "source_role": "manual_settlement_geometry",
+  "scope": "province",
+  "country": "TR",
+  "province_code": 60,
+  "province_name": "Tokat",
+  "admin_levels": [
+    "settlement"
+  ],
+  "source_name": "Manuel Kaynak",
+  "source_url": null,
+  "accessed_at": "2026-12-06",
+  "retrieval_method": "User-designated local district GeoJSON snapshots, reviewed KML decisions, and user-approved fragment transfers.",
+  "license_name": "Not specified in supplied source report",
+  "license_id": null,
+  "license_url": null,
+  "publishability_status": "publishable",
+  "primary_for": [
+    "tokat_settlement_geometry"
+  ],
+  "source_feature_count": 943,
+  "settlement_geometry_count": 939,
+  "source_only_feature_count": 61,
+  "osb_geometry_count": 4,
+  "district_count": 12,
+  "feature_types": {
+    "koy": 611,
+    "mahalle": 328,
+    "osb": 4
+  },
+  "geometry_types": [
+    "Polygon",
+    "MultiPolygon"
+  ],
+  "resources": [
+    {
+      "path": "source/mahalle-manual/60-tokat/raw/60-tokat-1129-almus-mahalle-poligonlari.geojson",
+      "format": "GeoJSON",
+      "bytes": 97231,
+      "sha256": "4cb9ee38d6ab9493f1e3d79dd6110f715ebbc6a7e056d430d777f4b893354a12",
+      "source_path": "_local/data/external/acikkaynak/eksik-iller-ilce-bazli/60-tokat/ilce/60-tokat-1129-almus-mahalle-poligonlari.geojson"
+    },
+    {
+      "path": "source/mahalle-manual/60-tokat/raw/60-tokat-1151-artova-mahalle-poligonlari.geojson",
+      "format": "GeoJSON",
+      "bytes": 58227,
+      "sha256": "0ecae7a3d3024c4d62cddf9767989796f910d23a8c85d85b3041d1c8749cfe4b",
+      "source_path": "_local/data/external/acikkaynak/eksik-iller-ilce-bazli/60-tokat/ilce/60-tokat-1151-artova-mahalle-poligonlari.geojson"
+    },
+    {
+      "path": "source/mahalle-manual/60-tokat/raw/60-tokat-1308-erbaa-mahalle-poligonlari.geojson",
+      "format": "GeoJSON",
+      "bytes": 168391,
+      "sha256": "b036ccedf9477dc65209d76f83d8904a406fb5fabe5f124e8257eaaaf24cb06a",
+      "source_path": "_local/data/external/acikkaynak/eksik-iller-ilce-bazli/60-tokat/ilce/60-tokat-1308-erbaa-mahalle-poligonlari.geojson"
+    },
+    {
+      "path": "source/mahalle-manual/60-tokat/raw/60-tokat-1545-niksar-mahalle-poligonlari.geojson",
+      "format": "GeoJSON",
+      "bytes": 183347,
+      "sha256": "067267e8eebf5a95c75bdd17a5aea0ccc3d76616e75d84fde630997323c6aba1",
+      "source_path": "_local/data/external/acikkaynak/eksik-iller-ilce-bazli/60-tokat/ilce/60-tokat-1545-niksar-mahalle-poligonlari.geojson"
+    },
+    {
+      "path": "source/mahalle-manual/60-tokat/raw/60-tokat-1584-resadiye-mahalle-poligonlari.geojson",
+      "format": "GeoJSON",
+      "bytes": 165523,
+      "sha256": "8e8e4854ca11260f2fc720eb4fa5cd29581e6829b674cd3b1dde93a36dbbcb26",
+      "source_path": "_local/data/external/acikkaynak/eksik-iller-ilce-bazli/60-tokat/ilce/60-tokat-1584-resadiye-mahalle-poligonlari.geojson"
+    },
+    {
+      "path": "source/mahalle-manual/60-tokat/raw/60-tokat-1679-merkez-mahalle-poligonlari.geojson",
+      "format": "GeoJSON",
+      "bytes": 240838,
+      "sha256": "1f34bb683b8534534fac76afb285a271e8b6d09fce2783ba0fcfa0ebb47422b6",
+      "source_path": "_local/data/external/acikkaynak/eksik-iller-ilce-bazli/60-tokat/ilce/60-tokat-1679-merkez-mahalle-poligonlari.geojson"
+    },
+    {
+      "path": "source/mahalle-manual/60-tokat/raw/60-tokat-1690-turhal-mahalle-poligonlari.geojson",
+      "format": "GeoJSON",
+      "bytes": 117066,
+      "sha256": "9897720ae2a0998b2cf8809b7fe16440f80840432fb87ebf5071046019b25d4a",
+      "source_path": "_local/data/external/acikkaynak/eksik-iller-ilce-bazli/60-tokat/ilce/60-tokat-1690-turhal-mahalle-poligonlari.geojson"
+    },
+    {
+      "path": "source/mahalle-manual/60-tokat/raw/60-tokat-1740-zile-mahalle-poligonlari.geojson",
+      "format": "GeoJSON",
+      "bytes": 261113,
+      "sha256": "5a467f1b336ec3967c83f5189f52820e4703a6eaffe6679b63c7558d140fa5e0",
+      "source_path": "_local/data/external/acikkaynak/eksik-iller-ilce-bazli/60-tokat/ilce/60-tokat-1740-zile-mahalle-poligonlari.geojson"
+    },
+    {
+      "path": "source/mahalle-manual/60-tokat/raw/60-tokat-1834-pazar-mahalle-poligonlari.geojson",
+      "format": "GeoJSON",
+      "bytes": 39901,
+      "sha256": "085fccb798b6f44883a7efff112f479630d5c6d6b09fcd0147ffb2884526ea66",
+      "source_path": "_local/data/external/acikkaynak/eksik-iller-ilce-bazli/60-tokat/ilce/60-tokat-1834-pazar-mahalle-poligonlari.geojson"
+    },
+    {
+      "path": "source/mahalle-manual/60-tokat/raw/60-tokat-1858-yesilyurt-mahalle-poligonlari.geojson",
+      "format": "GeoJSON",
+      "bytes": 36108,
+      "sha256": "601f3410dd856f60e3203989f844aaff44135508179342efd912b452be43266b",
+      "source_path": "_local/data/external/acikkaynak/eksik-iller-ilce-bazli/60-tokat/ilce/60-tokat-1858-yesilyurt-mahalle-poligonlari.geojson"
+    },
+    {
+      "path": "source/mahalle-manual/60-tokat/raw/60-tokat-1883-basciftlik-mahalle-poligonlari.geojson",
+      "format": "GeoJSON",
+      "bytes": 26070,
+      "sha256": "f71f17b97f42849d9d1d3f7e8ad76cdc5a1094b4301d061c6bbe70df47753129",
+      "source_path": "_local/data/external/acikkaynak/eksik-iller-ilce-bazli/60-tokat/ilce/60-tokat-1883-basciftlik-mahalle-poligonlari.geojson"
+    },
+    {
+      "path": "source/mahalle-manual/60-tokat/raw/60-tokat-1987-sulusaray-mahalle-poligonlari.geojson",
+      "format": "GeoJSON",
+      "bytes": 35684,
+      "sha256": "0f5c8119a5aa65f2986ba734a00eba9475d8fa09287f4db2bf32c99acda5f9aa",
+      "source_path": "_local/data/external/acikkaynak/eksik-iller-ilce-bazli/60-tokat/ilce/60-tokat-1987-sulusaray-mahalle-poligonlari.geojson"
+    },
+    {
+      "path": "source/mahalle-manual/60-tokat/raw/tokat-mahalle.kml",
+      "format": "KML",
+      "bytes": 1802904,
+      "sha256": "06718ecf9b3424db2d8e4130e21786bbf032ec8a7ce47ea2fbdcf2b54b55a8da",
+      "derived_from": "User-reviewed 943-feature Tokat KML; three component transfers applied and source/type metadata added for publication."
+    }
+  ],
+  "notes": [
+    "Publish as Manuel Kaynak. User confirmed unresolved name-to-official-ID mappings do not block publication; source-only records may use stable source IDs.",
+    "User-approved transfers: Değeryer small component to Sarıören; Babaköy lower component to Karadere; Aydınlar small component to Birlik. Other reviewed multipart geometries are retained.",
+    "Twelve user-assigned new settlement IDs are retained in the publication KML."
+  ]
+}

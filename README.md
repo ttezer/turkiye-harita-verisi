@@ -130,7 +130,7 @@ kaynağı bulunan illerin ilçe kapsamını gösterir.
 | Şanlıurfa | 0/13 | %0,0 |
 | Şırnak | 7/7 | %100,0 |
 | Tekirdağ | 11/11 | %100,0 |
-| Tokat | 0/12 | %0,0 |
+| Tokat | 12/12 | %100,0 |
 | Trabzon | 18/18 | %100,0 |
 | Tunceli | 8/8 | %100,0 |
 | Uşak | 6/6 | %100,0 |

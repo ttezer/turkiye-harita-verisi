@@ -1,6 +1,6 @@
 {
   "description": "Yayinlanabilir acik veri adaylari. Ham veri yerine kaynak ve karar manifesti tutulur.",
-  "last_reviewed": "2026-12-04",
+  "last_reviewed": "2026-12-06",
   "policy": {
     "publishable": "Acik veri portali/lisansli indirilebilir kaynak olarak teyit edilen veri.",
     "verification_only": "Goruntulenebilir veya teknik olarak erisilebilir ama yeniden yayim izni net olmayan kaynak.",
@@ -918,6 +918,25 @@
       ],
       "note": "8 ilçe; 47 mahalle, 362 köy ve mahalle/köy sayımına dahil olmayan ayrı türde 1 OSB. Mazgirt Yeni kaydı kullanıcı onayıyla Yenimahalle olarak eşleştirildi.",
       "license": "Belirtilmemiş; kaynak raporunda lisans adı/URL yok"
+    },
+    {
+      "province": "Tokat",
+      "province_code": 60,
+      "source_name": "Manuel Kaynak",
+      "source_url": null,
+      "province_geometry": false,
+      "district_geometry": false,
+      "settlement_geometry": true,
+      "formats": [
+        "GeoJSON",
+        "KML"
+      ],
+      "publishable": true,
+      "local_manifests": [
+        "source/mahalle-manual/60-tokat/manifest.json"
+      ],
+      "note": "12 ilçe; 939 mahalle/köy yerleşim geometrisi ve mülki idare sayımına katılmayan ayrı türde 4 OSB poligonu. Eşleşmeyen kayıtlar kullanıcı kararıyla kaynak ID’leriyle yayımlanır.",
+      "license": "Belirtilmemiş; sağlanan kaynak raporunda lisans adı/URL yok"
     }
   ],
   "partial_sources": []

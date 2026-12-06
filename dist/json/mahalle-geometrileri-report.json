@@ -1,6 +1,6 @@
 {
-  "source_count": 54,
-  "geometry_count": 32808,
+  "source_count": 55,
+  "geometry_count": 33751,
   "geometry_repair_count": 5,
   "geometry_repairs": [
     {
@@ -1305,6 +1305,15 @@
       "district_name": "Çankırı",
       "polygon_count": 2,
       "max_dist_deg": 0.147
+    },
+    {
+      "id": "TR-Y-60-007-K-0002",
+      "name": "Akdoğmuş",
+      "province_id": "TR-P-60",
+      "district_id": "TR-D-60-007",
+      "district_name": "Reşadiye",
+      "polygon_count": 2,
+      "max_dist_deg": 0.15
     }
   ],
   "sources": [
@@ -2883,6 +2892,45 @@
         "Mazgirt / Yeni source feature kullanıcı onayıyla Yenimahalle resmi kaydına eşleştirildi.",
         "Merkez ilçe haritada Tunceli olarak adlandırılır."
       ]
+    },
+    {
+      "province_id": "TR-P-60",
+      "province_name": "Tokat",
+      "source_name": "Manuel Kaynak",
+      "source_label": "Manuel Kaynak",
+      "format": "local_kml",
+      "source_feature_count": 943,
+      "matched_count": 943,
+      "unmatched": [],
+      "ambiguous": [],
+      "skipped": [],
+      "osb_areas": [
+        {
+          "raw_name": "Kelkit Osb",
+          "district_id": "TR-D-60-004",
+          "district_name": "Erbaa",
+          "osb_id": "TR-Y-60-004-OSB-KELKITOSB"
+        },
+        {
+          "raw_name": "Niksar Osb",
+          "district_id": "TR-D-60-005",
+          "district_name": "Niksar",
+          "osb_id": "TR-Y-60-005-OSB-NIKSAROSB"
+        },
+        {
+          "raw_name": "Bedestenlioğlu Osb",
+          "district_id": "TR-D-60-009",
+          "district_name": "Tokat",
+          "osb_id": "TR-Y-60-009-OSB-BEDESTENLIOGLUOSB"
+        },
+        {
+          "raw_name": "Organize Sanayi Bölgesi",
+          "district_id": "TR-D-60-010",
+          "district_name": "Turhal",
+          "osb_id": "TR-Y-60-010-OSB-ORGANIZESANAYIBOLGESI"
+        }
+      ],
+      "source_only_count": 61
     }
   ]
 }
