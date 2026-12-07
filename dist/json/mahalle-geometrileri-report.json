@@ -1,6 +1,6 @@
 {
-  "source_count": 55,
-  "geometry_count": 33751,
+  "source_count": 56,
+  "geometry_count": 35220,
   "geometry_repair_count": 5,
   "geometry_repairs": [
     {
@@ -1314,6 +1314,24 @@
       "district_name": "Reşadiye",
       "polygon_count": 2,
       "max_dist_deg": 0.15
+    },
+    {
+      "id": "TR-Y-63-004-M-0023",
+      "name": "Ensar",
+      "province_id": "TR-P-63",
+      "district_id": "TR-D-63-004",
+      "district_name": "Ceylanpınar",
+      "polygon_count": 2,
+      "max_dist_deg": 0.253
+    },
+    {
+      "id": "TR-Y-63-008-M-0063",
+      "name": "Gözcü",
+      "province_id": "TR-P-63",
+      "district_id": "TR-D-63-008",
+      "district_name": "Harran",
+      "polygon_count": 2,
+      "max_dist_deg": 0.123
     }
   ],
   "sources": [
@@ -2931,6 +2949,26 @@
         }
       ],
       "source_only_count": 61
+    },
+    {
+      "province_id": "TR-P-63",
+      "province_name": "Şanlıurfa",
+      "source_name": "Manuel Kaynak",
+      "source_label": "Manuel Kaynak",
+      "format": "local_kml",
+      "source_feature_count": 1469,
+      "matched_count": 1469,
+      "unmatched": [],
+      "ambiguous": [],
+      "skipped": [],
+      "osb_areas": [
+        {
+          "raw_name": "Koçören Osb",
+          "district_id": "TR-D-63-005",
+          "district_name": "Eyyübiye",
+          "osb_id": "TR-Y-63-005-OSB-KOCORENOSB"
+        }
+      ]
     }
   ]
 }

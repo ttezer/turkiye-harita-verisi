@@ -1,0 +1,141 @@
+{
+  "dataset_id": "sanliurfa-mahalle-poligonlari",
+  "source_role": "manual_settlement_geometry",
+  "scope": "province",
+  "country": "TR",
+  "province_code": 63,
+  "province_name": "Şanlıurfa",
+  "admin_levels": [
+    "settlement"
+  ],
+  "source_name": "Manuel Kaynak",
+  "source_url": null,
+  "accessed_at": "2026-11-23",
+  "retrieval_method": "User-designated local district polygon GeoJSON snapshots. Source names are retained exactly as user-confirmed.",
+  "license_name": "Not specified in supplied source report",
+  "license_id": null,
+  "license_url": null,
+  "publishability_status": "publishable",
+  "primary_for": [
+    "sanliurfa_settlement_geometry"
+  ],
+  "source_feature_count": 1469,
+  "settlement_geometry_count": 1468,
+  "source_only_feature_count": 42,
+  "osb_geometry_count": 1,
+  "district_count": 13,
+  "feature_types": {
+    "mahalle": 1468,
+    "osb": 1
+  },
+  "geometry_types": [
+    "Polygon",
+    "MultiPolygon"
+  ],
+  "resources": [
+    {
+      "path": "source/mahalle-manual/63-sanliurfa/raw/63-sanliurfa-1115-akcakale-mahalle-poligonlari.geojson",
+      "format": "GeoJSON",
+      "bytes": 397210,
+      "sha256": "001145de034c0510017ec457d300f6fe423839157f95e9429665378e372df48a",
+      "source_path": "_local/data/external/acikkaynak/eksik-iller-ilce-bazli/63-sanliurfa/ilce/63-sanliurfa-1115-akcakale-mahalle-poligonlari.geojson"
+    },
+    {
+      "path": "source/mahalle-manual/63-sanliurfa/raw/63-sanliurfa-1194-birecik-mahalle-poligonlari.geojson",
+      "format": "GeoJSON",
+      "bytes": 357064,
+      "sha256": "49d0d8384bb6b933af8fa370e2cbf66381682f9e4799cef937ebb7e9d523edbf",
+      "source_path": "_local/data/external/acikkaynak/eksik-iller-ilce-bazli/63-sanliurfa/ilce/63-sanliurfa-1194-birecik-mahalle-poligonlari.geojson"
+    },
+    {
+      "path": "source/mahalle-manual/63-sanliurfa/raw/63-sanliurfa-1209-bozova-mahalle-poligonlari.geojson",
+      "format": "GeoJSON",
+      "bytes": 473352,
+      "sha256": "116bfe30c60dcf0da68c642e4330b02955976310316945ae1ddf3d4c3406e560",
+      "source_path": "_local/data/external/acikkaynak/eksik-iller-ilce-bazli/63-sanliurfa/ilce/63-sanliurfa-1209-bozova-mahalle-poligonlari.geojson"
+    },
+    {
+      "path": "source/mahalle-manual/63-sanliurfa/raw/63-sanliurfa-1220-ceylanpinar-mahalle-poligonlari.geojson",
+      "format": "GeoJSON",
+      "bytes": 135493,
+      "sha256": "265d66060f21fc02f6f35c6c6ac0c2070e9361e8b325048b6b6a975a2c5d6064",
+      "source_path": "_local/data/external/acikkaynak/eksik-iller-ilce-bazli/63-sanliurfa/ilce/63-sanliurfa-1220-ceylanpinar-mahalle-poligonlari.geojson"
+    },
+    {
+      "path": "source/mahalle-manual/63-sanliurfa/raw/63-sanliurfa-1378-halfeti-mahalle-poligonlari.geojson",
+      "format": "GeoJSON",
+      "bytes": 277865,
+      "sha256": "941efb8914d5edc8f8438c04ca3a4b7e41b2cfa448f5758ba7279ebe04bd8895",
+      "source_path": "_local/data/external/acikkaynak/eksik-iller-ilce-bazli/63-sanliurfa/ilce/63-sanliurfa-1378-halfeti-mahalle-poligonlari.geojson"
+    },
+    {
+      "path": "source/mahalle-manual/63-sanliurfa/raw/63-sanliurfa-1393-hilvan-mahalle-poligonlari.geojson",
+      "format": "GeoJSON",
+      "bytes": 317011,
+      "sha256": "445a1e7babd18cb4d8b36d9cdb6e2ca24033ba45dc1a3fbcf6ebaaee5492789f",
+      "source_path": "_local/data/external/acikkaynak/eksik-iller-ilce-bazli/63-sanliurfa/ilce/63-sanliurfa-1393-hilvan-mahalle-poligonlari.geojson"
+    },
+    {
+      "path": "source/mahalle-manual/63-sanliurfa/raw/63-sanliurfa-1630-siverek-mahalle-poligonlari.geojson",
+      "format": "GeoJSON",
+      "bytes": 805293,
+      "sha256": "fb541f26d8b168f98f5dec5489c0b3c9b791548bb35da6e2ad36c50abd030654",
+      "source_path": "_local/data/external/acikkaynak/eksik-iller-ilce-bazli/63-sanliurfa/ilce/63-sanliurfa-1630-siverek-mahalle-poligonlari.geojson"
+    },
+    {
+      "path": "source/mahalle-manual/63-sanliurfa/raw/63-sanliurfa-1643-suruc-mahalle-poligonlari.geojson",
+      "format": "GeoJSON",
+      "bytes": 354964,
+      "sha256": "c5c2e39a64c1d252628a1affbc94dc7231c9fa6c6372bb0761238f5486ba9b83",
+      "source_path": "_local/data/external/acikkaynak/eksik-iller-ilce-bazli/63-sanliurfa/ilce/63-sanliurfa-1643-suruc-mahalle-poligonlari.geojson"
+    },
+    {
+      "path": "source/mahalle-manual/63-sanliurfa/raw/63-sanliurfa-1713-viransehir-mahalle-poligonlari.geojson",
+      "format": "GeoJSON",
+      "bytes": 546693,
+      "sha256": "c13133e25b68dc7c76dc4f874e3686fc4fb4816cebd911efe1b0f2a520e9bc59",
+      "source_path": "_local/data/external/acikkaynak/eksik-iller-ilce-bazli/63-sanliurfa/ilce/63-sanliurfa-1713-viransehir-mahalle-poligonlari.geojson"
+    },
+    {
+      "path": "source/mahalle-manual/63-sanliurfa/raw/63-sanliurfa-1800-harran-mahalle-poligonlari.geojson",
+      "format": "GeoJSON",
+      "bytes": 507898,
+      "sha256": "a691252422829a325c96af1af553cf9c5de0c4d48269ce03a507789e3df33e74",
+      "source_path": "_local/data/external/acikkaynak/eksik-iller-ilce-bazli/63-sanliurfa/ilce/63-sanliurfa-1800-harran-mahalle-poligonlari.geojson"
+    },
+    {
+      "path": "source/mahalle-manual/63-sanliurfa/raw/63-sanliurfa-2091-eyyubiye-mahalle-poligonlari.geojson",
+      "format": "GeoJSON",
+      "bytes": 561533,
+      "sha256": "cd4affdd32a49df59cca7e1aa935c6872fd860d70429a8cb3da23a05143e8be9",
+      "source_path": "_local/data/external/acikkaynak/eksik-iller-ilce-bazli/63-sanliurfa/ilce/63-sanliurfa-2091-eyyubiye-mahalle-poligonlari.geojson"
+    },
+    {
+      "path": "source/mahalle-manual/63-sanliurfa/raw/63-sanliurfa-2092-haliliye-mahalle-poligonlari.geojson",
+      "format": "GeoJSON",
+      "bytes": 640035,
+      "sha256": "dc1b2d9a46c754d344a593dfd7929b5003bf69d6413d71c7347fa510b6b313b1",
+      "source_path": "_local/data/external/acikkaynak/eksik-iller-ilce-bazli/63-sanliurfa/ilce/63-sanliurfa-2092-haliliye-mahalle-poligonlari.geojson"
+    },
+    {
+      "path": "source/mahalle-manual/63-sanliurfa/raw/63-sanliurfa-2093-karakopru-mahalle-poligonlari.geojson",
+      "format": "GeoJSON",
+      "bytes": 432475,
+      "sha256": "7a281405cb100b596f08418f12f41f5549bcdeb410718ade09fc1c5e2ef6a4b1",
+      "source_path": "_local/data/external/acikkaynak/eksik-iller-ilce-bazli/63-sanliurfa/ilce/63-sanliurfa-2093-karakopru-mahalle-poligonlari.geojson"
+    },
+    {
+      "path": "source/mahalle-manual/63-sanliurfa/raw/sanliurfa-mahalle.kml",
+      "format": "KML",
+      "bytes": 2151046,
+      "sha256": "2d1ac638d144bd30d7d5b670879512613f7701f794e6df16dfbc932d80680eba",
+      "derived_from": "The 13 user-designated district polygon GeoJSON snapshots; names retained exactly."
+    }
+  ],
+  "notes": [
+    "Publish source label as Manuel Kaynak. Preserve source names without normalization or renaming.",
+    "Koçören Osb is a separate osb feature and is excluded from mahalle counts.",
+    "Source-only features receive deterministic generated IDs when they do not uniquely match the reference records.",
+    "User confirmed Haliliye / Yeşildere, Hilvan / Nasreddin, and Viranşehir / Acarlar are not actual neighborhoods; do not add geometry for these reference entries."
+  ]
+}

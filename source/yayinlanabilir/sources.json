@@ -1,6 +1,6 @@
 {
   "description": "Yayinlanabilir acik veri adaylari. Ham veri yerine kaynak ve karar manifesti tutulur.",
-  "last_reviewed": "2026-12-06",
+  "last_reviewed": "2026-12-07",
   "policy": {
     "publishable": "Acik veri portali/lisansli indirilebilir kaynak olarak teyit edilen veri.",
     "verification_only": "Goruntulenebilir veya teknik olarak erisilebilir ama yeniden yayim izni net olmayan kaynak.",
@@ -936,6 +936,25 @@
         "source/mahalle-manual/60-tokat/manifest.json"
       ],
       "note": "12 ilçe; 939 mahalle/köy yerleşim geometrisi ve mülki idare sayımına katılmayan ayrı türde 4 OSB poligonu. Eşleşmeyen kayıtlar kullanıcı kararıyla kaynak ID’leriyle yayımlanır.",
+      "license": "Belirtilmemiş; sağlanan kaynak raporunda lisans adı/URL yok"
+    },
+    {
+      "province": "Şanlıurfa",
+      "province_code": 63,
+      "source_name": "Manuel Kaynak",
+      "source_url": null,
+      "province_geometry": false,
+      "district_geometry": false,
+      "settlement_geometry": true,
+      "formats": [
+        "GeoJSON",
+        "KML"
+      ],
+      "publishable": true,
+      "local_manifests": [
+        "source/mahalle-manual/63-sanliurfa/manifest.json"
+      ],
+      "note": "13 ilçe; 1.468 mahalle geometrisi ve mülki idare sayımına katılmayan ayrı türde 1 OSB poligonu. Kaynak adları aynen korunmuştur.",
       "license": "Belirtilmemiş; sağlanan kaynak raporunda lisans adı/URL yok"
     }
   ],
