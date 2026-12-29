@@ -1,0 +1,8 @@
+# GitHub Pages only publishes the browser application and its runtime data.
+# The repository also contains source archives used by the
+# data pipeline; publishing those files makes the Pages artifact unnecessarily
+# large and slows the deployment synchronization step.
+exclude:
+  - source/hdx
+  - source/mahalle-manual
+  - source/yayinlanabilir/municipal

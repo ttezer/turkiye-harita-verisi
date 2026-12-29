@@ -1,0 +1,204 @@
+{
+  "issue_labels": {
+    "source_geometry_error": "Kaynak geometri sorunu",
+    "cross_district_geometry": "Çapraz ilçe şüphesi",
+    "unverified_geometry": "Elle doğrulama bekliyor",
+    "duplicate_geometry": "Mükerrer geometri şüphesi",
+    "same_name_overlap": "Aynı isimli çakışan kayıtlar",
+    "duplicate_name": "Mükerrer ad",
+    "count_mismatch": "Kayıt sayısı uyuşmazlığı",
+    "manual_quality_note": "Elle incelenmiş kalite notu",
+    "limited_source_coverage": "Sınırlı kaynak kapsamı",
+    "valid_far_multipolygon": "Doğrulanmış uzak veya parçalı geometri",
+    "osb_area": "OSB / Sanayi Alanı - Mahalle Listesi Dışı",
+    "geometry_repair": "İç İçe Polygon Düzeltildi",
+    "far_multipolygon": "Uzak Parçalı Polygon - Kaynak Hatası Olabilir"
+  },
+  "notes": [
+    {
+      "province_id": "TR-P-16",
+      "province_name": "Bursa",
+      "issue": "manual_quality_note",
+      "status": "resolved",
+      "reviewed_at": "2026-11-16",
+      "note": "Bursa Açık Veri kaynağı yeniden kontrol edildi. Mahalle eşleşmeleri tamam; OSB kayıtları mahalle dışı özel alan olarak ayrı tutuluyor."
+    },
+    {
+      "province_id": "TR-P-58",
+      "province_name": "Sivas",
+      "issue": "limited_source_coverage",
+      "status": "resolved",
+      "reviewed_at": "2026-12-28",
+      "note": "Manuel Kaynak 17 ilçeyi kapsıyor. İdari referans karşılaştırmasında Dündar Hafik görünüyor; kullanıcı kararıyla Doğanşar korundu. OSB ayrı türde gösteriliyor."
+    },
+    {
+      "province_id": "TR-P-48",
+      "province_name": "Muğla",
+      "district_id": "TR-D-48-004",
+      "district_name": "Fethiye",
+      "settlement_id": "TR-Y-48-004-M-0038",
+      "settlement_name": "Yakacık",
+      "issue": "cross_district_geometry",
+      "status": "open",
+      "reviewed_at": "2026-04-22",
+      "note": "İkinci uzak polygon çapraz ilçe şüphesi taşıyor.",
+      "source_report": "archive/kamu-kaynak/yerlesim/quality-report.json"
+    },
+    {
+      "province_id": "TR-P-48",
+      "province_name": "Muğla",
+      "district_id": "TR-D-48-004",
+      "district_name": "Fethiye",
+      "settlement_id": "TR-Y-48-004-M-0029",
+      "settlement_name": "Koruköy",
+      "issue": "valid_far_multipolygon",
+      "status": "verified_ok",
+      "reviewed_at": "2026-04-22",
+      "note": "Uzak çok parçalı geometri doğrulandı; doğru kabul edildi.",
+      "source_report": "archive/kamu-kaynak/yerlesim/quality-report.json"
+    },
+    {
+      "province_id": "TR-P-48",
+      "province_name": "Muğla",
+      "district_id": "TR-D-48-004",
+      "district_name": "Fethiye",
+      "issue": "manual_quality_note",
+      "status": "verified_ok",
+      "reviewed_at": "2026-04-22",
+      "note": "Yeşilüzümlü-İncirköy, Çiftlik-Karagedik ve Menteşeoğlu-Karaculha kontrol edildi; sorun yok.",
+      "settlements": [
+        { "settlement_id": "TR-Y-48-004-M-0041", "settlement_name": "Yeşilüzümlü" },
+        { "settlement_id": "TR-Y-48-004-M-0017", "settlement_name": "İncirköy" },
+        { "settlement_id": "TR-Y-48-004-M-0008", "settlement_name": "Çiftlik" },
+        { "settlement_id": "TR-Y-48-004-M-0022", "settlement_name": "Karagedik" },
+        { "settlement_id": "TR-Y-48-004-M-0030", "settlement_name": "Menteşeoğlu" },
+        { "settlement_id": "TR-Y-48-004-M-0021", "settlement_name": "Karaculha" }
+      ],
+      "source_report": "archive/kamu-kaynak/yerlesim/quality-report.json"
+    },
+    {
+      "province_id": "TR-P-48",
+      "province_name": "Muğla",
+      "district_id": "TR-D-48-003",
+      "district_name": "Datça",
+      "settlement_id": "TR-Y-48-003-M-0001",
+      "settlement_name": "Cumalı",
+      "issue": "valid_far_multipolygon",
+      "status": "verified_ok",
+      "reviewed_at": "2026-04-22",
+      "note": "Uzak ada parçaları doğru kabul edildi.",
+      "source_report": "archive/kamu-kaynak/yerlesim/quality-report.json"
+    },
+    {
+      "province_id": "TR-P-48",
+      "province_name": "Muğla",
+      "district_id": "TR-D-48-009",
+      "district_name": "Milas",
+      "settlement_id": "TR-Y-48-009-M-0022",
+      "settlement_name": "Bozbuk",
+      "issue": "valid_far_multipolygon",
+      "status": "verified_ok",
+      "reviewed_at": "2026-04-22",
+      "note": "Uzak ada parçaları doğru kabul edildi.",
+      "source_report": "archive/kamu-kaynak/yerlesim/quality-report.json"
+    },
+    {
+      "province_id": "TR-P-48",
+      "province_name": "Muğla",
+      "district_id": "TR-D-48-001",
+      "district_name": "Bodrum",
+      "issue": "unverified_geometry",
+      "status": "open",
+      "reviewed_at": "2026-04-22",
+      "note": "Uzak ada parçaları doğal olabilir; elle doğrulama bekliyor.",
+      "source_report": "archive/kamu-kaynak/yerlesim/quality-report.json"
+    },
+    {
+      "province_id": "TR-P-48",
+      "province_name": "Muğla",
+      "district_id": "TR-D-48-008",
+      "district_name": "Menteşe",
+      "issue": "manual_quality_note",
+      "status": "verified_ok",
+      "reviewed_at": "2026-04-22",
+      "note": "Kritik sorun görülmedi.",
+      "source_report": "archive/kamu-kaynak/yerlesim/quality-report.json"
+    },
+    {
+      "province_id": "TR-P-22",
+      "province_name": "Edirne",
+      "district_id": "TR-D-22-005",
+      "district_name": "Keşan",
+      "issue": "manual_quality_note",
+      "status": "open",
+      "reviewed_at": "2026-04-27",
+      "note": "Keşan / Yenimescit: KML kaynağında mevcut ancak resmi yerleşim listesinde (e-İçişleri) karşılığı bulunmadığından geometri çizilmemektedir."
+    },
+    {
+      "province_id": "TR-P-22",
+      "province_name": "Edirne",
+      "district_id": "TR-D-22-008",
+      "district_name": "Süloğlu",
+      "issue": "osb_area",
+      "status": "open",
+      "reviewed_at": "2026-04-27",
+      "note": "Süloğlu / Organize Sanayi Bölgesi: Mahalle kaydı değil, OSB alanıdır. Bu not görünümden bağımsız sınıflandırma uyarısıdır; mahalle katmanında görünse bile resmi mahalle kaydı gibi değerlendirilmemelidir."
+    },
+    {
+      "province_id": "TR-P-06",
+      "province_name": "Ankara",
+      "district_id": "TR-D-06-003",
+      "district_name": "Ayaş",
+      "settlement_id": "TR-Y-06-003-M-0014",
+      "settlement_name": "Gençali",
+      "issue": "unverified_geometry",
+      "status": "open",
+      "reviewed_at": "2026-04-27",
+      "note": "Gençali geometrisinin centroidi yaklaşık 31.99 lon, diğer Ayaş mahallelerinden yaklaşık 14 km batıda. Oltan ile komşu olması bekleniyor ancak geometri uzakta görünüyor. Manuel doğrulama gerekli."
+    },
+    {
+      "province_id": "TR-P-16",
+      "province_name": "Bursa",
+      "district_id": "TR-D-16-012",
+      "district_name": "Nilüfer",
+      "settlement_name": "Hasanağa",
+      "issue": "unverified_geometry",
+      "status": "resolved",
+      "reviewed_at": "2026-11-16",
+      "note": "Bursa Açık Veri kaynağı yeniden kontrol edildi. Hasanağa kimliği ve geometri kaynağıyla uyumlu; QC yalnızca çok küçük sınır kesişimleri gösteriyor, anlamlı mahalle/OSB çakışması yok."
+    },
+    {
+      "province_id": "TR-P-42",
+      "province_name": "Konya",
+      "district_id": "TR-D-42-030",
+      "district_name": "Yalıhüyük",
+      "issue": "unverified_geometry",
+      "status": "open",
+      "reviewed_at": "2026-05-06",
+      "note": "Yalıhüyük ilçesindeki mahalle polygonlarının ilçe merkezi ve yerleşim dağılımı ile tutarsız göründüğü bildirildi. İlçe genelinde geometri doğrulaması gerekiyor."
+    },
+    {
+      "province_id": "TR-P-52",
+      "province_name": "Ordu",
+      "district_id": "TR-D-52-013",
+      "district_name": "Kabataş",
+      "settlement_name": "Alankent",
+      "issue": "unverified_geometry",
+      "status": "open",
+      "reviewed_at": "2026-05-06",
+      "note": "Alankent mahallesi 3 parça ve dağınık görünüyor. Çok parçalı geometri kaynağı manuel doğrulama bekliyor."
+    },
+    {
+      "province_id": "TR-P-61",
+      "province_name": "Trabzon",
+      "district_id": "TR-D-61-008",
+      "district_name": "Düzköy",
+      "settlement_id": "TR-Y-61-008-M-0011",
+      "settlement_name": "Çayırbağı Zeliha",
+      "issue": "unverified_geometry",
+      "status": "resolved",
+      "reviewed_at": "2026-11-29",
+      "note": "Kullanıcı kontrolünde Çayırbağı Zeliha poligonunda hata görülmedi. Düzköy ilçe poligonu mahalle geometrilerinin çoğuyla tam örtüşmediğinden önceki karşılaştırma Zeliha'ya özgü hata kanıtı sayılmadı; not kapatıldı."
+    }
+  ]
+}

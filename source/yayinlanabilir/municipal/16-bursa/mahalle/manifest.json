@@ -1,0 +1,33 @@
+{
+  "dataset_id": "bursa-mahalle-sinirlari",
+  "source_role": "municipal_settlement_geometry",
+  "scope": "province",
+  "country": "TR",
+  "province_code": 16,
+  "province_name": "Bursa",
+  "admin_levels": ["settlement"],
+  "source_name": "Bursa Acik Yesil Platformu - Mahalle Sinirlari",
+  "source_url": "https://acikyesil.bursa.bel.tr/dataset/mahalle-sinirlari",
+  "resource_url": "https://bapi.bursa.bel.tr/apigateway/bbbAcikVeri_Cbs/Mahalle",
+  "accessed_at": "2026-11-16",
+  "retrieval_method": "direct_resource_download",
+  "license_name": "Bursa Acik Yesil Lisansi",
+  "license_id": "ulasav-license",
+  "license_url": "https://acikyesil.bursa.bel.tr/license",
+  "publishability_status": "publishable",
+  "primary_for": ["bursa_settlement_geometry"],
+  "feature_count": 1074,
+  "unique_name_count": 924,
+  "geometry_types": ["MultiPolygon"],
+  "resources": [
+    {
+      "path": "source/yayinlanabilir/municipal/16-bursa/mahalle/raw/bursa-mahalle-sinirlari.geojson",
+      "format": "GeoJSON",
+      "bytes": 7306726,
+      "sha256": "cec7316506d5c62be2d0a86a6bf018690ffe9cb64a4567c72f40e070959f0c84"
+    }
+  ],
+  "notes": [
+    "Kaynak MAKS alanlari ve belediye CBS niteliklerini icerir. Ilce esleme icin ILCE_ADI/KIMLIKNO alanlari kullanilir; kaynak EPSG:2320 koordinat sisteminden donusturulur."
+  ]
+}

@@ -1,0 +1,655 @@
+{
+  "description": "Sitede mahalle verisi gösterilen iller ve veri kaynakları. publishable: true, ilin sitede açık olduğunu belirtir; kullanım izni anlamına gelmez.",
+  "province_sources": [
+    {
+      "province": "Adana",
+      "province_code": 1,
+      "source_name": "Manuel Kaynak",
+      "source_url": null,
+      "license": "Manuel Kaynak",
+      "publishable": true
+    },
+    {
+      "province": "Adıyaman",
+      "province_code": 2,
+      "source_name": "Manuel Kaynak",
+      "source_url": null,
+      "license": "Manuel Kaynak",
+      "publishable": true
+    },
+    {
+      "province": "Afyonkarahisar",
+      "province_code": 3,
+      "source_name": "Manuel Kaynak",
+      "source_url": null,
+      "license": "Manuel Kaynak",
+      "publishable": true
+    },
+    {
+      "province": "Ağrı",
+      "province_code": 4,
+      "source_name": "Manuel Kaynak",
+      "source_url": null,
+      "license": "Manuel Kaynak",
+      "publishable": true
+    },
+    {
+      "province": "Amasya",
+      "province_code": 5,
+      "source_name": "Manuel Kaynak",
+      "source_url": null,
+      "license": "Manuel Kaynak",
+      "publishable": true
+    },
+    {
+      "province": "Ankara",
+      "province_code": 6,
+      "source_name": "Ankara Buyuksehir Belediyesi Seffaf Ankara Acik Veri Platformu",
+      "source_url": "https://seffaf.ankara.bel.tr/",
+      "license": "Seffaf Ankara Acik Veri Lisansi / Creative Commons Attribution 4.0 International",
+      "publishable": true
+    },
+    {
+      "province": "Antalya",
+      "province_code": 7,
+      "source_name": "Manuel Kaynak",
+      "source_url": null,
+      "license": "Manuel Kaynak",
+      "publishable": true
+    },
+    {
+      "province": "Artvin",
+      "province_code": 8,
+      "source_name": "Manuel Kaynak",
+      "source_url": null,
+      "license": "Manuel Kaynak",
+      "publishable": true
+    },
+    {
+      "province": "Aydin",
+      "province_code": 9,
+      "source_name": "Manuel Kaynak",
+      "source_url": null,
+      "license": "Manuel Kaynak",
+      "publishable": true
+    },
+    {
+      "province": "Balikesir",
+      "province_code": 10,
+      "source_name": "Manuel Kaynak",
+      "source_url": null,
+      "license": "Manuel Kaynak",
+      "publishable": true
+    },
+    {
+      "province": "Bilecik",
+      "province_code": 11,
+      "source_name": "Manuel Kaynak",
+      "source_url": null,
+      "license": "Manuel Kaynak",
+      "publishable": true
+    },
+    {
+      "province": "Bingöl",
+      "province_code": 12,
+      "source_name": "Manuel Kaynak",
+      "source_url": null,
+      "license": "Manuel Kaynak",
+      "publishable": true
+    },
+    {
+      "province": "Bitlis",
+      "province_code": 13,
+      "source_name": "Manuel Kaynak",
+      "source_url": null,
+      "license": "Manuel Kaynak",
+      "publishable": true
+    },
+    {
+      "province": "Bolu",
+      "province_code": 14,
+      "source_name": "Manuel Kaynak",
+      "source_url": null,
+      "license": "Manuel Kaynak",
+      "publishable": true
+    },
+    {
+      "province": "Burdur",
+      "province_code": 15,
+      "source_name": "Manuel Kaynak",
+      "source_url": null,
+      "license": "Manuel Kaynak",
+      "publishable": true
+    },
+    {
+      "province": "Bursa",
+      "province_code": 16,
+      "source_name": "Bursa Acik Yesil Platformu",
+      "source_url": "https://acikyesil.bursa.bel.tr/",
+      "license": "Bursa Acik Yesil Lisansi",
+      "publishable": true
+    },
+    {
+      "province": "Canakkale",
+      "province_code": 17,
+      "source_name": "Manuel Kaynak",
+      "source_url": null,
+      "license": "Manuel Kaynak",
+      "publishable": true
+    },
+    {
+      "province": "Çankırı",
+      "province_code": 18,
+      "source_name": "Manuel Kaynak",
+      "source_url": null,
+      "license": "Manuel Kaynak",
+      "publishable": true
+    },
+    {
+      "province": "Çorum",
+      "province_code": 19,
+      "source_name": "Manuel Kaynak",
+      "source_url": null,
+      "license": "Manuel Kaynak",
+      "publishable": true
+    },
+    {
+      "province": "Denizli",
+      "province_code": 20,
+      "source_name": "Denizli Acik Veri Platformu",
+      "source_url": "https://acikveri.denizli.bel.tr/dataset/denizli-ili-mahalle-sinirlari",
+      "license": "Denizli Acik Veri Lisansi",
+      "publishable": true
+    },
+    {
+      "province": "Diyarbakır",
+      "province_code": 21,
+      "source_name": "Manuel Kaynak",
+      "source_url": null,
+      "license": "Manuel Kaynak",
+      "publishable": true
+    },
+    {
+      "province": "Edirne",
+      "province_code": 22,
+      "source_name": "Manuel Kaynak",
+      "source_url": null,
+      "license": "Manuel Kaynak",
+      "publishable": true
+    },
+    {
+      "province": "Elazığ",
+      "province_code": 23,
+      "source_name": "Manuel Kaynak",
+      "source_url": null,
+      "license": "Manuel Kaynak",
+      "publishable": true
+    },
+    {
+      "province": "Erzincan",
+      "province_code": 24,
+      "source_name": "Manuel Kaynak",
+      "source_url": null,
+      "license": "Manuel Kaynak",
+      "publishable": true
+    },
+    {
+      "province": "Erzurum",
+      "province_code": 25,
+      "source_name": "Manuel Kaynak",
+      "source_url": null,
+      "license": "Manuel Kaynak",
+      "publishable": true
+    },
+    {
+      "province": "Eskişehir",
+      "province_code": 26,
+      "source_name": "Manuel Kaynak",
+      "source_url": null,
+      "license": "Manuel Kaynak",
+      "publishable": true
+    },
+    {
+      "province": "Gaziantep",
+      "province_code": 27,
+      "source_name": "Gaziantep Acik Veri Platformu",
+      "source_url": "https://acikveri.gaziantep.bel.tr/",
+      "license": "Gaziantep Acik Veri Lisansi",
+      "publishable": true
+    },
+    {
+      "province": "Giresun",
+      "province_code": 28,
+      "source_name": "Manuel Kaynak",
+      "source_url": null,
+      "license": "Manuel Kaynak",
+      "publishable": true
+    },
+    {
+      "province": "Gümüşhane",
+      "province_code": 29,
+      "source_name": "Manuel Kaynak",
+      "source_url": null,
+      "license": "Manuel Kaynak",
+      "publishable": true
+    },
+    {
+      "province": "Hakkari",
+      "province_code": 30,
+      "source_name": "Manuel Kaynak",
+      "source_url": null,
+      "license": "Manuel Kaynak",
+      "publishable": true
+    },
+    {
+      "province": "Hatay",
+      "province_code": 31,
+      "source_name": "Manuel Kaynak",
+      "source_url": null,
+      "license": "Manuel Kaynak",
+      "publishable": true
+    },
+    {
+      "province": "Isparta",
+      "province_code": 32,
+      "source_name": "Manuel Kaynak",
+      "source_url": null,
+      "license": "Manuel Kaynak",
+      "publishable": true
+    },
+    {
+      "province": "Mersin",
+      "province_code": 33,
+      "source_name": "Manuel Kaynak",
+      "source_url": null,
+      "license": "Manuel Kaynak",
+      "publishable": true
+    },
+    {
+      "province": "Istanbul",
+      "province_code": 34,
+      "source_name": "Manuel Kaynak",
+      "source_url": null,
+      "license": "Manuel Kaynak",
+      "publishable": true
+    },
+    {
+      "province": "Izmir",
+      "province_code": 35,
+      "source_name": "Manuel Kaynak",
+      "source_url": null,
+      "license": "Manuel Kaynak",
+      "publishable": true
+    },
+    {
+      "province": "Kars",
+      "province_code": 36,
+      "source_name": "Manuel Kaynak",
+      "source_url": null,
+      "license": "Manuel Kaynak",
+      "publishable": true
+    },
+    {
+      "province": "Kastamonu",
+      "province_code": 37,
+      "source_name": "Manuel Kaynak",
+      "source_url": null,
+      "license": "Manuel Kaynak",
+      "publishable": true
+    },
+    {
+      "province": "Kayseri",
+      "province_code": 38,
+      "source_name": "Kayseri Buyuksehir Belediyesi Acik Veri Platformu",
+      "source_url": "https://acikveri.kayseri.bel.tr/veri-seti/kayseri-mahalle-siniri/1064",
+      "license": "Creative Commons Attribution 4.0 International",
+      "publishable": true
+    },
+    {
+      "province": "Kirklareli",
+      "province_code": 39,
+      "source_name": "Manuel Kaynak",
+      "source_url": null,
+      "license": "Manuel Kaynak",
+      "publishable": true
+    },
+    {
+      "province": "Kırşehir",
+      "province_code": 40,
+      "source_name": "Manuel Kaynak",
+      "source_url": null,
+      "license": "Manuel Kaynak",
+      "publishable": true
+    },
+    {
+      "province": "Kocaeli",
+      "province_code": 41,
+      "source_name": "Manuel Kaynak",
+      "source_url": null,
+      "license": "Manuel Kaynak",
+      "publishable": true
+    },
+    {
+      "province": "Konya",
+      "province_code": 42,
+      "source_name": "Konya Buyuksehir Belediyesi Acik Veri Platformu",
+      "source_url": "https://acikveri.konya.bel.tr/dataset/konya-mahalleler/resource/789b5ee0-ee73-4ddc-8f4d-5b637ecfc5d7",
+      "license": "Creative Commons Attribution",
+      "publishable": true,
+      "note": "Mahalleler 2024 GeoJSON indirildi. Kaynak lisans notunda CC BY 3.0/4.0 farki oldugu icin DATA-LICENSE tarafinda ayrica belirtilmeli."
+    },
+    {
+      "province": "Kütahya",
+      "province_code": 43,
+      "source_name": "Manuel Kaynak",
+      "source_url": null,
+      "license": "Manuel Kaynak",
+      "publishable": true
+    },
+    {
+      "province": "Malatya",
+      "province_code": 44,
+      "source_name": "Manuel Kaynak",
+      "source_url": null,
+      "license": "Manuel Kaynak",
+      "publishable": true
+    },
+    {
+      "province": "Manisa",
+      "province_code": 45,
+      "source_name": "Manuel Kaynak",
+      "source_url": null,
+      "license": "Manuel Kaynak",
+      "publishable": true
+    },
+    {
+      "province": "Kahramanmaraş",
+      "province_code": 46,
+      "source_name": "Manuel Kaynak",
+      "source_url": null,
+      "license": "Manuel Kaynak",
+      "publishable": true
+    },
+    {
+      "province": "Mardin",
+      "province_code": 47,
+      "source_name": "Manuel Kaynak",
+      "source_url": null,
+      "license": "Manuel Kaynak",
+      "publishable": true
+    },
+    {
+      "province": "Mugla",
+      "province_code": 48,
+      "source_name": "Mugla Buyuksehir Belediyesi CBS Acik Veri",
+      "source_url": "https://cbs.mugla.bel.tr/blog/cbs-acik-veri",
+      "license": "Kurum kaynak notu mevcut; kullanici onayi ile yayin adayi",
+      "publishable": true,
+      "note": "Kullanici onayi ile yayin adayi. Kaynak sayfada resmi is ve islemlerde kullanilmaz notu var; kalite uyarisi gosterilmeli."
+    },
+    {
+      "province": "Muş",
+      "province_code": 49,
+      "source_name": "Manuel Kaynak",
+      "source_url": null,
+      "license": "Manuel Kaynak",
+      "publishable": true
+    },
+    {
+      "province": "Nevşehir",
+      "province_code": 50,
+      "source_name": "Manuel Kaynak",
+      "source_url": null,
+      "license": "Manuel Kaynak",
+      "publishable": true
+    },
+    {
+      "province": "Niğde",
+      "province_code": 51,
+      "source_name": "Manuel Kaynak",
+      "source_url": null,
+      "license": "Manuel Kaynak",
+      "publishable": true
+    },
+    {
+      "province": "Ordu",
+      "province_code": 52,
+      "source_name": "Ordu Buyuksehir Belediyesi Akilli Sehir Acik Veri Platformu",
+      "source_url": "https://acikveri.ordu.bel.tr/dataset/ordu-mahalleri-yapi-sayisina-gore-sirali",
+      "license": "Ordu Acik Veri Lisansi",
+      "publishable": true
+    },
+    {
+      "province": "Rize",
+      "province_code": 53,
+      "source_name": "Manuel Kaynak",
+      "source_url": null,
+      "license": "Manuel Kaynak",
+      "publishable": true
+    },
+    {
+      "province": "Sakarya",
+      "province_code": 54,
+      "source_name": "Sakarya Buyuksehir Belediyesi Acik Veri Portali",
+      "source_url": "https://acikveri.sakarya.bel.tr/",
+      "license": "Sakarya Acik Veri Lisansi",
+      "publishable": true
+    },
+    {
+      "province": "Samsun",
+      "province_code": 55,
+      "source_name": "Manuel Kaynak",
+      "source_url": null,
+      "license": "Manuel Kaynak",
+      "publishable": true
+    },
+    {
+      "province": "Siirt",
+      "province_code": 56,
+      "source_name": "Manuel Kaynak",
+      "source_url": null,
+      "license": "Manuel Kaynak",
+      "publishable": true
+    },
+    {
+      "province": "Sinop",
+      "province_code": 57,
+      "source_name": "Manuel Kaynak",
+      "source_url": null,
+      "license": "Manuel Kaynak",
+      "publishable": true
+    },
+    {
+      "province": "Sivas",
+      "province_code": 58,
+      "source_name": "Manuel Kaynak",
+      "source_url": null,
+      "license": "Manuel Kaynak",
+      "publishable": true
+    },
+    {
+      "province": "Tekirdag",
+      "province_code": 59,
+      "source_name": "Manuel Kaynak",
+      "source_url": null,
+      "license": "Manuel Kaynak",
+      "publishable": true
+    },
+    {
+      "province": "Tokat",
+      "province_code": 60,
+      "source_name": "Manuel Kaynak",
+      "source_url": null,
+      "license": "Manuel Kaynak",
+      "publishable": true
+    },
+    {
+      "province": "Trabzon",
+      "province_code": 61,
+      "source_name": "Manuel Kaynak",
+      "source_url": null,
+      "license": "Manuel Kaynak",
+      "publishable": true
+    },
+    {
+      "province": "Tunceli",
+      "province_code": 62,
+      "source_name": "Manuel Kaynak",
+      "source_url": null,
+      "license": "Manuel Kaynak",
+      "publishable": true
+    },
+    {
+      "province": "Şanlıurfa",
+      "province_code": 63,
+      "source_name": "Manuel Kaynak",
+      "source_url": null,
+      "license": "Manuel Kaynak",
+      "publishable": true
+    },
+    {
+      "province": "Uşak",
+      "province_code": 64,
+      "source_name": "Manuel Kaynak",
+      "source_url": null,
+      "license": "Manuel Kaynak",
+      "publishable": true
+    },
+    {
+      "province": "Van",
+      "province_code": 65,
+      "source_name": "Manuel Kaynak",
+      "source_url": null,
+      "license": "Manuel Kaynak",
+      "publishable": true
+    },
+    {
+      "province": "Yozgat",
+      "province_code": 66,
+      "source_name": "Manuel Kaynak",
+      "source_url": null,
+      "license": "Manuel Kaynak",
+      "publishable": true
+    },
+    {
+      "province": "Zonguldak",
+      "province_code": 67,
+      "source_name": "Manuel Kaynak",
+      "source_url": null,
+      "license": "Manuel Kaynak",
+      "publishable": true
+    },
+    {
+      "province": "Aksaray",
+      "province_code": 68,
+      "source_name": "Manuel Kaynak",
+      "source_url": null,
+      "license": "Manuel Kaynak",
+      "publishable": true
+    },
+    {
+      "province": "Bayburt",
+      "province_code": 69,
+      "source_name": "Manuel Kaynak",
+      "source_url": null,
+      "license": "Manuel Kaynak",
+      "publishable": true
+    },
+    {
+      "province": "Karaman",
+      "province_code": 70,
+      "source_name": "Manuel Kaynak",
+      "source_url": null,
+      "license": "Manuel Kaynak",
+      "publishable": true
+    },
+    {
+      "province": "Kırıkkale",
+      "province_code": 71,
+      "source_name": "Manuel Kaynak",
+      "source_url": null,
+      "license": "Manuel Kaynak",
+      "publishable": true
+    },
+    {
+      "province": "Batman",
+      "province_code": 72,
+      "source_name": "Manuel Kaynak",
+      "source_url": null,
+      "license": "Manuel Kaynak",
+      "publishable": true
+    },
+    {
+      "province": "Şırnak",
+      "province_code": 73,
+      "source_name": "Manuel Kaynak",
+      "source_url": null,
+      "license": "Manuel Kaynak",
+      "publishable": true
+    },
+    {
+      "province": "Bartın",
+      "province_code": 74,
+      "source_name": "Manuel Kaynak",
+      "source_url": null,
+      "license": "Manuel Kaynak",
+      "publishable": true
+    },
+    {
+      "province": "Ardahan",
+      "province_code": 75,
+      "source_name": "Manuel Kaynak",
+      "source_url": null,
+      "license": "Manuel Kaynak",
+      "publishable": true
+    },
+    {
+      "province": "Iğdır",
+      "province_code": 76,
+      "source_name": "Manuel Kaynak",
+      "source_url": null,
+      "license": "Manuel Kaynak",
+      "publishable": true
+    },
+    {
+      "province": "Yalova",
+      "province_code": 77,
+      "source_name": "Manuel Kaynak",
+      "source_url": null,
+      "license": "Manuel Kaynak",
+      "publishable": true
+    },
+    {
+      "province": "Karabük",
+      "province_code": 78,
+      "source_name": "Manuel Kaynak",
+      "source_url": null,
+      "license": "Manuel Kaynak",
+      "publishable": true
+    },
+    {
+      "province": "Kilis",
+      "province_code": 79,
+      "source_name": "Manuel Kaynak",
+      "source_url": null,
+      "license": "Manuel Kaynak",
+      "publishable": true
+    },
+    {
+      "province": "Osmaniye",
+      "province_code": 80,
+      "source_name": "Manuel Kaynak",
+      "source_url": null,
+      "license": "Manuel Kaynak",
+      "publishable": true
+    },
+    {
+      "province": "Duzce",
+      "province_code": 81,
+      "source_name": "Manuel Kaynak",
+      "source_url": null,
+      "license": "Manuel Kaynak",
+      "publishable": true
+    }
+  ]
+}

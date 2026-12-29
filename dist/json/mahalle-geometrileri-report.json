@@ -1,0 +1,4534 @@
+{
+  "source_count": 81,
+  "geometry_count": 50723,
+  "geometry_repair_count": 5,
+  "geometry_repairs": [
+    {
+      "province_id": "TR-P-48",
+      "province_name": "Muğla",
+      "district_id": "TR-D-48-007",
+      "district_name": "Marmaris",
+      "outer_id": "TR-Y-48-007-M-0005",
+      "outer_name": "Bozburun",
+      "inner_id": "TR-Y-48-007-M-0030",
+      "inner_name": "Yeşilova",
+      "reason": "Yeşilova, Bozburun sınırı içinde ayrı yerleşim olarak görülüyor; dış polygon iç yerleşim alanını kapsadığı için çıkarılır.",
+      "status": "applied",
+      "before_polygon_count": 10,
+      "after_polygon_count": 10,
+      "before_hole_count": 0,
+      "after_hole_count": 0,
+      "before_area_degrees": 0.00292639,
+      "after_area_degrees": 0.00292639,
+      "removed_area_degrees": 0
+    },
+    {
+      "province_id": "TR-P-48",
+      "province_name": "Muğla",
+      "district_id": "TR-D-48-007",
+      "district_name": "Marmaris",
+      "outer_id": "TR-Y-48-007-M-0002",
+      "outer_name": "Armutalan",
+      "inner_id": "TR-Y-48-007-M-0022",
+      "inner_name": "Sinan",
+      "reason": "Sinan, Armutalan sınırı içinde ayrı yerleşim olarak görülüyor; dış polygon iç yerleşim alanını kapsadığı için çıkarılır.",
+      "status": "applied",
+      "before_polygon_count": 1,
+      "after_polygon_count": 1,
+      "before_hole_count": 0,
+      "after_hole_count": 0,
+      "before_area_degrees": 0.00023242,
+      "after_area_degrees": 0.00023242,
+      "removed_area_degrees": 0
+    },
+    {
+      "province_id": "TR-P-48",
+      "province_name": "Muğla",
+      "district_id": "TR-D-48-007",
+      "district_name": "Marmaris",
+      "outer_id": "TR-Y-48-007-M-0002",
+      "outer_name": "Armutalan",
+      "inner_id": "TR-Y-48-007-M-0007",
+      "inner_name": "Camiavlu",
+      "reason": "Camiavlu, Armutalan sınırı içinde ayrı yerleşim olarak görülüyor; dış polygon iç yerleşim alanını kapsadığı için çıkarılır.",
+      "status": "applied",
+      "before_polygon_count": 1,
+      "after_polygon_count": 1,
+      "before_hole_count": 0,
+      "after_hole_count": 0,
+      "before_area_degrees": 0.00023242,
+      "after_area_degrees": 0.00023242,
+      "removed_area_degrees": 0
+    },
+    {
+      "province_id": "TR-P-48",
+      "province_name": "Muğla",
+      "district_id": "TR-D-48-007",
+      "district_name": "Marmaris",
+      "outer_id": "TR-Y-48-007-M-0014",
+      "outer_name": "İçmeler",
+      "inner_id": "TR-Y-48-007-M-0011",
+      "inner_name": "Gölenye",
+      "reason": "Gölenye, İçmeler sınırı içinde ayrı yerleşim olarak görülüyor; dış polygon iç yerleşim alanını kapsadığı için çıkarılır.",
+      "status": "applied",
+      "before_polygon_count": 3,
+      "after_polygon_count": 3,
+      "before_hole_count": 0,
+      "after_hole_count": 0,
+      "before_area_degrees": 0.00167292,
+      "after_area_degrees": 0.00167292,
+      "removed_area_degrees": 0
+    },
+    {
+      "province_id": "TR-P-48",
+      "province_name": "Muğla",
+      "district_id": "TR-D-48-007",
+      "district_name": "Marmaris",
+      "outer_id": "TR-Y-48-007-M-0004",
+      "outer_name": "Beldibi",
+      "inner_id": "TR-Y-48-007-M-0016",
+      "inner_name": "Karşıyaka",
+      "reason": "Karşıyaka, Beldibi sınırı içinde ayrı yerleşim olarak görülüyor; dış polygon iç yerleşim alanını kapsadığı için çıkarılır.",
+      "status": "applied",
+      "before_polygon_count": 1,
+      "after_polygon_count": 1,
+      "before_hole_count": 0,
+      "after_hole_count": 0,
+      "before_area_degrees": 0.00138833,
+      "after_area_degrees": 0.00138833,
+      "removed_area_degrees": 0
+    }
+  ],
+  "far_multipolygons": [
+    {
+      "id": "TR-Y-06-006-M-0044",
+      "name": "Yahşihan",
+      "province_id": "TR-P-06",
+      "district_id": "TR-D-06-006",
+      "district_name": "Çamlıdere",
+      "polygon_count": 2,
+      "max_dist_deg": 0.206
+    },
+    {
+      "id": "TR-Y-06-006-M-0048",
+      "name": "Yılanlı",
+      "province_id": "TR-P-06",
+      "district_id": "TR-D-06-006",
+      "district_name": "Çamlıdere",
+      "polygon_count": 2,
+      "max_dist_deg": 0.143
+    },
+    {
+      "id": "TR-Y-06-006-M-0042",
+      "name": "Tatlak",
+      "province_id": "TR-P-06",
+      "district_id": "TR-D-06-006",
+      "district_name": "Çamlıdere",
+      "polygon_count": 2,
+      "max_dist_deg": 0.107
+    },
+    {
+      "id": "TR-Y-06-006-M-0039",
+      "name": "Peçenek",
+      "province_id": "TR-P-06",
+      "district_id": "TR-D-06-006",
+      "district_name": "Çamlıdere",
+      "polygon_count": 2,
+      "max_dist_deg": 0.157
+    },
+    {
+      "id": "TR-Y-06-006-M-0026",
+      "name": "İnceöz",
+      "province_id": "TR-P-06",
+      "district_id": "TR-D-06-006",
+      "district_name": "Çamlıdere",
+      "polygon_count": 2,
+      "max_dist_deg": 0.169
+    },
+    {
+      "id": "TR-Y-06-006-M-0012",
+      "name": "Buğralar",
+      "province_id": "TR-P-06",
+      "district_id": "TR-D-06-006",
+      "district_name": "Çamlıdere",
+      "polygon_count": 2,
+      "max_dist_deg": 0.256
+    },
+    {
+      "id": "TR-Y-06-006-M-0031",
+      "name": "Meşeler",
+      "province_id": "TR-P-06",
+      "district_id": "TR-D-06-006",
+      "district_name": "Çamlıdere",
+      "polygon_count": 2,
+      "max_dist_deg": 0.141
+    },
+    {
+      "id": "TR-Y-06-006-M-0006",
+      "name": "Avşarlar",
+      "province_id": "TR-P-06",
+      "district_id": "TR-D-06-006",
+      "district_name": "Çamlıdere",
+      "polygon_count": 2,
+      "max_dist_deg": 0.103
+    },
+    {
+      "id": "TR-Y-06-013-M-0011",
+      "name": "Güneyce",
+      "province_id": "TR-P-06",
+      "district_id": "TR-D-06-013",
+      "district_name": "Güdül",
+      "polygon_count": 2,
+      "max_dist_deg": 0.127
+    },
+    {
+      "id": "TR-Y-27-007-M-0078",
+      "name": "İnönü",
+      "province_id": "TR-P-27",
+      "district_id": "TR-D-27-007",
+      "district_name": "Şahinbey",
+      "polygon_count": 2,
+      "max_dist_deg": 0.115
+    },
+    {
+      "id": "TR-Y-27-007-M-0082",
+      "name": "Kale",
+      "province_id": "TR-P-27",
+      "district_id": "TR-D-27-007",
+      "district_name": "Şahinbey",
+      "polygon_count": 2,
+      "max_dist_deg": 0.327
+    },
+    {
+      "id": "TR-Y-38-007-M-0072",
+      "name": "Taşhan",
+      "province_id": "TR-P-38",
+      "district_id": "TR-D-38-007",
+      "district_name": "Kocasinan",
+      "polygon_count": 2,
+      "max_dist_deg": 0.12
+    },
+    {
+      "id": "TR-Y-52-003-M-0006",
+      "name": "Esenli",
+      "province_id": "TR-P-52",
+      "district_id": "TR-D-52-003",
+      "district_name": "Aybastı",
+      "polygon_count": 4,
+      "max_dist_deg": 0.109
+    },
+    {
+      "id": "TR-Y-52-002-M-0021",
+      "name": "Cumhuriyet",
+      "province_id": "TR-P-52",
+      "district_id": "TR-D-52-002",
+      "district_name": "Altınordu",
+      "polygon_count": 2,
+      "max_dist_deg": 0.161
+    },
+    {
+      "id": "TR-Y-48-011-M-0037",
+      "name": "Kadıköy",
+      "province_id": "TR-P-48",
+      "district_id": "TR-D-48-011",
+      "district_name": "Seydikemer",
+      "polygon_count": 3,
+      "max_dist_deg": 0.331
+    },
+    {
+      "id": "TR-Y-48-011-M-0030",
+      "name": "Gerişburnu",
+      "province_id": "TR-P-48",
+      "district_id": "TR-D-48-011",
+      "district_name": "Seydikemer",
+      "polygon_count": 2,
+      "max_dist_deg": 0.265
+    },
+    {
+      "id": "TR-Y-48-011-M-0043",
+      "name": "Kıncılar",
+      "province_id": "TR-P-48",
+      "district_id": "TR-D-48-011",
+      "district_name": "Seydikemer",
+      "polygon_count": 2,
+      "max_dist_deg": 0.301
+    },
+    {
+      "id": "TR-Y-48-011-M-0004",
+      "name": "Atlıdere",
+      "province_id": "TR-P-48",
+      "district_id": "TR-D-48-011",
+      "district_name": "Seydikemer",
+      "polygon_count": 2,
+      "max_dist_deg": 0.371
+    },
+    {
+      "id": "TR-Y-48-003-M-0003",
+      "name": "Emecik",
+      "province_id": "TR-P-48",
+      "district_id": "TR-D-48-003",
+      "district_name": "Datça",
+      "polygon_count": 8,
+      "max_dist_deg": 0.135
+    },
+    {
+      "id": "TR-Y-48-011-M-0013",
+      "name": "Çamurköy",
+      "province_id": "TR-P-48",
+      "district_id": "TR-D-48-011",
+      "district_name": "Seydikemer",
+      "polygon_count": 2,
+      "max_dist_deg": 0.322
+    },
+    {
+      "id": "TR-Y-48-011-M-0053",
+      "name": "Sarıyer",
+      "province_id": "TR-P-48",
+      "district_id": "TR-D-48-011",
+      "district_name": "Seydikemer",
+      "polygon_count": 2,
+      "max_dist_deg": 0.221
+    },
+    {
+      "id": "TR-Y-48-007-M-0008",
+      "name": "Çamlı",
+      "province_id": "TR-P-48",
+      "district_id": "TR-D-48-007",
+      "district_name": "Marmaris",
+      "polygon_count": 5,
+      "max_dist_deg": 0.136
+    },
+    {
+      "id": "TR-Y-48-007-M-0001",
+      "name": "Adaköy",
+      "province_id": "TR-P-48",
+      "district_id": "TR-D-48-007",
+      "district_name": "Marmaris",
+      "polygon_count": 4,
+      "max_dist_deg": 0.111
+    },
+    {
+      "id": "TR-Y-48-004-M-0038",
+      "name": "Yakacık",
+      "province_id": "TR-P-48",
+      "district_id": "TR-D-48-004",
+      "district_name": "Fethiye",
+      "polygon_count": 2,
+      "max_dist_deg": 0.331
+    },
+    {
+      "id": "TR-Y-48-011-M-0065",
+      "name": "Zorlar",
+      "province_id": "TR-P-48",
+      "district_id": "TR-D-48-011",
+      "district_name": "Seydikemer",
+      "polygon_count": 2,
+      "max_dist_deg": 0.422
+    },
+    {
+      "id": "TR-Y-48-001-M-0024",
+      "name": "Gümüşlük",
+      "province_id": "TR-P-48",
+      "district_id": "TR-D-48-001",
+      "district_name": "Bodrum",
+      "polygon_count": 4,
+      "max_dist_deg": 0.111
+    },
+    {
+      "id": "TR-Y-17-003-M-0003",
+      "name": "Cumhuriyet",
+      "province_id": "TR-P-17",
+      "district_id": "TR-D-17-003",
+      "district_name": "Biga",
+      "polygon_count": 2,
+      "max_dist_deg": 0.11
+    },
+    {
+      "id": "TR-Y-17-004-M-0002",
+      "name": "Cumhuriyet",
+      "province_id": "TR-P-17",
+      "district_id": "TR-D-17-004",
+      "district_name": "Bozcaada",
+      "polygon_count": 15,
+      "max_dist_deg": 0.109
+    },
+    {
+      "id": "TR-Y-17-007-M-0002",
+      "name": "Kemalpaşa",
+      "province_id": "TR-P-17",
+      "district_id": "TR-D-17-007",
+      "district_name": "Eceabat",
+      "polygon_count": 2,
+      "max_dist_deg": 0.174
+    },
+    {
+      "id": "TR-Y-17-009-K-0004",
+      "name": "Bolayır",
+      "province_id": "TR-P-17",
+      "district_id": "TR-D-17-009",
+      "district_name": "Gelibolu",
+      "polygon_count": 4,
+      "max_dist_deg": 0.106
+    },
+    {
+      "id": "TR-Y-09-012-M-0012",
+      "name": "Güzelçamlı",
+      "province_id": "TR-P-09",
+      "district_id": "TR-D-09-012",
+      "district_name": "Kuşadası",
+      "polygon_count": 7,
+      "max_dist_deg": 0.139
+    },
+    {
+      "id": "TR-Y-09-015-M-0019",
+      "name": "Doğanbey",
+      "province_id": "TR-P-09",
+      "district_id": "TR-D-09-015",
+      "district_name": "Söke",
+      "polygon_count": 25,
+      "max_dist_deg": 0.108
+    },
+    {
+      "id": "TR-Y-10-002-M-0021",
+      "name": "Mithatpaşa",
+      "province_id": "TR-P-10",
+      "district_id": "TR-D-10-002",
+      "district_name": "Ayvalık",
+      "polygon_count": 11,
+      "max_dist_deg": 0.119
+    },
+    {
+      "id": "TR-Y-10-002-M-0024",
+      "name": "Namıkkemal",
+      "province_id": "TR-P-10",
+      "district_id": "TR-D-10-002",
+      "district_name": "Ayvalık",
+      "polygon_count": 15,
+      "max_dist_deg": 0.103
+    },
+    {
+      "id": "TR-Y-07-003-M-0009",
+      "name": "Basırlı",
+      "province_id": "TR-P-07",
+      "district_id": "TR-D-07-003",
+      "district_name": "Alanya",
+      "polygon_count": 2,
+      "max_dist_deg": 0.256
+    },
+    {
+      "id": "TR-Y-07-003-M-0024",
+      "name": "Cikcilli",
+      "province_id": "TR-P-07",
+      "district_id": "TR-D-07-003",
+      "district_name": "Alanya",
+      "polygon_count": 2,
+      "max_dist_deg": 0.423
+    },
+    {
+      "id": "TR-Y-07-003-M-0033",
+      "name": "Fakırcalı",
+      "province_id": "TR-P-07",
+      "district_id": "TR-D-07-003",
+      "district_name": "Alanya",
+      "polygon_count": 2,
+      "max_dist_deg": 0.249
+    },
+    {
+      "id": "TR-Y-07-003-M-0044",
+      "name": "Hacımehmetli",
+      "province_id": "TR-P-07",
+      "district_id": "TR-D-07-003",
+      "district_name": "Alanya",
+      "polygon_count": 2,
+      "max_dist_deg": 0.411
+    },
+    {
+      "id": "TR-Y-07-003-M-0047",
+      "name": "İmamlı",
+      "province_id": "TR-P-07",
+      "district_id": "TR-D-07-003",
+      "district_name": "Alanya",
+      "polygon_count": 2,
+      "max_dist_deg": 0.349
+    },
+    {
+      "id": "TR-Y-07-003-M-0052",
+      "name": "Karakocalı",
+      "province_id": "TR-P-07",
+      "district_id": "TR-D-07-003",
+      "district_name": "Alanya",
+      "polygon_count": 2,
+      "max_dist_deg": 0.25
+    },
+    {
+      "id": "TR-Y-07-003-M-0061",
+      "name": "Kocaoğlanlı",
+      "province_id": "TR-P-07",
+      "district_id": "TR-D-07-003",
+      "district_name": "Alanya",
+      "polygon_count": 2,
+      "max_dist_deg": 0.277
+    },
+    {
+      "id": "TR-Y-07-003-M-0072",
+      "name": "Özvadi",
+      "province_id": "TR-P-07",
+      "district_id": "TR-D-07-003",
+      "district_name": "Alanya",
+      "polygon_count": 2,
+      "max_dist_deg": 0.319
+    },
+    {
+      "id": "TR-Y-07-003-M-0080",
+      "name": "Şeyhler",
+      "province_id": "TR-P-07",
+      "district_id": "TR-D-07-003",
+      "district_name": "Alanya",
+      "polygon_count": 2,
+      "max_dist_deg": 0.282
+    },
+    {
+      "id": "TR-Y-07-003-M-0086",
+      "name": "Tırılar",
+      "province_id": "TR-P-07",
+      "district_id": "TR-D-07-003",
+      "district_name": "Alanya",
+      "polygon_count": 2,
+      "max_dist_deg": 0.198
+    },
+    {
+      "id": "TR-Y-07-003-M-0092",
+      "name": "Uğrak",
+      "province_id": "TR-P-07",
+      "district_id": "TR-D-07-003",
+      "district_name": "Alanya",
+      "polygon_count": 2,
+      "max_dist_deg": 0.356
+    },
+    {
+      "id": "TR-Y-07-003-M-0098",
+      "name": "Yaylakonak",
+      "province_id": "TR-P-07",
+      "district_id": "TR-D-07-003",
+      "district_name": "Alanya",
+      "polygon_count": 2,
+      "max_dist_deg": 0.222
+    },
+    {
+      "id": "TR-Y-07-003-M-0099",
+      "name": "Yaylalı",
+      "province_id": "TR-P-07",
+      "district_id": "TR-D-07-003",
+      "district_name": "Alanya",
+      "polygon_count": 2,
+      "max_dist_deg": 0.44
+    },
+    {
+      "id": "TR-Y-07-004-M-0006",
+      "name": "Çevreli",
+      "province_id": "TR-P-07",
+      "district_id": "TR-D-07-004",
+      "district_name": "Demre",
+      "polygon_count": 2,
+      "max_dist_deg": 0.354
+    },
+    {
+      "id": "TR-Y-07-004-M-0011",
+      "name": "Kapaklı",
+      "province_id": "TR-P-07",
+      "district_id": "TR-D-07-004",
+      "district_name": "Demre",
+      "polygon_count": 2,
+      "max_dist_deg": 0.362
+    },
+    {
+      "id": "TR-Y-07-011-M-0001",
+      "name": "Ağıllı",
+      "province_id": "TR-P-07",
+      "district_id": "TR-D-07-011",
+      "district_name": "Kaş",
+      "polygon_count": 2,
+      "max_dist_deg": 0.36
+    },
+    {
+      "id": "TR-Y-07-011-M-0004",
+      "name": "Akörü",
+      "province_id": "TR-P-07",
+      "district_id": "TR-D-07-011",
+      "district_name": "Kaş",
+      "polygon_count": 2,
+      "max_dist_deg": 0.126
+    },
+    {
+      "id": "TR-Y-07-011-M-0005",
+      "name": "Bayındır",
+      "province_id": "TR-P-07",
+      "district_id": "TR-D-07-011",
+      "district_name": "Kaş",
+      "polygon_count": 13,
+      "max_dist_deg": 0.433
+    },
+    {
+      "id": "TR-Y-07-011-M-0007",
+      "name": "Belenli",
+      "province_id": "TR-P-07",
+      "district_id": "TR-D-07-011",
+      "district_name": "Kaş",
+      "polygon_count": 3,
+      "max_dist_deg": 0.426
+    },
+    {
+      "id": "TR-Y-07-011-M-0013",
+      "name": "Çavdır",
+      "province_id": "TR-P-07",
+      "district_id": "TR-D-07-011",
+      "district_name": "Kaş",
+      "polygon_count": 2,
+      "max_dist_deg": 0.211
+    },
+    {
+      "id": "TR-Y-07-011-M-0014",
+      "name": "Çayköy",
+      "province_id": "TR-P-07",
+      "district_id": "TR-D-07-011",
+      "district_name": "Kaş",
+      "polygon_count": 2,
+      "max_dist_deg": 0.172
+    },
+    {
+      "id": "TR-Y-07-011-M-0018",
+      "name": "Çukurbağ",
+      "province_id": "TR-P-07",
+      "district_id": "TR-D-07-011",
+      "district_name": "Kaş",
+      "polygon_count": 2,
+      "max_dist_deg": 0.331
+    },
+    {
+      "id": "TR-Y-07-011-M-0020",
+      "name": "Dirgenler",
+      "province_id": "TR-P-07",
+      "district_id": "TR-D-07-011",
+      "district_name": "Kaş",
+      "polygon_count": 2,
+      "max_dist_deg": 0.242
+    },
+    {
+      "id": "TR-Y-07-011-M-0037",
+      "name": "Kızılağaç",
+      "province_id": "TR-P-07",
+      "district_id": "TR-D-07-011",
+      "district_name": "Kaş",
+      "polygon_count": 2,
+      "max_dist_deg": 0.205
+    },
+    {
+      "id": "TR-Y-07-011-M-0044",
+      "name": "Sarıbelen",
+      "province_id": "TR-P-07",
+      "district_id": "TR-D-07-011",
+      "district_name": "Kaş",
+      "polygon_count": 5,
+      "max_dist_deg": 0.1
+    },
+    {
+      "id": "TR-Y-07-011-M-0049",
+      "name": "Üzümlü",
+      "province_id": "TR-P-07",
+      "district_id": "TR-D-07-011",
+      "district_name": "Kaş",
+      "polygon_count": 2,
+      "max_dist_deg": 0.207
+    },
+    {
+      "id": "TR-Y-07-015-M-0008",
+      "name": "Beğiş",
+      "province_id": "TR-P-07",
+      "district_id": "TR-D-07-015",
+      "district_name": "Korkuteli",
+      "polygon_count": 2,
+      "max_dist_deg": 0.159
+    },
+    {
+      "id": "TR-Y-07-016-M-0001",
+      "name": "Adrasan",
+      "province_id": "TR-P-07",
+      "district_id": "TR-D-07-016",
+      "district_name": "Kumluca",
+      "polygon_count": 8,
+      "max_dist_deg": 0.122
+    },
+    {
+      "id": "TR-Y-07-017-M-0057",
+      "name": "Karabük",
+      "province_id": "TR-P-07",
+      "district_id": "TR-D-07-017",
+      "district_name": "Manavgat",
+      "polygon_count": 2,
+      "max_dist_deg": 0.254
+    },
+    {
+      "id": "TR-Y-59-003-OSB-VELIMESEOSBMAH",
+      "name": "Velimeşe OSB Mah.",
+      "province_id": "TR-P-59",
+      "district_id": "TR-D-59-003",
+      "district_name": "Ergene",
+      "polygon_count": 3,
+      "max_dist_deg": 0.158
+    },
+    {
+      "id": "TR-Y-35-011-M-0004",
+      "name": "Çandarlı",
+      "province_id": "TR-P-35",
+      "district_id": "TR-D-35-011",
+      "district_name": "Dikili",
+      "polygon_count": 5,
+      "max_dist_deg": 0.101
+    },
+    {
+      "id": "TR-Y-35-016-M-0008",
+      "name": "Küçükbahçe",
+      "province_id": "TR-P-35",
+      "district_id": "TR-D-35-016",
+      "district_name": "Karaburun",
+      "polygon_count": 4,
+      "max_dist_deg": 0.118
+    },
+    {
+      "id": "TR-Y-14-001-K-0005",
+      "name": "Alıçören",
+      "province_id": "TR-P-14",
+      "district_id": "TR-D-14-001",
+      "district_name": "Bolu",
+      "polygon_count": 3,
+      "max_dist_deg": 0.135
+    },
+    {
+      "id": "TR-Y-14-001-K-0006",
+      "name": "Aşağıçamlı",
+      "province_id": "TR-P-14",
+      "district_id": "TR-D-14-001",
+      "district_name": "Bolu",
+      "polygon_count": 2,
+      "max_dist_deg": 0.128
+    },
+    {
+      "id": "TR-Y-14-001-K-0011",
+      "name": "Bahçeköy",
+      "province_id": "TR-P-14",
+      "district_id": "TR-D-14-001",
+      "district_name": "Bolu",
+      "polygon_count": 2,
+      "max_dist_deg": 0.152
+    },
+    {
+      "id": "TR-Y-14-001-K-0014",
+      "name": "Banaz",
+      "province_id": "TR-P-14",
+      "district_id": "TR-D-14-001",
+      "district_name": "Bolu",
+      "polygon_count": 3,
+      "max_dist_deg": 0.114
+    },
+    {
+      "id": "TR-Y-14-001-K-0016",
+      "name": "Berkköy",
+      "province_id": "TR-P-14",
+      "district_id": "TR-D-14-001",
+      "district_name": "Bolu",
+      "polygon_count": 3,
+      "max_dist_deg": 0.128
+    },
+    {
+      "id": "TR-Y-14-001-K-0019",
+      "name": "Bürnük",
+      "province_id": "TR-P-14",
+      "district_id": "TR-D-14-001",
+      "district_name": "Bolu",
+      "polygon_count": 4,
+      "max_dist_deg": 0.111
+    },
+    {
+      "id": "TR-Y-14-001-K-0023",
+      "name": "Çatakören",
+      "province_id": "TR-P-14",
+      "district_id": "TR-D-14-001",
+      "district_name": "Bolu",
+      "polygon_count": 2,
+      "max_dist_deg": 0.129
+    },
+    {
+      "id": "TR-Y-14-001-K-0025",
+      "name": "Çayırköy",
+      "province_id": "TR-P-14",
+      "district_id": "TR-D-14-001",
+      "district_name": "Bolu",
+      "polygon_count": 3,
+      "max_dist_deg": 0.151
+    },
+    {
+      "id": "TR-Y-14-001-K-0038",
+      "name": "Gökpınar",
+      "province_id": "TR-P-14",
+      "district_id": "TR-D-14-001",
+      "district_name": "Bolu",
+      "polygon_count": 2,
+      "max_dist_deg": 0.136
+    },
+    {
+      "id": "TR-Y-14-001-K-0051",
+      "name": "Kırha",
+      "province_id": "TR-P-14",
+      "district_id": "TR-D-14-001",
+      "district_name": "Bolu",
+      "polygon_count": 2,
+      "max_dist_deg": 0.103
+    },
+    {
+      "id": "TR-Y-14-001-K-0067",
+      "name": "Oğulduruk",
+      "province_id": "TR-P-14",
+      "district_id": "TR-D-14-001",
+      "district_name": "Bolu",
+      "polygon_count": 3,
+      "max_dist_deg": 0.132
+    },
+    {
+      "id": "TR-Y-14-001-K-0068",
+      "name": "Okçular",
+      "province_id": "TR-P-14",
+      "district_id": "TR-D-14-001",
+      "district_name": "Bolu",
+      "polygon_count": 3,
+      "max_dist_deg": 0.105
+    },
+    {
+      "id": "TR-Y-14-001-K-0076",
+      "name": "Saraycık",
+      "province_id": "TR-P-14",
+      "district_id": "TR-D-14-001",
+      "district_name": "Bolu",
+      "polygon_count": 3,
+      "max_dist_deg": 0.118
+    },
+    {
+      "id": "TR-Y-14-001-K-0078",
+      "name": "Sazakşeyhler",
+      "province_id": "TR-P-14",
+      "district_id": "TR-D-14-001",
+      "district_name": "Bolu",
+      "polygon_count": 2,
+      "max_dist_deg": 0.113
+    },
+    {
+      "id": "TR-Y-14-001-K-0083",
+      "name": "Susuzkınık",
+      "province_id": "TR-P-14",
+      "district_id": "TR-D-14-001",
+      "district_name": "Bolu",
+      "polygon_count": 3,
+      "max_dist_deg": 0.121
+    },
+    {
+      "id": "TR-Y-14-001-K-0087",
+      "name": "Tatlar",
+      "province_id": "TR-P-14",
+      "district_id": "TR-D-14-001",
+      "district_name": "Bolu",
+      "polygon_count": 2,
+      "max_dist_deg": 0.147
+    },
+    {
+      "id": "TR-Y-14-001-K-0096",
+      "name": "Yayladınlar",
+      "province_id": "TR-P-14",
+      "district_id": "TR-D-14-001",
+      "district_name": "Bolu",
+      "polygon_count": 2,
+      "max_dist_deg": 0.106
+    },
+    {
+      "id": "TR-Y-14-001-K-0097",
+      "name": "Yazıören",
+      "province_id": "TR-P-14",
+      "district_id": "TR-D-14-001",
+      "district_name": "Bolu",
+      "polygon_count": 2,
+      "max_dist_deg": 0.127
+    },
+    {
+      "id": "TR-Y-14-001-K-0098",
+      "name": "Yeniakçakavak",
+      "province_id": "TR-P-14",
+      "district_id": "TR-D-14-001",
+      "district_name": "Bolu",
+      "polygon_count": 3,
+      "max_dist_deg": 0.148
+    },
+    {
+      "id": "TR-Y-14-001-K-0100",
+      "name": "Yenicepınar",
+      "province_id": "TR-P-14",
+      "district_id": "TR-D-14-001",
+      "district_name": "Bolu",
+      "polygon_count": 3,
+      "max_dist_deg": 0.117
+    },
+    {
+      "id": "TR-Y-14-001-K-0105",
+      "name": "Yenisefa",
+      "province_id": "TR-P-14",
+      "district_id": "TR-D-14-001",
+      "district_name": "Bolu",
+      "polygon_count": 4,
+      "max_dist_deg": 0.176
+    },
+    {
+      "id": "TR-Y-14-001-K-0109",
+      "name": "Yukarıçamlı",
+      "province_id": "TR-P-14",
+      "district_id": "TR-D-14-001",
+      "district_name": "Bolu",
+      "polygon_count": 2,
+      "max_dist_deg": 0.111
+    },
+    {
+      "id": "TR-Y-14-002-K-0005",
+      "name": "Çalköy",
+      "province_id": "TR-P-14",
+      "district_id": "TR-D-14-002",
+      "district_name": "Dörtdivan",
+      "polygon_count": 3,
+      "max_dist_deg": 0.214
+    },
+    {
+      "id": "TR-Y-14-002-K-0006",
+      "name": "Çardak",
+      "province_id": "TR-P-14",
+      "district_id": "TR-D-14-002",
+      "district_name": "Dörtdivan",
+      "polygon_count": 2,
+      "max_dist_deg": 0.109
+    },
+    {
+      "id": "TR-Y-14-002-K-0008",
+      "name": "Çetikören",
+      "province_id": "TR-P-14",
+      "district_id": "TR-D-14-002",
+      "district_name": "Dörtdivan",
+      "polygon_count": 2,
+      "max_dist_deg": 0.132
+    },
+    {
+      "id": "TR-Y-14-002-K-0009",
+      "name": "Doğancılar",
+      "province_id": "TR-P-14",
+      "district_id": "TR-D-14-002",
+      "district_name": "Dörtdivan",
+      "polygon_count": 3,
+      "max_dist_deg": 0.2
+    },
+    {
+      "id": "TR-Y-14-002-K-0012",
+      "name": "Gücükler",
+      "province_id": "TR-P-14",
+      "district_id": "TR-D-14-002",
+      "district_name": "Dörtdivan",
+      "polygon_count": 2,
+      "max_dist_deg": 0.169
+    },
+    {
+      "id": "TR-Y-14-002-K-0014",
+      "name": "Kuruca",
+      "province_id": "TR-P-14",
+      "district_id": "TR-D-14-002",
+      "district_name": "Dörtdivan",
+      "polygon_count": 2,
+      "max_dist_deg": 0.111
+    },
+    {
+      "id": "TR-Y-14-002-K-0015",
+      "name": "Ömerpaşalar",
+      "province_id": "TR-P-14",
+      "district_id": "TR-D-14-002",
+      "district_name": "Dörtdivan",
+      "polygon_count": 2,
+      "max_dist_deg": 0.154
+    },
+    {
+      "id": "TR-Y-14-002-K-0020",
+      "name": "Yağbaşlar",
+      "province_id": "TR-P-14",
+      "district_id": "TR-D-14-002",
+      "district_name": "Dörtdivan",
+      "polygon_count": 3,
+      "max_dist_deg": 0.115
+    },
+    {
+      "id": "TR-Y-14-003-K-0006",
+      "name": "Akçaşehir",
+      "province_id": "TR-P-14",
+      "district_id": "TR-D-14-003",
+      "district_name": "Gerede",
+      "polygon_count": 2,
+      "max_dist_deg": 0.101
+    },
+    {
+      "id": "TR-Y-14-003-K-0014",
+      "name": "Balcılar",
+      "province_id": "TR-P-14",
+      "district_id": "TR-D-14-003",
+      "district_name": "Gerede",
+      "polygon_count": 2,
+      "max_dist_deg": 0.112
+    },
+    {
+      "id": "TR-Y-14-003-K-0023",
+      "name": "Çoğullu",
+      "province_id": "TR-P-14",
+      "district_id": "TR-D-14-003",
+      "district_name": "Gerede",
+      "polygon_count": 2,
+      "max_dist_deg": 0.128
+    },
+    {
+      "id": "TR-Y-14-003-K-0031",
+      "name": "Dursunfakı",
+      "province_id": "TR-P-14",
+      "district_id": "TR-D-14-003",
+      "district_name": "Gerede",
+      "polygon_count": 2,
+      "max_dist_deg": 0.117
+    },
+    {
+      "id": "TR-Y-14-003-K-0035",
+      "name": "Eymir",
+      "province_id": "TR-P-14",
+      "district_id": "TR-D-14-003",
+      "district_name": "Gerede",
+      "polygon_count": 2,
+      "max_dist_deg": 0.118
+    },
+    {
+      "id": "TR-Y-14-003-K-0036",
+      "name": "Geçitler",
+      "province_id": "TR-P-14",
+      "district_id": "TR-D-14-003",
+      "district_name": "Gerede",
+      "polygon_count": 3,
+      "max_dist_deg": 0.107
+    },
+    {
+      "id": "TR-Y-14-003-K-0037",
+      "name": "Göynükören",
+      "province_id": "TR-P-14",
+      "district_id": "TR-D-14-003",
+      "district_name": "Gerede",
+      "polygon_count": 2,
+      "max_dist_deg": 0.15
+    },
+    {
+      "id": "TR-Y-14-003-K-0045",
+      "name": "İmamlar",
+      "province_id": "TR-P-14",
+      "district_id": "TR-D-14-003",
+      "district_name": "Gerede",
+      "polygon_count": 2,
+      "max_dist_deg": 0.108
+    },
+    {
+      "id": "TR-Y-14-003-K-0053",
+      "name": "Kayıkiraz",
+      "province_id": "TR-P-14",
+      "district_id": "TR-D-14-003",
+      "district_name": "Gerede",
+      "polygon_count": 2,
+      "max_dist_deg": 0.146
+    },
+    {
+      "id": "TR-Y-14-003-K-0055",
+      "name": "Kazanlar",
+      "province_id": "TR-P-14",
+      "district_id": "TR-D-14-003",
+      "district_name": "Gerede",
+      "polygon_count": 2,
+      "max_dist_deg": 0.102
+    },
+    {
+      "id": "TR-Y-14-003-K-0059",
+      "name": "Kürkçüler",
+      "province_id": "TR-P-14",
+      "district_id": "TR-D-14-003",
+      "district_name": "Gerede",
+      "polygon_count": 2,
+      "max_dist_deg": 0.117
+    },
+    {
+      "id": "TR-Y-14-003-K-0062",
+      "name": "Mircekiraz",
+      "province_id": "TR-P-14",
+      "district_id": "TR-D-14-003",
+      "district_name": "Gerede",
+      "polygon_count": 2,
+      "max_dist_deg": 0.113
+    },
+    {
+      "id": "TR-Y-14-003-K-0065",
+      "name": "Mürdükler",
+      "province_id": "TR-P-14",
+      "district_id": "TR-D-14-003",
+      "district_name": "Gerede",
+      "polygon_count": 2,
+      "max_dist_deg": 0.1
+    },
+    {
+      "id": "TR-Y-14-003-K-0066",
+      "name": "Nuhören",
+      "province_id": "TR-P-14",
+      "district_id": "TR-D-14-003",
+      "district_name": "Gerede",
+      "polygon_count": 2,
+      "max_dist_deg": 0.122
+    },
+    {
+      "id": "TR-Y-14-003-K-0071",
+      "name": "Sapanlıurgancılar",
+      "province_id": "TR-P-14",
+      "district_id": "TR-D-14-003",
+      "district_name": "Gerede",
+      "polygon_count": 2,
+      "max_dist_deg": 0.143
+    },
+    {
+      "id": "TR-Y-14-003-K-0073",
+      "name": "Sipahiler",
+      "province_id": "TR-P-14",
+      "district_id": "TR-D-14-003",
+      "district_name": "Gerede",
+      "polygon_count": 2,
+      "max_dist_deg": 0.18
+    },
+    {
+      "id": "TR-Y-14-003-K-0075",
+      "name": "Süllertoklar",
+      "province_id": "TR-P-14",
+      "district_id": "TR-D-14-003",
+      "district_name": "Gerede",
+      "polygon_count": 2,
+      "max_dist_deg": 0.176
+    },
+    {
+      "id": "TR-Y-14-003-K-0082",
+      "name": "Yakakaya",
+      "province_id": "TR-P-14",
+      "district_id": "TR-D-14-003",
+      "district_name": "Gerede",
+      "polygon_count": 2,
+      "max_dist_deg": 0.17
+    },
+    {
+      "id": "TR-Y-14-003-K-0084",
+      "name": "Yazıköy",
+      "province_id": "TR-P-14",
+      "district_id": "TR-D-14-003",
+      "district_name": "Gerede",
+      "polygon_count": 3,
+      "max_dist_deg": 0.193
+    },
+    {
+      "id": "TR-Y-14-003-K-0085",
+      "name": "Yelkenler",
+      "province_id": "TR-P-14",
+      "district_id": "TR-D-14-003",
+      "district_name": "Gerede",
+      "polygon_count": 2,
+      "max_dist_deg": 0.152
+    },
+    {
+      "id": "TR-Y-14-005-K-0012",
+      "name": "Karacaören",
+      "province_id": "TR-P-14",
+      "district_id": "TR-D-14-005",
+      "district_name": "Kıbrıscık",
+      "polygon_count": 3,
+      "max_dist_deg": 0.102
+    },
+    {
+      "id": "TR-Y-14-005-K-0017",
+      "name": "Köseler",
+      "province_id": "TR-P-14",
+      "district_id": "TR-D-14-005",
+      "district_name": "Kıbrıscık",
+      "polygon_count": 3,
+      "max_dist_deg": 0.131
+    },
+    {
+      "id": "TR-Y-14-005-K-0022",
+      "name": "Yazıca",
+      "province_id": "TR-P-14",
+      "district_id": "TR-D-14-005",
+      "district_name": "Kıbrıscık",
+      "polygon_count": 3,
+      "max_dist_deg": 0.182
+    },
+    {
+      "id": "TR-Y-14-007-K-0016",
+      "name": "Dedeler",
+      "province_id": "TR-P-14",
+      "district_id": "TR-D-14-007",
+      "district_name": "Mudurnu",
+      "polygon_count": 2,
+      "max_dist_deg": 0.146
+    },
+    {
+      "id": "TR-Y-14-007-K-0055",
+      "name": "Pelitözü",
+      "province_id": "TR-P-14",
+      "district_id": "TR-D-14-007",
+      "district_name": "Mudurnu",
+      "polygon_count": 2,
+      "max_dist_deg": 0.112
+    },
+    {
+      "id": "TR-Y-14-008-K-0002",
+      "name": "Bakırlı",
+      "province_id": "TR-P-14",
+      "district_id": "TR-D-14-008",
+      "district_name": "Seben",
+      "polygon_count": 2,
+      "max_dist_deg": 0.15
+    },
+    {
+      "id": "TR-Y-14-008-K-0008",
+      "name": "Ekiciler",
+      "province_id": "TR-P-14",
+      "district_id": "TR-D-14-008",
+      "district_name": "Seben",
+      "polygon_count": 2,
+      "max_dist_deg": 0.129
+    },
+    {
+      "id": "TR-Y-14-008-K-0009",
+      "name": "Gerenözü",
+      "province_id": "TR-P-14",
+      "district_id": "TR-D-14-008",
+      "district_name": "Seben",
+      "polygon_count": 2,
+      "max_dist_deg": 0.206
+    },
+    {
+      "id": "TR-Y-14-008-K-0010",
+      "name": "Gökhaliller",
+      "province_id": "TR-P-14",
+      "district_id": "TR-D-14-008",
+      "district_name": "Seben",
+      "polygon_count": 2,
+      "max_dist_deg": 0.196
+    },
+    {
+      "id": "TR-Y-14-008-K-0012",
+      "name": "Haccağız",
+      "province_id": "TR-P-14",
+      "district_id": "TR-D-14-008",
+      "district_name": "Seben",
+      "polygon_count": 2,
+      "max_dist_deg": 0.336
+    },
+    {
+      "id": "TR-Y-14-008-K-0023",
+      "name": "Nimetli",
+      "province_id": "TR-P-14",
+      "district_id": "TR-D-14-008",
+      "district_name": "Seben",
+      "polygon_count": 2,
+      "max_dist_deg": 0.154
+    },
+    {
+      "id": "TR-Y-14-008-K-0027",
+      "name": "Tepeköy",
+      "province_id": "TR-P-14",
+      "district_id": "TR-D-14-008",
+      "district_name": "Seben",
+      "polygon_count": 2,
+      "max_dist_deg": 0.188
+    },
+    {
+      "id": "TR-Y-25-010-M-0008",
+      "name": "Camikebir",
+      "province_id": "TR-P-25",
+      "district_id": "TR-D-25-010",
+      "district_name": "Narman",
+      "polygon_count": 2,
+      "max_dist_deg": 0.134
+    },
+    {
+      "id": "TR-Y-25-016-M-0056",
+      "name": "Timurkışla",
+      "province_id": "TR-P-25",
+      "district_id": "TR-D-25-016",
+      "district_name": "Şenkaya",
+      "polygon_count": 2,
+      "max_dist_deg": 0.116
+    },
+    {
+      "id": "TR-Y-25-016-M-0041",
+      "name": "Nişantaşı",
+      "province_id": "TR-P-25",
+      "district_id": "TR-D-25-016",
+      "district_name": "Şenkaya",
+      "polygon_count": 2,
+      "max_dist_deg": 0.143
+    },
+    {
+      "id": "TR-Y-25-016-M-0066",
+      "name": "Yoğurtçular",
+      "province_id": "TR-P-25",
+      "district_id": "TR-D-25-016",
+      "district_name": "Şenkaya",
+      "polygon_count": 2,
+      "max_dist_deg": 0.131
+    },
+    {
+      "id": "TR-Y-19-007-K-0021",
+      "name": "Çukuralıç",
+      "province_id": "TR-P-19",
+      "district_id": "TR-D-19-007",
+      "district_name": "Kargı",
+      "polygon_count": 2,
+      "max_dist_deg": 0.153
+    },
+    {
+      "id": "TR-Y-18-003-K-0026",
+      "name": "Doğantepe",
+      "province_id": "TR-P-18",
+      "district_id": "TR-D-18-003",
+      "district_name": "Çankırı",
+      "polygon_count": 2,
+      "max_dist_deg": 0.147
+    },
+    {
+      "id": "TR-Y-60-007-K-0002",
+      "name": "Akdoğmuş",
+      "province_id": "TR-P-60",
+      "district_id": "TR-D-60-007",
+      "district_name": "Reşadiye",
+      "polygon_count": 2,
+      "max_dist_deg": 0.15
+    },
+    {
+      "id": "TR-Y-63-004-M-0023",
+      "name": "Ensar",
+      "province_id": "TR-P-63",
+      "district_id": "TR-D-63-004",
+      "district_name": "Ceylanpınar",
+      "polygon_count": 2,
+      "max_dist_deg": 0.253
+    },
+    {
+      "id": "TR-Y-63-008-M-0063",
+      "name": "Gözcü",
+      "province_id": "TR-P-63",
+      "district_id": "TR-D-63-008",
+      "district_name": "Harran",
+      "polygon_count": 2,
+      "max_dist_deg": 0.123
+    },
+    {
+      "id": "TR-Y-58-008-K-0020",
+      "name": "Çimenyenice",
+      "province_id": "TR-P-58",
+      "district_id": "TR-D-58-008",
+      "district_name": "Hafik",
+      "polygon_count": 3,
+      "max_dist_deg": 0.127
+    },
+    {
+      "id": "TR-Y-58-008-K-0072",
+      "name": "Yarhisar",
+      "province_id": "TR-P-58",
+      "district_id": "TR-D-58-008",
+      "district_name": "Hafik",
+      "polygon_count": 2,
+      "max_dist_deg": 0.146
+    },
+    {
+      "id": "TR-Y-58-011-K-0008",
+      "name": "Çandır",
+      "province_id": "TR-P-58",
+      "district_id": "TR-D-58-011",
+      "district_name": "Koyulhisar",
+      "polygon_count": 2,
+      "max_dist_deg": 0.113
+    },
+    {
+      "id": "TR-Y-58-011-K-0029",
+      "name": "Kızılelma",
+      "province_id": "TR-P-58",
+      "district_id": "TR-D-58-011",
+      "district_name": "Koyulhisar",
+      "polygon_count": 2,
+      "max_dist_deg": 0.146
+    },
+    {
+      "id": "TR-Y-58-011-K-0039",
+      "name": "Yağcılar",
+      "province_id": "TR-P-58",
+      "district_id": "TR-D-58-011",
+      "district_name": "Koyulhisar",
+      "polygon_count": 2,
+      "max_dist_deg": 0.105
+    },
+    {
+      "id": "TR-Y-58-017-K-0097",
+      "name": "Nasırköy",
+      "province_id": "TR-P-58",
+      "district_id": "TR-D-58-017",
+      "district_name": "Zara",
+      "polygon_count": 2,
+      "max_dist_deg": 0.196
+    },
+    {
+      "id": "TR-Y-58-017-K-0114",
+      "name": "Tepeköy",
+      "province_id": "TR-P-58",
+      "district_id": "TR-D-58-017",
+      "district_name": "Zara",
+      "polygon_count": 2,
+      "max_dist_deg": 0.104
+    },
+    {
+      "id": "TR-Y-24-007-K-0027",
+      "name": "Çamlımülk",
+      "province_id": "TR-P-24",
+      "district_id": "TR-D-24-007",
+      "district_name": "Refahiye",
+      "polygon_count": 2,
+      "max_dist_deg": 0.118
+    },
+    {
+      "id": "TR-Y-75-002-K-0021",
+      "name": "Kenardere",
+      "province_id": "TR-P-75",
+      "district_id": "TR-D-75-002",
+      "district_name": "Çıldır",
+      "polygon_count": 2,
+      "max_dist_deg": 0.117
+    },
+    {
+      "id": "TR-Y-75-005-K-0009",
+      "name": "Çayağzı",
+      "province_id": "TR-P-75",
+      "district_id": "TR-D-75-005",
+      "district_name": "Hanak",
+      "polygon_count": 2,
+      "max_dist_deg": 0.239
+    },
+    {
+      "id": "TR-Y-75-005-K-0010",
+      "name": "Çiçeklidağ",
+      "province_id": "TR-P-75",
+      "district_id": "TR-D-75-005",
+      "district_name": "Hanak",
+      "polygon_count": 2,
+      "max_dist_deg": 0.102
+    },
+    {
+      "id": "TR-Y-75-005-K-0020",
+      "name": "Serinkuyu",
+      "province_id": "TR-P-75",
+      "district_id": "TR-D-75-005",
+      "district_name": "Hanak",
+      "polygon_count": 2,
+      "max_dist_deg": 0.105
+    },
+    {
+      "id": "TR-Y-75-006-K-0005",
+      "name": "Armutveren",
+      "province_id": "TR-P-75",
+      "district_id": "TR-D-75-006",
+      "district_name": "Posof",
+      "polygon_count": 2,
+      "max_dist_deg": 0.17
+    },
+    {
+      "id": "TR-Y-75-006-K-0011",
+      "name": "Binbaşıeminbey",
+      "province_id": "TR-P-75",
+      "district_id": "TR-D-75-006",
+      "district_name": "Posof",
+      "polygon_count": 2,
+      "max_dist_deg": 0.146
+    },
+    {
+      "id": "TR-Y-75-006-K-0024",
+      "name": "İncedere",
+      "province_id": "TR-P-75",
+      "district_id": "TR-D-75-006",
+      "district_name": "Posof",
+      "polygon_count": 2,
+      "max_dist_deg": 0.12
+    },
+    {
+      "id": "TR-Y-75-006-K-0031",
+      "name": "Kumlukoz",
+      "province_id": "TR-P-75",
+      "district_id": "TR-D-75-006",
+      "district_name": "Posof",
+      "polygon_count": 2,
+      "max_dist_deg": 0.161
+    },
+    {
+      "id": "TR-Y-75-006-K-0040",
+      "name": "Taşkıran",
+      "province_id": "TR-P-75",
+      "district_id": "TR-D-75-006",
+      "district_name": "Posof",
+      "polygon_count": 2,
+      "max_dist_deg": 0.113
+    },
+    {
+      "id": "TR-Y-55-002-M-0042",
+      "name": "Pelitbüküsekicek",
+      "province_id": "TR-P-55",
+      "district_id": "TR-D-55-002",
+      "district_name": "Alaçam",
+      "polygon_count": 2,
+      "max_dist_deg": 0.129
+    },
+    {
+      "id": "TR-Y-37-007-K-0041",
+      "name": "Yunuslar",
+      "province_id": "TR-P-37",
+      "district_id": "TR-D-37-007",
+      "district_name": "Çatalzeytin",
+      "polygon_count": 2,
+      "max_dist_deg": 0.124
+    },
+    {
+      "id": "TR-Y-04-006-K-0017",
+      "name": "Çaputlu",
+      "province_id": "TR-P-04",
+      "district_id": "TR-D-04-006",
+      "district_name": "Patnos",
+      "polygon_count": 2,
+      "max_dist_deg": 0.152
+    },
+    {
+      "id": "TR-Y-04-006-K-0035",
+      "name": "Gençali",
+      "province_id": "TR-P-04",
+      "district_id": "TR-D-04-006",
+      "district_name": "Patnos",
+      "polygon_count": 2,
+      "max_dist_deg": 0.16
+    },
+    {
+      "id": "TR-Y-04-006-K-0073",
+      "name": "Taşkın",
+      "province_id": "TR-P-04",
+      "district_id": "TR-D-04-006",
+      "district_name": "Patnos",
+      "polygon_count": 2,
+      "max_dist_deg": 0.133
+    },
+    {
+      "id": "TR-Y-08-001-K-0001",
+      "name": "Akarsu",
+      "province_id": "TR-P-08",
+      "district_id": "TR-D-08-001",
+      "district_name": "Ardanuç",
+      "polygon_count": 2,
+      "max_dist_deg": 0.104
+    },
+    {
+      "id": "TR-Y-08-001-K-0025",
+      "name": "İncilli",
+      "province_id": "TR-P-08",
+      "district_id": "TR-D-08-001",
+      "district_name": "Ardanuç",
+      "polygon_count": 2,
+      "max_dist_deg": 0.132
+    },
+    {
+      "id": "TR-Y-08-001-K-0029",
+      "name": "Kızılcık",
+      "province_id": "TR-P-08",
+      "district_id": "TR-D-08-001",
+      "district_name": "Ardanuç",
+      "polygon_count": 4,
+      "max_dist_deg": 0.105
+    },
+    {
+      "id": "TR-Y-08-004-K-0001",
+      "name": "Adagül",
+      "province_id": "TR-P-08",
+      "district_id": "TR-D-08-004",
+      "district_name": "Borçka",
+      "polygon_count": 2,
+      "max_dist_deg": 0.215
+    },
+    {
+      "id": "TR-Y-08-004-K-0003",
+      "name": "Alaca",
+      "province_id": "TR-P-08",
+      "district_id": "TR-D-08-004",
+      "district_name": "Borçka",
+      "polygon_count": 2,
+      "max_dist_deg": 0.202
+    },
+    {
+      "id": "TR-Y-08-004-K-0005",
+      "name": "Aralık",
+      "province_id": "TR-P-08",
+      "district_id": "TR-D-08-004",
+      "district_name": "Borçka",
+      "polygon_count": 2,
+      "max_dist_deg": 0.17
+    },
+    {
+      "id": "TR-Y-08-004-K-0006",
+      "name": "Arkaköy",
+      "province_id": "TR-P-08",
+      "district_id": "TR-D-08-004",
+      "district_name": "Borçka",
+      "polygon_count": 2,
+      "max_dist_deg": 0.232
+    },
+    {
+      "id": "TR-Y-08-004-K-0013",
+      "name": "Camili",
+      "province_id": "TR-P-08",
+      "district_id": "TR-D-08-004",
+      "district_name": "Borçka",
+      "polygon_count": 3,
+      "max_dist_deg": 0.119
+    },
+    {
+      "id": "TR-Y-08-004-K-0017",
+      "name": "Civan",
+      "province_id": "TR-P-08",
+      "district_id": "TR-D-08-004",
+      "district_name": "Borçka",
+      "polygon_count": 2,
+      "max_dist_deg": 0.31
+    },
+    {
+      "id": "TR-Y-08-004-K-0019",
+      "name": "Düzenli",
+      "province_id": "TR-P-08",
+      "district_id": "TR-D-08-004",
+      "district_name": "Borçka",
+      "polygon_count": 2,
+      "max_dist_deg": 0.183
+    },
+    {
+      "id": "TR-Y-08-004-K-0026",
+      "name": "İbrikli",
+      "province_id": "TR-P-08",
+      "district_id": "TR-D-08-004",
+      "district_name": "Borçka",
+      "polygon_count": 2,
+      "max_dist_deg": 0.229
+    },
+    {
+      "id": "TR-Y-08-004-K-0030",
+      "name": "Kayalar",
+      "province_id": "TR-P-08",
+      "district_id": "TR-D-08-004",
+      "district_name": "Borçka",
+      "polygon_count": 2,
+      "max_dist_deg": 0.156
+    },
+    {
+      "id": "TR-Y-08-004-K-0031",
+      "name": "Kaynarca",
+      "province_id": "TR-P-08",
+      "district_id": "TR-D-08-004",
+      "district_name": "Borçka",
+      "polygon_count": 2,
+      "max_dist_deg": 0.117
+    },
+    {
+      "id": "TR-Y-08-008-K-0011",
+      "name": "Çermik",
+      "province_id": "TR-P-08",
+      "district_id": "TR-D-08-008",
+      "district_name": "Şavşat",
+      "polygon_count": 3,
+      "max_dist_deg": 0.244
+    },
+    {
+      "id": "TR-Y-08-008-K-0012",
+      "name": "Cevizli",
+      "province_id": "TR-P-08",
+      "district_id": "TR-D-08-008",
+      "district_name": "Şavşat",
+      "polygon_count": 2,
+      "max_dist_deg": 0.152
+    },
+    {
+      "id": "TR-Y-08-008-K-0021",
+      "name": "Dutlu",
+      "province_id": "TR-P-08",
+      "district_id": "TR-D-08-008",
+      "district_name": "Şavşat",
+      "polygon_count": 2,
+      "max_dist_deg": 0.122
+    },
+    {
+      "id": "TR-Y-08-008-K-0027",
+      "name": "Ilıca",
+      "province_id": "TR-P-08",
+      "district_id": "TR-D-08-008",
+      "district_name": "Şavşat",
+      "polygon_count": 2,
+      "max_dist_deg": 0.198
+    },
+    {
+      "id": "TR-Y-08-008-K-0031",
+      "name": "Kayadibi",
+      "province_id": "TR-P-08",
+      "district_id": "TR-D-08-008",
+      "district_name": "Şavşat",
+      "polygon_count": 2,
+      "max_dist_deg": 0.174
+    },
+    {
+      "id": "TR-Y-08-008-K-0046",
+      "name": "Şalcı",
+      "province_id": "TR-P-08",
+      "district_id": "TR-D-08-008",
+      "district_name": "Şavşat",
+      "polygon_count": 2,
+      "max_dist_deg": 0.275
+    },
+    {
+      "id": "TR-Y-08-008-K-0051",
+      "name": "Şenocak",
+      "province_id": "TR-P-08",
+      "district_id": "TR-D-08-008",
+      "district_name": "Şavşat",
+      "polygon_count": 2,
+      "max_dist_deg": 0.146
+    },
+    {
+      "id": "TR-Y-08-008-K-0055",
+      "name": "Tepeköy",
+      "province_id": "TR-P-08",
+      "district_id": "TR-D-08-008",
+      "district_name": "Şavşat",
+      "polygon_count": 2,
+      "max_dist_deg": 0.284
+    },
+    {
+      "id": "TR-Y-28-005-K-0001",
+      "name": "Akkaya",
+      "province_id": "TR-P-28",
+      "district_id": "TR-D-28-005",
+      "district_name": "Dereli",
+      "polygon_count": 2,
+      "max_dist_deg": 0.193
+    },
+    {
+      "id": "TR-Y-29-004-K-0017",
+      "name": "Gündoğdu",
+      "province_id": "TR-P-29",
+      "district_id": "TR-D-29-004",
+      "district_name": "Kürtün",
+      "polygon_count": 2,
+      "max_dist_deg": 0.145
+    },
+    {
+      "id": "TR-Y-29-004-K-0029",
+      "name": "Taşlıca",
+      "province_id": "TR-P-29",
+      "district_id": "TR-D-29-004",
+      "district_name": "Kürtün",
+      "polygon_count": 2,
+      "max_dist_deg": 0.166
+    },
+    {
+      "id": "TR-Y-29-005-K-0021",
+      "name": "Çanakçı",
+      "province_id": "TR-P-29",
+      "district_id": "TR-D-29-005",
+      "district_name": "Şiran",
+      "polygon_count": 2,
+      "max_dist_deg": 0.102
+    },
+    {
+      "id": "TR-Y-29-006-K-0004",
+      "name": "Arılı",
+      "province_id": "TR-P-29",
+      "district_id": "TR-D-29-006",
+      "district_name": "Torul",
+      "polygon_count": 2,
+      "max_dist_deg": 0.117
+    },
+    {
+      "id": "TR-Y-57-002-K-0002",
+      "name": "Akyürük",
+      "province_id": "TR-P-57",
+      "district_id": "TR-D-57-002",
+      "district_name": "Boyabat",
+      "polygon_count": 2,
+      "max_dist_deg": 0.155
+    },
+    {
+      "id": "TR-Y-57-002-K-0022",
+      "name": "Çattepe",
+      "province_id": "TR-P-57",
+      "district_id": "TR-D-57-002",
+      "district_name": "Boyabat",
+      "polygon_count": 2,
+      "max_dist_deg": 0.174
+    },
+    {
+      "id": "TR-Y-57-002-K-0031",
+      "name": "Darıözü",
+      "province_id": "TR-P-57",
+      "district_id": "TR-D-57-002",
+      "district_name": "Boyabat",
+      "polygon_count": 3,
+      "max_dist_deg": 0.156
+    },
+    {
+      "id": "TR-Y-57-002-K-0036",
+      "name": "Doğuca",
+      "province_id": "TR-P-57",
+      "district_id": "TR-D-57-002",
+      "district_name": "Boyabat",
+      "polygon_count": 2,
+      "max_dist_deg": 0.262
+    },
+    {
+      "id": "TR-Y-57-002-K-0056",
+      "name": "İsaoğlu",
+      "province_id": "TR-P-57",
+      "district_id": "TR-D-57-002",
+      "district_name": "Boyabat",
+      "polygon_count": 2,
+      "max_dist_deg": 0.125
+    },
+    {
+      "id": "TR-Y-57-002-K-0060",
+      "name": "Kartaloğlu",
+      "province_id": "TR-P-57",
+      "district_id": "TR-D-57-002",
+      "district_name": "Boyabat",
+      "polygon_count": 2,
+      "max_dist_deg": 0.12
+    },
+    {
+      "id": "TR-Y-57-002-K-0064",
+      "name": "Keseköy",
+      "province_id": "TR-P-57",
+      "district_id": "TR-D-57-002",
+      "district_name": "Boyabat",
+      "polygon_count": 2,
+      "max_dist_deg": 0.156
+    },
+    {
+      "id": "TR-Y-57-002-K-0095",
+      "name": "Tırnalı",
+      "province_id": "TR-P-57",
+      "district_id": "TR-D-57-002",
+      "district_name": "Boyabat",
+      "polygon_count": 2,
+      "max_dist_deg": 0.168
+    },
+    {
+      "id": "TR-Y-57-002-K-0098",
+      "name": "Yaylacık",
+      "province_id": "TR-P-57",
+      "district_id": "TR-D-57-002",
+      "district_name": "Boyabat",
+      "polygon_count": 2,
+      "max_dist_deg": 0.163
+    },
+    {
+      "id": "TR-Y-57-004-K-0060",
+      "name": "Uzunöz",
+      "province_id": "TR-P-57",
+      "district_id": "TR-D-57-004",
+      "district_name": "Durağan",
+      "polygon_count": 2,
+      "max_dist_deg": 0.132
+    },
+    {
+      "id": "TR-Y-72-003-K-0021",
+      "name": "Doruk",
+      "province_id": "TR-P-72",
+      "district_id": "TR-D-72-003",
+      "district_name": "Gercüş",
+      "polygon_count": 2,
+      "max_dist_deg": 0.199
+    }
+  ],
+  "sources": [
+    {
+      "province_id": "TR-P-02",
+      "province_name": "Adıyaman",
+      "source_name": "Manuel Kaynak",
+      "source_label": "Manuel Kaynak",
+      "format": "local_geojson",
+      "source_feature_count": 631,
+      "matched_count": 631,
+      "reference_settlement_count": 630,
+      "matched_settlement_count": 629,
+      "unmatched": [],
+      "ambiguous": [],
+      "skipped": [
+        {
+          "id": "TR-Y-02-005-M-0001",
+          "name": "6 Şubat",
+          "district_id": "TR-D-02-005",
+          "status": "out_of_scope"
+        }
+      ],
+      "osb_areas": [
+        {
+          "raw_name": "Petrol OSB",
+          "district_id": "TR-D-02-001",
+          "district_name": "Adıyaman",
+          "osb_id": "TR-Y-02-001-OSB-PETROLOSB"
+        },
+        {
+          "raw_name": "Pınarbaşı OSB",
+          "district_id": "TR-D-02-002",
+          "district_name": "Besni",
+          "osb_id": "TR-Y-02-002-OSB-PINARBASIOSB"
+        }
+      ]
+    },
+    {
+      "province_id": "TR-P-06",
+      "province_name": "Ankara",
+      "source_name": "Ankara Büyükşehir Belediyesi Seffaf Ankara Açık Veri Platformu - MAKS Mahalle",
+      "source_label": "Açık Veri",
+      "format": "local_geojson",
+      "source_feature_count": 1434,
+      "matched_count": 1434,
+      "unmatched": [],
+      "ambiguous": [],
+      "skipped": [],
+      "osb_areas": [
+        {
+          "raw_name": "SARAYOSB",
+          "district_id": "TR-D-06-015",
+          "district_name": "Kahramankazan",
+          "osb_id": "TR-Y-06-015-OSB-SARAYOSB"
+        },
+        {
+          "raw_name": "Mutlu OSB",
+          "district_id": "TR-D-06-008",
+          "district_name": "Çubuk",
+          "osb_id": "TR-Y-06-008-M-SRC-MUTLUOSB"
+        },
+        {
+          "raw_name": "Çekirdeksiz OSB",
+          "district_id": "TR-D-06-021",
+          "district_name": "Polatlı",
+          "osb_id": "TR-Y-06-021-M-SRC-CEKIRDEKSIZOSB"
+        },
+        {
+          "raw_name": "Ahi Evran OSB",
+          "district_id": "TR-D-06-023",
+          "district_name": "Sincan",
+          "osb_id": "TR-Y-06-023-M-SRC-AHIEVRANOSB"
+        },
+        {
+          "raw_name": "Alcı OSB",
+          "district_id": "TR-D-06-023",
+          "district_name": "Sincan",
+          "osb_id": "TR-Y-06-023-M-SRC-ALCIOSB"
+        },
+        {
+          "raw_name": "Malıköy Anadolu OSB",
+          "district_id": "TR-D-06-023",
+          "district_name": "Sincan",
+          "osb_id": "TR-Y-06-023-M-SRC-MALIKOYANADOLUOSB"
+        },
+        {
+          "raw_name": "Malıköy Başkent OSB",
+          "district_id": "TR-D-06-023",
+          "district_name": "Sincan",
+          "osb_id": "TR-Y-06-023-M-SRC-MALIKOYBASKENTOSB"
+        },
+        {
+          "raw_name": "Malıköy Dökümcüler OSB",
+          "district_id": "TR-D-06-023",
+          "district_name": "Sincan",
+          "osb_id": "TR-Y-06-023-M-SRC-MALIKOYDOKUMCULEROSB"
+        },
+        {
+          "raw_name": "Mustafacık OSB",
+          "district_id": "TR-D-06-024",
+          "district_name": "Şereflikoçhisar",
+          "osb_id": "TR-Y-06-024-M-SRC-MUSTAFACIKOSB"
+        },
+        {
+          "raw_name": "İvedik OSB",
+          "district_id": "TR-D-06-025",
+          "district_name": "Yenimahalle",
+          "osb_id": "TR-Y-06-025-M-SRC-IVEDIKOSB"
+        },
+        {
+          "raw_name": "Ostim OSB",
+          "district_id": "TR-D-06-025",
+          "district_name": "Yenimahalle",
+          "osb_id": "TR-Y-06-025-M-SRC-OSTIMOSB"
+        }
+      ]
+    },
+    {
+      "province_id": "TR-P-16",
+      "province_name": "Bursa",
+      "source_name": "Bursa Açık Yeşil Platformu - Mahalle Sınırları",
+      "source_label": "Açık Veri",
+      "format": "local_geojson",
+      "source_feature_count": 1074,
+      "matched_count": 1074,
+      "unmatched": [],
+      "ambiguous": [],
+      "skipped": [],
+      "osb_areas": [
+        {
+          "raw_name": "HAMZABEY OSB",
+          "district_id": "TR-D-16-005",
+          "district_name": "İnegöl",
+          "osb_id": "TR-Y-16-005-OSB-HAMZABEYOSB"
+        },
+        {
+          "raw_name": "SÜLEYMANİYEOSB",
+          "district_id": "TR-D-16-005",
+          "district_name": "İnegöl",
+          "osb_id": "TR-Y-16-005-OSB-SULEYMANIYEOSB"
+        },
+        {
+          "raw_name": "MİNARELİÇAVUŞOSB",
+          "district_id": "TR-D-16-012",
+          "district_name": "Nilüfer",
+          "osb_id": "TR-Y-16-012-OSB-MINARELICAVUSOSB"
+        },
+        {
+          "raw_name": "KURTULUŞOSB",
+          "district_id": "TR-D-16-003",
+          "district_name": "Gürsu",
+          "osb_id": "TR-Y-16-003-OSB-KURTULUSOSB"
+        },
+        {
+          "raw_name": "YENİDOĞANOSB",
+          "district_id": "TR-D-16-003",
+          "district_name": "Gürsu",
+          "osb_id": "TR-Y-16-003-OSB-YENIDOGANOSB"
+        },
+        {
+          "raw_name": "ATA SB",
+          "district_id": "TR-D-16-002",
+          "district_name": "Gemlik",
+          "osb_id": "TR-Y-16-002-OSB-ATASB"
+        },
+        {
+          "raw_name": "AHMET VEFİK PAŞA OSB",
+          "district_id": "TR-D-16-009",
+          "district_name": "Kestel",
+          "osb_id": "TR-Y-16-009-OSB-AHMETVEFIKPASAOSB"
+        },
+        {
+          "raw_name": "BARAKFAKİH OSB",
+          "district_id": "TR-D-16-009",
+          "district_name": "Kestel",
+          "osb_id": "TR-Y-16-009-OSB-BARAKFAKIHOSB"
+        },
+        {
+          "raw_name": "DEMİRTAŞ DUMLUPINAROSB",
+          "district_id": "TR-D-16-015",
+          "district_name": "Osmangazi",
+          "osb_id": "TR-Y-16-015-OSB-DEMIRTASDUMLUPINAROSB"
+        },
+        {
+          "raw_name": "HASANAĞA OSB",
+          "district_id": "TR-D-16-012",
+          "district_name": "Nilüfer",
+          "osb_id": "TR-Y-16-012-OSB-HASANAGAOSB"
+        },
+        {
+          "raw_name": "MİNARELİÇAVUŞ BURSA OSB",
+          "district_id": "TR-D-16-012",
+          "district_name": "Nilüfer",
+          "osb_id": "TR-Y-16-012-OSB-MINARELICAVUSBURSAOSB"
+        },
+        {
+          "raw_name": "BALATOSB",
+          "district_id": "TR-D-16-012",
+          "district_name": "Nilüfer",
+          "osb_id": "TR-Y-16-012-OSB-BALATOSB"
+        },
+        {
+          "raw_name": "IŞIKTEPEOSB",
+          "district_id": "TR-D-16-012",
+          "district_name": "Nilüfer",
+          "osb_id": "TR-Y-16-012-OSB-ISIKTEPEOSB"
+        },
+        {
+          "raw_name": "FETHİYEOSB",
+          "district_id": "TR-D-16-012",
+          "district_name": "Nilüfer",
+          "osb_id": "TR-Y-16-012-OSB-FETHIYEOSB"
+        }
+      ]
+    },
+    {
+      "province_id": "TR-P-27",
+      "province_name": "Gaziantep",
+      "source_name": "Gaziantep Açık Veri Platformu - Mahalle Sınır Alanları",
+      "source_label": "Açık Veri",
+      "format": "local_kml",
+      "source_feature_count": 786,
+      "matched_count": 786,
+      "unmatched": [],
+      "ambiguous": [],
+      "skipped": [],
+      "osb_areas": [
+        {
+          "raw_name": "Nizip OSB",
+          "district_id": "TR-D-27-004",
+          "district_name": "Nizip",
+          "osb_id": "TR-Y-27-004-M-SRC-NIZIPOSB"
+        },
+        {
+          "raw_name": "Aktoprak SB",
+          "district_id": "TR-D-27-008",
+          "district_name": "Şehitkamil",
+          "osb_id": "TR-Y-27-008-M-SRC-AKTOPRAKSB"
+        },
+        {
+          "raw_name": "Başpınar OSB",
+          "district_id": "TR-D-27-008",
+          "district_name": "Şehitkamil",
+          "osb_id": "TR-Y-27-008-M-SRC-BASPINAROSB"
+        },
+        {
+          "raw_name": "Çaybaşı OSB",
+          "district_id": "TR-D-27-008",
+          "district_name": "Şehitkamil",
+          "osb_id": "TR-Y-27-008-M-SRC-CAYBASIOSB"
+        },
+        {
+          "raw_name": "Sinan OSB",
+          "district_id": "TR-D-27-008",
+          "district_name": "Şehitkamil",
+          "osb_id": "TR-Y-27-008-M-SRC-SINANOSB"
+        }
+      ]
+    },
+    {
+      "province_id": "TR-P-38",
+      "province_name": "Kayseri",
+      "source_name": "Kayseri Büyükşehir Belediyesi Açık Veri Platformu - Mahalle Sınırı",
+      "source_label": "Açık Veri",
+      "format": "local_geojson",
+      "source_feature_count": 711,
+      "matched_count": 711,
+      "unmatched": [],
+      "ambiguous": [],
+      "skipped": [],
+      "osb_areas": []
+    },
+    {
+      "province_id": "TR-P-42",
+      "province_name": "Konya",
+      "source_name": "Konya Büyükşehir Belediyesi Açık Veri Platformu - Mahalleler",
+      "source_label": "Açık Veri",
+      "format": "local_geojson",
+      "source_feature_count": 1143,
+      "matched_count": 1143,
+      "unmatched": [],
+      "ambiguous": [],
+      "skipped": [],
+      "osb_areas": []
+    },
+    {
+      "province_id": "TR-P-44",
+      "province_name": "Malatya",
+      "source_name": "Manuel Kaynak",
+      "source_label": "Manuel Kaynak",
+      "format": "local_geojson",
+      "source_feature_count": 722,
+      "matched_count": 722,
+      "unmatched": [],
+      "ambiguous": [],
+      "skipped": [],
+      "osb_areas": [
+        {
+          "raw_name": "Çaybaşı Osb",
+          "district_id": "TR-D-44-005",
+          "district_name": "Darende",
+          "osb_id": "TR-Y-44-005-OSB-SRC-197979"
+        },
+        {
+          "raw_name": "1. Osb",
+          "district_id": "TR-D-44-013",
+          "district_name": "Yeşilyurt",
+          "osb_id": "TR-Y-44-013-OSB-SRC-51788"
+        },
+        {
+          "raw_name": "2. Osb",
+          "district_id": "TR-D-44-013",
+          "district_name": "Yeşilyurt",
+          "osb_id": "TR-Y-44-013-OSB-SRC-51787"
+        }
+      ]
+    },
+    {
+      "province_id": "TR-P-52",
+      "province_name": "Ordu",
+      "source_name": "Ordu Büyükşehir Belediyesi Akıllı Şehir Açık Veri Platformu - Mahalleler",
+      "source_label": "Açık Veri",
+      "format": "local_geojson",
+      "source_feature_count": 772,
+      "matched_count": 772,
+      "unmatched": [],
+      "ambiguous": [],
+      "skipped": [],
+      "osb_areas": []
+    },
+    {
+      "province_id": "TR-P-48",
+      "province_name": "Muğla",
+      "source_name": "Muğla Büyükşehir Belediyesi CBS - MAKS Resmi Mahalleler",
+      "source_label": "Açık Veri",
+      "format": "local_geojson",
+      "source_feature_count": 574,
+      "matched_count": 574,
+      "unmatched": [],
+      "ambiguous": [],
+      "skipped": [],
+      "osb_areas": []
+    },
+    {
+      "province_id": "TR-P-20",
+      "province_name": "Denizli",
+      "source_name": "Denizli Adres Bilgi Sistemi - Mahalle Sınırları",
+      "source_label": "Açık Veri",
+      "format": "local_geojson",
+      "source_feature_count": 617,
+      "matched_count": 617,
+      "unmatched": [],
+      "ambiguous": [],
+      "skipped": [],
+      "osb_areas": [
+        {
+          "raw_name": "Denizli OSB",
+          "district_id": "TR-D-20-013",
+          "district_name": "Honaz",
+          "osb_id": "TR-Y-20-013-M-SRC-DENIZLIOSB"
+        }
+      ]
+    },
+    {
+      "province_id": "TR-P-54",
+      "province_name": "Sakarya",
+      "source_name": "Sakarya Büyükşehir Belediyesi Açık Veri Portalı - Mahalle Sınırları",
+      "source_label": "Açık Veri",
+      "format": "local_geojson",
+      "source_feature_count": 677,
+      "matched_count": 677,
+      "unmatched": [],
+      "ambiguous": [],
+      "skipped": [],
+      "osb_areas": [
+        {
+          "raw_name": "SOĞUCAKOSB",
+          "district_id": "TR-D-54-015",
+          "district_name": "Söğütlü",
+          "osb_id": "TR-Y-54-015-OSB-SOGUCAKOSB"
+        },
+        {
+          "raw_name": "KARGALI HANBABAOSB",
+          "district_id": "TR-D-54-007",
+          "district_name": "Hendek",
+          "osb_id": "TR-Y-54-007-OSB-KARGALIHANBABAOSB"
+        },
+        {
+          "raw_name": "SAKARYA I.ORGANİZE SANAYİ BÖLGESİ",
+          "district_id": "TR-D-54-003",
+          "district_name": "Arifiye",
+          "osb_id": "TR-Y-54-003-OSB-SAKARYAIORGANIZESANAYIBOLGESI"
+        },
+        {
+          "raw_name": "Ferizli OSB",
+          "district_id": "TR-D-54-005",
+          "district_name": "Ferizli",
+          "osb_id": "TR-Y-54-005-M-SRC-FERIZLIOSB"
+        }
+      ]
+    },
+    {
+      "province_id": "TR-P-58",
+      "province_name": "Sivas",
+      "source_name": "Manuel Kaynak",
+      "source_label": "Manuel Kaynak",
+      "format": "local_geojson",
+      "source_feature_count": 1495,
+      "matched_count": 1495,
+      "unmatched": [],
+      "ambiguous": [],
+      "skipped": [],
+      "osb_areas": [
+        {
+          "raw_name": "Şeyh Şamil Osb",
+          "district_id": "TR-D-58-012",
+          "district_name": "Sivas",
+          "osb_id": "TR-Y-58-012-OSB-SRC-70308"
+        },
+        {
+          "raw_name": "Ahmetturangazi Osb",
+          "district_id": "TR-D-58-012",
+          "district_name": "Sivas",
+          "osb_id": "TR-Y-58-012-OSB-SRC-70309"
+        },
+        {
+          "raw_name": "Sağır Osb",
+          "district_id": "TR-D-58-014",
+          "district_name": "Şarkışla",
+          "osb_id": "TR-Y-58-014-OSB-SRC-70481"
+        }
+      ]
+    },
+    {
+      "province_id": "TR-P-61",
+      "province_name": "Trabzon",
+      "source_name": "Manuel Kaynak",
+      "source_label": "Manuel Kaynak",
+      "format": "KML",
+      "source_feature_count": 716,
+      "matched_count": 716,
+      "unmatched": [],
+      "ambiguous": [],
+      "skipped": [],
+      "osb_areas": []
+    },
+    {
+      "province_id": "TR-P-41",
+      "province_name": "Kocaeli",
+      "source_name": "Manuel Kaynak",
+      "source_label": "Manuel Kaynak",
+      "format": "local_kml",
+      "source_feature_count": 472,
+      "matched_count": 472,
+      "unmatched": [],
+      "ambiguous": [],
+      "skipped": [],
+      "osb_areas": []
+    },
+    {
+      "province_id": "TR-P-22",
+      "province_name": "Edirne",
+      "source_name": "Manuel Kaynak",
+      "source_label": "Manuel Kaynak",
+      "format": "local_kml",
+      "source_feature_count": 354,
+      "matched_count": 352,
+      "unmatched": [
+        {
+          "status": "unmatched",
+          "raw_name": "TR-Y-22-005-M-SRC-YENIMESCIT",
+          "district_id": null,
+          "district_name": null
+        },
+        {
+          "status": "unmatched",
+          "raw_name": "TR-Y-22-008-OSB-ORGANIZESANAYIBOLGESI",
+          "district_id": null,
+          "district_name": null
+        }
+      ],
+      "ambiguous": [],
+      "skipped": [],
+      "osb_areas": []
+    },
+    {
+      "province_id": "TR-P-17",
+      "province_name": "Canakkale",
+      "source_name": "Manuel Kaynak",
+      "source_label": "Manuel Kaynak",
+      "format": "local_kml",
+      "source_feature_count": 658,
+      "matched_count": 658,
+      "unmatched": [],
+      "ambiguous": [],
+      "skipped": [],
+      "osb_areas": []
+    },
+    {
+      "province_id": "TR-P-09",
+      "province_name": "Aydin",
+      "source_name": "Manuel Kaynak",
+      "source_label": "Manuel Kaynak",
+      "format": "local_kml",
+      "source_feature_count": 674,
+      "matched_count": 674,
+      "unmatched": [],
+      "ambiguous": [],
+      "skipped": [],
+      "osb_areas": [
+        {
+          "raw_name": "Ataosb",
+          "district_id": "TR-D-09-005",
+          "district_name": "Efeler",
+          "osb_id": "TR-Y-09-005-OSB-ATAOSB"
+        },
+        {
+          "raw_name": "Nazilli osb",
+          "district_id": "TR-D-09-014",
+          "district_name": "Nazilli",
+          "osb_id": "TR-Y-09-014-OSB-NAZILLIOSB"
+        },
+        {
+          "raw_name": "Söke osb",
+          "district_id": "TR-D-09-015",
+          "district_name": "Söke",
+          "osb_id": "TR-Y-09-015-OSB-SOKEOSB"
+        }
+      ]
+    },
+    {
+      "province_id": "TR-P-10",
+      "province_name": "Balikesir",
+      "source_name": "Manuel Kaynak",
+      "source_label": "Manuel Kaynak",
+      "format": "local_kml",
+      "source_feature_count": 1136,
+      "matched_count": 1137,
+      "unmatched": [],
+      "ambiguous": [],
+      "skipped": [],
+      "osb_areas": [
+        {
+          "raw_name": "Gaziosmanpaşaosb",
+          "district_id": "TR-D-10-001",
+          "district_name": "Altıeylül",
+          "osb_id": "TR-Y-10-001-M-SRC-GAZIOSMANPASAOSB"
+        }
+      ]
+    },
+    {
+      "province_id": "TR-P-07",
+      "province_name": "Antalya",
+      "source_name": "Manuel Kaynak",
+      "source_label": "Manuel Kaynak",
+      "format": "local_kml",
+      "source_feature_count": 917,
+      "matched_count": 917,
+      "unmatched": [],
+      "ambiguous": [],
+      "skipped": [],
+      "osb_areas": [
+        {
+          "raw_name": "Aosb1kısım",
+          "district_id": "TR-D-07-005",
+          "district_name": "Döşemealtı",
+          "osb_id": "TR-Y-07-005-OSB-AOSB1KISIM"
+        },
+        {
+          "raw_name": "Aosb2kısım",
+          "district_id": "TR-D-07-005",
+          "district_name": "Döşemealtı",
+          "osb_id": "TR-Y-07-005-OSB-AOSB2KISIM"
+        },
+        {
+          "raw_name": "Aosb3kısım",
+          "district_id": "TR-D-07-005",
+          "district_name": "Döşemealtı",
+          "osb_id": "TR-Y-07-005-OSB-AOSB3KISIM"
+        },
+        {
+          "raw_name": "Liman sb",
+          "district_id": "TR-D-07-014",
+          "district_name": "Konyaaltı",
+          "osb_id": "TR-Y-07-014-OSB-LIMANSB"
+        }
+      ]
+    },
+    {
+      "province_id": "TR-P-59",
+      "province_name": "Tekirdağ",
+      "source_name": "Manuel Kaynak",
+      "source_label": "Manuel Kaynak",
+      "format": "local_kml",
+      "source_feature_count": 388,
+      "matched_count": 388,
+      "unmatched": [],
+      "ambiguous": [],
+      "skipped": [],
+      "osb_areas": [
+        {
+          "raw_name": "Gazi Mustafa Kemal Paşa Osb Mah.",
+          "district_id": "TR-D-59-001",
+          "district_name": "Çerkezköy",
+          "osb_id": "TR-Y-59-001-OSB-GAZIMUSTAFAKEMALPASAOSBMAH"
+        },
+        {
+          "raw_name": "Gazi Osman Paşa Osb Mah.",
+          "district_id": "TR-D-59-001",
+          "district_name": "Çerkezköy",
+          "osb_id": "TR-Y-59-001-OSB-GAZIOSMANPASAOSBMAH"
+        },
+        {
+          "raw_name": "Veliköy Osb Mah.",
+          "district_id": "TR-D-59-001",
+          "district_name": "Çerkezköy",
+          "osb_id": "TR-Y-59-001-OSB-VELIKOYOSBMAH"
+        },
+        {
+          "raw_name": "Veliköy-Yalıboyu Osb Mah.",
+          "district_id": "TR-D-59-001",
+          "district_name": "Çerkezköy",
+          "osb_id": "TR-Y-59-001-OSB-VELIKOYYALIBOYUOSBMAH"
+        },
+        {
+          "raw_name": "Yıldırım Beyazıt Osb Mah.",
+          "district_id": "TR-D-59-001",
+          "district_name": "Çerkezköy",
+          "osb_id": "TR-Y-59-001-OSB-YILDIRIMBEYAZITOSBMAH"
+        },
+        {
+          "raw_name": "Türkgücü Osb Mah.",
+          "district_id": "TR-D-59-002",
+          "district_name": "Çorlu",
+          "osb_id": "TR-Y-59-002-OSB-TURKGUCUOSBMAH"
+        },
+        {
+          "raw_name": "Marmaracıkosb Mah.",
+          "district_id": "TR-D-59-003",
+          "district_name": "Ergene",
+          "osb_id": "TR-Y-59-003-OSB-MARMARACIKOSBMAH"
+        },
+        {
+          "raw_name": "Ulaş Osb Mah.",
+          "district_id": "TR-D-59-003",
+          "district_name": "Ergene",
+          "osb_id": "TR-Y-59-003-OSB-ULASOSBMAH"
+        },
+        {
+          "raw_name": "Vakıflar Osb Mah.",
+          "district_id": "TR-D-59-003",
+          "district_name": "Ergene",
+          "osb_id": "TR-Y-59-003-OSB-VAKIFLAROSBMAH"
+        },
+        {
+          "raw_name": "Velimeşe Osb Mah.",
+          "district_id": "TR-D-59-003",
+          "district_name": "Ergene",
+          "osb_id": "TR-Y-59-003-OSB-VELIMESEOSBMAH"
+        },
+        {
+          "raw_name": "Hayraboluosb Mah.",
+          "district_id": "TR-D-59-004",
+          "district_name": "Hayrabolu",
+          "osb_id": "TR-Y-59-004-OSB-HAYRABOLUOSBMAH"
+        },
+        {
+          "raw_name": "Bahçelievlerosb Mah.",
+          "district_id": "TR-D-59-005",
+          "district_name": "Kapaklı",
+          "osb_id": "TR-Y-59-005-OSB-BAHCELIEVLEROSBMAH"
+        },
+        {
+          "raw_name": "İsmetpaşaosb Mah.",
+          "district_id": "TR-D-59-005",
+          "district_name": "Kapaklı",
+          "osb_id": "TR-Y-59-005-OSB-ISMETPASAOSBMAH"
+        },
+        {
+          "raw_name": "Karaağaç Osb Mah.",
+          "district_id": "TR-D-59-005",
+          "district_name": "Kapaklı",
+          "osb_id": "TR-Y-59-005-OSB-KARAAGACOSBMAH"
+        },
+        {
+          "raw_name": "İstiklalkurtpınar Osb Mah.",
+          "district_id": "TR-D-59-008",
+          "district_name": "Muratlı",
+          "osb_id": "TR-Y-59-008-OSB-ISTIKLALKURTPINAROSBMAH"
+        }
+      ]
+    },
+    {
+      "province_id": "TR-P-39",
+      "province_name": "Kırklareli",
+      "source_name": "Manuel Kaynak",
+      "source_label": "Manuel Kaynak",
+      "format": "local_kml",
+      "source_feature_count": 287,
+      "matched_count": 287,
+      "unmatched": [],
+      "ambiguous": [],
+      "skipped": [],
+      "osb_areas": []
+    },
+    {
+      "province_id": "TR-P-34",
+      "province_name": "Istanbul",
+      "source_name": "Manuel Kaynak",
+      "source_label": "Manuel Kaynak",
+      "format": "local_kml",
+      "source_feature_count": 974,
+      "matched_count": 974,
+      "unmatched": [],
+      "ambiguous": [],
+      "skipped": [],
+      "osb_areas": [
+        {
+          "raw_name": "YEŞİLKÖY SB",
+          "district_id": "TR-D-34-007",
+          "district_name": "Bakırköy",
+          "osb_id": "TR-Y-34-007-OSB-YESILKOYSB"
+        },
+        {
+          "raw_name": "İKİTELLİ OSB",
+          "district_id": "TR-D-34-008",
+          "district_name": "Başakşehir",
+          "osb_id": "TR-Y-34-008-OSB-IKITELLIOSB"
+        },
+        {
+          "raw_name": "BEYLİKDÜZÜOSB",
+          "district_id": "TR-D-34-012",
+          "district_name": "Beylikdüzü",
+          "osb_id": "TR-Y-34-012-OSB-BEYLIKDUZUOSB"
+        },
+        {
+          "raw_name": "FERHATPAŞA SB",
+          "district_id": "TR-D-34-015",
+          "district_name": "Çatalca",
+          "osb_id": "TR-Y-34-015-OSB-FERHATPASASB"
+        },
+        {
+          "raw_name": "KÜÇÜKÇEKMECE İKİTELLİOSB",
+          "district_id": "TR-D-34-026",
+          "district_name": "Küçükçekmece",
+          "osb_id": "TR-Y-34-026-OSB-KUCUKCEKMECEIKITELLIOSB"
+        },
+        {
+          "raw_name": "AYDINLI - BİRLİK OSB",
+          "district_id": "TR-D-34-036",
+          "district_name": "Tuzla",
+          "osb_id": "TR-Y-34-036-OSB-AYDINLIBIRLIKOSB"
+        },
+        {
+          "raw_name": "AYDINLI - İSTANBUL AYOSB",
+          "district_id": "TR-D-34-036",
+          "district_name": "Tuzla",
+          "osb_id": "TR-Y-34-036-OSB-AYDINLIISTANBULAYOSB"
+        },
+        {
+          "raw_name": "AYDINLI SB",
+          "district_id": "TR-D-34-036",
+          "district_name": "Tuzla",
+          "osb_id": "TR-Y-34-036-OSB-AYDINLISB"
+        },
+        {
+          "raw_name": "AYDINLI-KOSB",
+          "district_id": "TR-D-34-036",
+          "district_name": "Tuzla",
+          "osb_id": "TR-Y-34-036-OSB-AYDINLIKOSB"
+        },
+        {
+          "raw_name": "DERİ OSB",
+          "district_id": "TR-D-34-036",
+          "district_name": "Tuzla",
+          "osb_id": "TR-Y-34-036-OSB-DERIOSB"
+        },
+        {
+          "raw_name": "TEPEOREN İTOSB",
+          "district_id": "TR-D-34-036",
+          "district_name": "Tuzla",
+          "osb_id": "TR-Y-34-036-OSB-TEPEORENITOSB"
+        },
+        {
+          "raw_name": "DUDULLU OSB",
+          "district_id": "TR-D-34-037",
+          "district_name": "Ümraniye",
+          "osb_id": "TR-Y-34-037-OSB-DUDULLUOSB"
+        }
+      ]
+    },
+    {
+      "province_id": "TR-P-35",
+      "province_name": "Izmir",
+      "source_name": "Manuel Kaynak",
+      "source_label": "Manuel Kaynak",
+      "format": "local_kml",
+      "source_feature_count": 1317,
+      "matched_count": 1317,
+      "unmatched": [],
+      "ambiguous": [],
+      "skipped": [],
+      "osb_areas": [
+        {
+          "raw_name": "ÇORAKLAR OSB",
+          "district_id": "TR-D-35-001",
+          "district_name": "Aliağa",
+          "osb_id": "TR-Y-35-001-OSB-CORAKLAROSB"
+        },
+        {
+          "raw_name": "BATI ANADOLU SERBEST BÖLGESİ",
+          "district_id": "TR-D-35-005",
+          "district_name": "Bergama",
+          "osb_id": "TR-Y-35-005-OSB-BATIANADOLUSERBESTBOLGESI"
+        },
+        {
+          "raw_name": "BERGAMA OSB",
+          "district_id": "TR-D-35-005",
+          "district_name": "Bergama",
+          "osb_id": "TR-Y-35-005-OSB-BERGAMAOSB"
+        },
+        {
+          "raw_name": "BUCAOSB",
+          "district_id": "TR-D-35-008",
+          "district_name": "Buca",
+          "osb_id": "TR-Y-35-008-OSB-BUCAOSB"
+        },
+        {
+          "raw_name": "AOSB",
+          "district_id": "TR-D-35-010",
+          "district_name": "Çiğli",
+          "osb_id": "TR-Y-35-010-OSB-AOSB"
+        },
+        {
+          "raw_name": "ZAFER SB",
+          "district_id": "TR-D-35-013",
+          "district_name": "Gaziemir",
+          "osb_id": "TR-Y-35-013-OSB-ZAFERSB"
+        },
+        {
+          "raw_name": "HALİLBEYLİ OSB",
+          "district_id": "TR-D-35-018",
+          "district_name": "Kemalpaşa",
+          "osb_id": "TR-Y-35-018-OSB-BAYOSB"
+        },
+        {
+          "raw_name": "KEMALPAŞA OSB",
+          "district_id": "TR-D-35-018",
+          "district_name": "Kemalpaşa",
+          "osb_id": "TR-Y-35-018-OSB-KEMALPASAOSB"
+        },
+        {
+          "raw_name": "KINIK TDİOSB",
+          "district_id": "TR-D-35-019",
+          "district_name": "Kınık",
+          "osb_id": "TR-Y-35-019-OSB-KINIKTDIOSB"
+        },
+        {
+          "raw_name": "KINIK OSB",
+          "district_id": "TR-D-35-019",
+          "district_name": "Kınık",
+          "osb_id": "TR-Y-35-019-OSB-KINIKOSB"
+        },
+        {
+          "raw_name": "İTOB OSB",
+          "district_id": "TR-D-35-022",
+          "district_name": "Menderes",
+          "osb_id": "TR-Y-35-022-OSB-ITOBOSB"
+        },
+        {
+          "raw_name": "ATATÜRK PLASTİKOSB",
+          "district_id": "TR-D-35-023",
+          "district_name": "Menemen",
+          "osb_id": "TR-Y-35-023-OSB-ATATURKPLASTIKOSB"
+        },
+        {
+          "raw_name": "MALTEPE SB",
+          "district_id": "TR-D-35-023",
+          "district_name": "Menemen",
+          "osb_id": "TR-Y-35-023-OSB-MALTEPESB"
+        },
+        {
+          "raw_name": "ÖDEMİŞ OSB",
+          "district_id": "TR-D-35-025",
+          "district_name": "Ödemiş",
+          "osb_id": "TR-Y-35-025-OSB-ODEMISOSB"
+        },
+        {
+          "raw_name": "İBNİ MELEK OSB",
+          "district_id": "TR-D-35-028",
+          "district_name": "Tire",
+          "osb_id": "TR-Y-35-028-OSB-IBNIMELEKOSB"
+        },
+        {
+          "raw_name": "ORGANİZE SANAYİ BÖLGESİ",
+          "district_id": "TR-D-35-029",
+          "district_name": "Torbalı",
+          "osb_id": "TR-Y-35-029-OSB-ORGANIZESANAYIBOLGESI"
+        },
+        {
+          "raw_name": "YENİKÖY OSB",
+          "district_id": "TR-D-35-029",
+          "district_name": "Torbalı",
+          "osb_id": "TR-Y-35-029-OSB-YENIKOYOSB"
+        }
+      ]
+    },
+    {
+      "province_id": "TR-P-77",
+      "province_name": "Yalova",
+      "source_name": "Manuel Kaynak",
+      "source_label": "Manuel Kaynak",
+      "format": "local_kml",
+      "source_feature_count": 94,
+      "matched_count": 94,
+      "unmatched": [],
+      "ambiguous": [],
+      "skipped": [],
+      "osb_areas": []
+    },
+    {
+      "province_id": "TR-P-14",
+      "province_name": "Bolu",
+      "source_name": "Manuel Kaynak",
+      "source_label": "Manuel Kaynak",
+      "format": "local_kml",
+      "source_feature_count": 676,
+      "matched_count": 676,
+      "unmatched": [],
+      "ambiguous": [],
+      "skipped": [
+        {
+          "id": "TR-Y-14-001-M-SRC-TRD14001ALPAGUTPIRAHMETLERDEMIRCILERMUCAVIRALANI",
+          "district_id": "TR-D-14-001",
+          "district_name": "Bolu",
+          "reason": "yerleşim olmayan üst alan; mevcut mahalle ve köylerle tümüyle kaplı"
+        },
+        {
+          "id": "TR-Y-14-001-M-SRC-TRD14001CAKMAKLARSALIBEYLERSARICALARDODURGA",
+          "district_id": "TR-D-14-001",
+          "district_name": "Bolu",
+          "reason": "yerleşim olmayan üst alan; mevcut mahalle ve köylerle tümüyle kaplı"
+        },
+        {
+          "id": "TR-Y-14-001-M-SRC-TRD14001KARACASUBELEDIYESI",
+          "district_id": "TR-D-14-001",
+          "district_name": "Bolu",
+          "reason": "yerleşim olmayan üst alan; mevcut mahalle ve köylerle tümüyle kaplı"
+        },
+        {
+          "id": "TR-Y-14-001-M-SRC-TRD14001KURKCULERSANDALLARCIVRILAGACCILARYAYLASI",
+          "district_id": "TR-D-14-001",
+          "district_name": "Bolu",
+          "reason": "yerleşim olmayan üst alan; mevcut mahalle ve köylerle tümüyle kaplı"
+        },
+        {
+          "id": "TR-Y-14-001-M-SRC-TRD14001MUCAVIRALAN1",
+          "district_id": "TR-D-14-001",
+          "district_name": "Bolu",
+          "reason": "yerleşim olmayan üst alan; mevcut mahalle ve köylerle tümüyle kaplı"
+        },
+        {
+          "id": "TR-Y-14-001-M-SRC-TRD14001MUCAVIRALAN2",
+          "district_id": "TR-D-14-001",
+          "district_name": "Bolu",
+          "reason": "yerleşim olmayan üst alan; mevcut mahalle ve köylerle tümüyle kaplı"
+        },
+        {
+          "id": "TR-Y-14-001-M-SRC-TRD14001MUCAVIRALAN3",
+          "district_id": "TR-D-14-001",
+          "district_name": "Bolu",
+          "reason": "yerleşim olmayan üst alan; mevcut mahalle ve köylerle tümüyle kaplı"
+        },
+        {
+          "id": "TR-Y-14-001-M-SRC-TRD14001HIDIRSEHLER",
+          "district_id": "TR-D-14-001",
+          "district_name": "Bolu",
+          "reason": "Hıdırşeyhler köyünün mükerreri; mevcut kayıtlarla tümüyle kaplı"
+        }
+      ],
+      "osb_areas": [
+        {
+          "raw_name": "Demirciler OSB",
+          "district_id": "TR-D-14-003",
+          "district_name": "Gerede",
+          "osb_id": "TR-Y-14-003-OSB-DEMIRCILEROSB"
+        }
+      ]
+    },
+    {
+      "province_id": "TR-P-81",
+      "province_name": "Duzce",
+      "source_name": "Manuel Kaynak",
+      "source_label": "Manuel Kaynak",
+      "format": "local_kml",
+      "source_feature_count": 395,
+      "matched_count": 395,
+      "unmatched": [],
+      "ambiguous": [],
+      "skipped": [],
+      "osb_areas": [
+        {
+          "raw_name": "Cumhuriyet Osb2",
+          "district_id": "TR-D-81-004",
+          "district_name": "Düzce",
+          "osb_id": "TR-Y-81-004-M-SRC-TRD81004CUMHURIYETOSB2"
+        },
+        {
+          "raw_name": "İstiklal Osb1",
+          "district_id": "TR-D-81-004",
+          "district_name": "Düzce",
+          "osb_id": "TR-Y-81-004-M-SRC-TRD81004ISTIKLALOSB1"
+        }
+      ]
+    },
+    {
+      "province_id": "TR-P-25",
+      "province_name": "Erzurum",
+      "source_name": "Manuel Kaynak",
+      "source_label": "Manuel Kaynak",
+      "format": "local_kml",
+      "source_feature_count": 1187,
+      "matched_count": 1187,
+      "unmatched": [],
+      "ambiguous": [],
+      "skipped": [],
+      "osb_areas": []
+    },
+    {
+      "province_id": "TR-P-01",
+      "province_name": "Adana",
+      "source_name": "Manuel Kaynak",
+      "source_label": "Manuel Kaynak",
+      "format": "local_kml",
+      "source_feature_count": 833,
+      "matched_count": 833,
+      "unmatched": [],
+      "ambiguous": [],
+      "skipped": [],
+      "osb_areas": [
+        {
+          "raw_name": "Sarımazı SB",
+          "district_id": "TR-D-01-002",
+          "district_name": "Ceyhan",
+          "osb_id": "TR-Y-01-002-M-SRC-TRD01002SARIMAZISB"
+        },
+        {
+          "raw_name": "Acıdereosb",
+          "district_id": "TR-D-01-011",
+          "district_name": "Sarıçam",
+          "osb_id": "TR-Y-01-011-M-SRC-TRD01011ACIDEREOSB"
+        }
+      ]
+    },
+    {
+      "province_id": "TR-P-33",
+      "province_name": "Mersin",
+      "source_name": "Manuel Kaynak",
+      "source_label": "Manuel Kaynak",
+      "format": "local_kml",
+      "source_feature_count": 811,
+      "matched_count": 811,
+      "unmatched": [],
+      "ambiguous": [],
+      "skipped": [],
+      "osb_areas": [
+        {
+          "raw_name": "Burhanosb",
+          "district_id": "TR-D-33-001",
+          "district_name": "Akdeniz",
+          "osb_id": "TR-Y-33-001-OSB-BURHANOSB"
+        },
+        {
+          "raw_name": "Evciosb",
+          "district_id": "TR-D-33-001",
+          "district_name": "Akdeniz",
+          "osb_id": "TR-Y-33-001-OSB-EVCIOSB"
+        },
+        {
+          "raw_name": "Karaduvar sb",
+          "district_id": "TR-D-33-001",
+          "district_name": "Akdeniz",
+          "osb_id": "TR-Y-33-001-OSB-KARADUVARSB"
+        },
+        {
+          "raw_name": "Nacarlıosb",
+          "district_id": "TR-D-33-001",
+          "district_name": "Akdeniz",
+          "osb_id": "TR-Y-33-001-OSB-NACARLIOSB"
+        },
+        {
+          "raw_name": "Tosmurlu osb",
+          "district_id": "TR-D-33-010",
+          "district_name": "Silifke",
+          "osb_id": "TR-Y-33-010-OSB-TOSMURLUOSB"
+        }
+      ]
+    },
+    {
+      "province_id": "TR-P-03",
+      "province_name": "Afyonkarahisar",
+      "source_name": "Manuel Kaynak",
+      "source_label": "Manuel Kaynak",
+      "format": "local_kml",
+      "source_feature_count": 856,
+      "matched_count": 856,
+      "unmatched": [],
+      "ambiguous": [],
+      "skipped": [],
+      "osb_areas": [
+        {
+          "raw_name": "Afyonkarahisar OSB",
+          "district_id": "TR-D-03-001",
+          "district_name": "Afyonkarahisar",
+          "osb_id": "TR-Y-03-001-OSB-AFYONKARAHISAROSB"
+        },
+        {
+          "raw_name": "Bolvadin OSB",
+          "district_id": "TR-D-03-004",
+          "district_name": "Bolvadin",
+          "osb_id": "TR-Y-03-004-OSB-BOLVADINOSB"
+        },
+        {
+          "raw_name": "Vehbi Koç Sanayi Bölgesi",
+          "district_id": "TR-D-03-007",
+          "district_name": "Dazkırı",
+          "osb_id": "TR-Y-03-007-OSB-VEHBIKOCSANAYIBOLGESI"
+        },
+        {
+          "raw_name": "Mermer OSB",
+          "district_id": "TR-D-03-013",
+          "district_name": "İscehisar",
+          "osb_id": "TR-Y-03-013-OSB-MERMEROSB"
+        },
+        {
+          "raw_name": "Sandıklı OSB",
+          "district_id": "TR-D-03-015",
+          "district_name": "Sandıklı",
+          "osb_id": "TR-Y-03-015-OSB-SANDIKLIOSB"
+        }
+      ]
+    },
+    {
+      "province_id": "TR-P-19",
+      "province_name": "Çorum",
+      "source_name": "Manuel Kaynak",
+      "source_label": "Manuel Kaynak",
+      "format": "local_kml",
+      "source_feature_count": 886,
+      "matched_count": 886,
+      "unmatched": [],
+      "ambiguous": [],
+      "skipped": [],
+      "osb_areas": [
+        {
+          "raw_name": "Pınarçay Osb",
+          "district_id": "TR-D-19-004",
+          "district_name": "Çorum",
+          "osb_id": "TR-Y-19-004-OSB-PINARCAYOSB"
+        }
+      ]
+    },
+    {
+      "province_id": "TR-P-18",
+      "province_name": "Çankırı",
+      "source_name": "Manuel Kaynak",
+      "source_label": "Manuel Kaynak",
+      "format": "local_kml",
+      "source_feature_count": 474,
+      "matched_count": 474,
+      "unmatched": [],
+      "ambiguous": [],
+      "skipped": [],
+      "osb_areas": [
+        {
+          "raw_name": "Çerkeş Osb",
+          "district_id": "TR-D-18-004",
+          "district_name": "Çerkeş",
+          "osb_id": "TR-Y-18-004-OSB-CERKESOSB"
+        },
+        {
+          "raw_name": "Yeni Osb",
+          "district_id": "TR-D-18-011",
+          "district_name": "Şabanözü",
+          "osb_id": "TR-Y-18-011-OSB-YENIOSB"
+        },
+        {
+          "raw_name": "Büyük Osb",
+          "district_id": "TR-D-18-008",
+          "district_name": "Korgun",
+          "osb_id": "TR-Y-18-008-OSB-BUYUKOSB"
+        }
+      ]
+    },
+    {
+      "province_id": "TR-P-40",
+      "province_name": "Kırşehir",
+      "source_name": "Manuel Kaynak",
+      "source_label": "Manuel Kaynak",
+      "format": "local_kml",
+      "source_feature_count": 320,
+      "matched_count": 320,
+      "unmatched": [],
+      "ambiguous": [],
+      "skipped": [],
+      "osb_areas": [
+        {
+          "raw_name": "Güldiken Osb",
+          "district_id": "TR-D-40-006",
+          "district_name": "Kırşehir",
+          "osb_id": "TR-Y-40-006-OSB-GULDIKENOSB"
+        }
+      ]
+    },
+    {
+      "province_id": "TR-P-47",
+      "province_name": "Mardin",
+      "source_name": "Manuel Kaynak",
+      "source_label": "Manuel Kaynak",
+      "format": "local_kml",
+      "source_feature_count": 706,
+      "matched_count": 706,
+      "unmatched": [],
+      "ambiguous": [],
+      "skipped": [],
+      "osb_areas": [
+        {
+          "raw_name": "Ofis OSB",
+          "district_id": "TR-D-47-001",
+          "district_name": "Artuklu",
+          "osb_id": "TR-Y-47-001-OSB-OFISOSB"
+        },
+        {
+          "raw_name": "Yukarıazıklı OSB",
+          "district_id": "TR-D-47-004",
+          "district_name": "Kızıltepe",
+          "osb_id": "TR-Y-47-004-OSB-YUKARIAZIKLIOSB"
+        }
+      ]
+    },
+    {
+      "province_id": "TR-P-67",
+      "province_name": "Zonguldak",
+      "source_name": "Manuel Kaynak",
+      "source_label": "Manuel Kaynak",
+      "format": "local_kml",
+      "source_feature_count": 563,
+      "matched_count": 563,
+      "unmatched": [],
+      "ambiguous": [],
+      "skipped": [],
+      "osb_areas": [
+        {
+          "raw_name": "Keçecioğluosb",
+          "district_id": "TR-D-67-002",
+          "district_name": "Çaycuma",
+          "osb_id": "TR-Y-67-002-M-SRC-TRD67002KECECIOGLUOSB"
+        },
+        {
+          "raw_name": "Velioğluosb",
+          "district_id": "TR-D-67-002",
+          "district_name": "Çaycuma",
+          "osb_id": "TR-Y-67-002-M-SRC-TRD67002VELIOGLUOSB"
+        }
+      ]
+    },
+    {
+      "province_id": "TR-P-64",
+      "province_name": "Uşak",
+      "source_name": "Manuel Kaynak",
+      "source_label": "Manuel Kaynak",
+      "format": "local_kml",
+      "source_feature_count": 321,
+      "matched_count": 321,
+      "unmatched": [],
+      "ambiguous": [],
+      "skipped": [],
+      "osb_areas": [
+        {
+          "raw_name": "Konak Osb",
+          "district_id": "TR-D-64-003",
+          "district_name": "Karahallı",
+          "osb_id": "TR-Y-64-003-OSB-KONAKOSB"
+        },
+        {
+          "raw_name": "Karma Osb",
+          "district_id": "TR-D-64-006",
+          "district_name": "Uşak",
+          "osb_id": "TR-Y-64-006-OSB-KARMAOSB"
+        },
+        {
+          "raw_name": "Tekstil Osb",
+          "district_id": "TR-D-64-006",
+          "district_name": "Uşak",
+          "osb_id": "TR-Y-64-006-OSB-TEKSTILOSB"
+        }
+      ]
+    },
+    {
+      "province_id": "TR-P-43",
+      "province_name": "Kütahya",
+      "source_name": "Manuel Kaynak",
+      "source_label": "Manuel Kaynak",
+      "format": "local_kml",
+      "source_feature_count": 774,
+      "matched_count": 774,
+      "unmatched": [],
+      "ambiguous": [],
+      "skipped": [],
+      "osb_areas": [
+        {
+          "raw_name": "Gediz Osb",
+          "district_id": "TR-D-43-007",
+          "district_name": "Gediz",
+          "osb_id": "TR-Y-43-007-OSB-SRC-51526"
+        },
+        {
+          "raw_name": "Organize Sanayi Bölgesi",
+          "district_id": "TR-D-43-009",
+          "district_name": "Kütahya",
+          "osb_id": "TR-Y-43-009-OSB-SRC-51394"
+        },
+        {
+          "raw_name": "Çalca Osb",
+          "district_id": "TR-D-43-009",
+          "district_name": "Kütahya",
+          "osb_id": "TR-Y-43-009-OSB-SRC-140146"
+        },
+        {
+          "raw_name": "Çobanköy Osb",
+          "district_id": "TR-D-43-013",
+          "district_name": "Tavşanlı",
+          "osb_id": "TR-Y-43-013-OSB-SRC-104436"
+        }
+      ],
+      "missing_official": [
+        {
+          "id": "TR-Y-43-011-M-0014",
+          "name": "Demir",
+          "district_id": "TR-D-43-011",
+          "district_name": "Simav",
+          "type": "mahalle"
+        },
+        {
+          "id": "TR-Y-43-013-M-0014",
+          "name": "Gürağaç",
+          "district_id": "TR-D-43-013",
+          "district_name": "Tavşanlı",
+          "type": "mahalle"
+        }
+      ]
+    },
+    {
+      "province_id": "TR-P-45",
+      "province_name": "Manisa",
+      "source_name": "Manuel Kaynak",
+      "source_label": "Manuel Kaynak",
+      "format": "local_kml",
+      "source_feature_count": 1093,
+      "matched_count": 1093,
+      "unmatched": [],
+      "ambiguous": [],
+      "skipped": [],
+      "osb_areas": [
+        {
+          "raw_name": "Süleymanlı Osb",
+          "district_id": "TR-D-45-002",
+          "district_name": "Akhisar",
+          "osb_id": "TR-Y-45-002-OSB-SRC-198013"
+        },
+        {
+          "raw_name": "Salihli Osb",
+          "district_id": "TR-D-45-010",
+          "district_name": "Salihli",
+          "osb_id": "TR-Y-45-010-OSB-SRC-52345"
+        },
+        {
+          "raw_name": "Selvilitepe Osb",
+          "district_id": "TR-D-45-016",
+          "district_name": "Turgutlu",
+          "osb_id": "TR-Y-45-016-OSB-SRC-52469"
+        },
+        {
+          "raw_name": "Keçiliköy Osb",
+          "district_id": "TR-D-45-017",
+          "district_name": "Yunusemre",
+          "osb_id": "TR-Y-45-017-OSB-SRC-52060"
+        }
+      ]
+    },
+    {
+      "province_id": "TR-P-32",
+      "province_name": "Isparta",
+      "source_name": "Manuel Kaynak",
+      "source_label": "Manuel Kaynak",
+      "format": "local_kml",
+      "source_feature_count": 423,
+      "matched_count": 423,
+      "unmatched": [],
+      "ambiguous": [],
+      "skipped": [],
+      "osb_areas": [
+        {
+          "raw_name": "Vatan Osb",
+          "district_id": "TR-D-32-006",
+          "district_name": "Isparta",
+          "osb_id": "TR-Y-32-006-OSB-SRC-31413"
+        }
+      ]
+    },
+    {
+      "province_id": "TR-P-15",
+      "province_name": "Burdur",
+      "source_name": "Manuel Kaynak",
+      "source_label": "Manuel Kaynak",
+      "format": "local_kml",
+      "source_feature_count": 324,
+      "matched_count": 324,
+      "unmatched": [],
+      "ambiguous": [],
+      "skipped": [],
+      "osb_areas": [
+        {
+          "raw_name": "Çamlıca Osb",
+          "district_id": "TR-D-15-003",
+          "district_name": "Bucak",
+          "osb_id": "TR-Y-15-003-OSB-SRC-11018"
+        },
+        {
+          "raw_name": "Kışla Osb",
+          "district_id": "TR-D-15-004",
+          "district_name": "Burdur",
+          "osb_id": "TR-Y-15-004-OSB-SRC-10977"
+        }
+      ]
+    },
+    {
+      "province_id": "TR-P-31",
+      "province_name": "Hatay",
+      "source_name": "Manuel Kaynak",
+      "source_label": "Manuel Kaynak",
+      "format": "local_kml",
+      "source_feature_count": 601,
+      "matched_count": 601,
+      "unmatched": [],
+      "ambiguous": [],
+      "skipped": [],
+      "osb_areas": [
+        {
+          "raw_name": "Azganlık Osb",
+          "district_id": "TR-D-31-009",
+          "district_name": "İskenderun",
+          "osb_id": "TR-Y-31-009-OSB-SRC-181242"
+        },
+        {
+          "raw_name": "Karşı Osb",
+          "district_id": "TR-D-31-012",
+          "district_name": "Payas",
+          "osb_id": "TR-Y-31-012-OSB-SRC-31193"
+        }
+      ]
+    },
+    {
+      "province_id": "TR-P-46",
+      "province_name": "Kahramanmaraş",
+      "source_name": "Manuel Kaynak",
+      "source_label": "Manuel Kaynak",
+      "format": "local_kml",
+      "source_feature_count": 724,
+      "matched_count": 724,
+      "unmatched": [],
+      "ambiguous": [],
+      "skipped": [],
+      "osb_areas": [
+        {
+          "raw_name": "Çiçek Osb",
+          "district_id": "TR-D-46-006",
+          "district_name": "Elbistan",
+          "osb_id": "TR-Y-46-006-OSB-SRC-197935"
+        },
+        {
+          "raw_name": "Organize Sanayi Bölgesi",
+          "district_id": "TR-D-46-009",
+          "district_name": "Oniki Şubat",
+          "osb_id": "TR-Y-46-009-OSB-SRC-52580"
+        },
+        {
+          "raw_name": "Türkoğlu Osb",
+          "district_id": "TR-D-46-011",
+          "district_name": "Türkoğlu",
+          "osb_id": "TR-Y-46-011-OSB-SRC-139969"
+        }
+      ]
+    },
+    {
+      "province_id": "TR-P-80",
+      "province_name": "Osmaniye",
+      "source_name": "Manuel Kaynak",
+      "source_label": "Manuel Kaynak",
+      "format": "local_kml",
+      "source_feature_count": 295,
+      "matched_count": 295,
+      "unmatched": [],
+      "ambiguous": [],
+      "skipped": [],
+      "osb_areas": []
+    },
+    {
+      "province_id": "TR-P-26",
+      "province_name": "Eskişehir",
+      "source_name": "Manuel Kaynak",
+      "source_label": "Manuel Kaynak",
+      "format": "local_kml",
+      "source_feature_count": 542,
+      "matched_count": 542,
+      "unmatched": [],
+      "ambiguous": [],
+      "skipped": [],
+      "osb_areas": [
+        {
+          "raw_name": "Köprübaşı Osb",
+          "district_id": "TR-D-26-002",
+          "district_name": "Beylikova",
+          "osb_id": "TR-Y-26-002-OSB-SRC-197051"
+        },
+        {
+          "raw_name": "75. Yıl Osb",
+          "district_id": "TR-D-26-010",
+          "district_name": "Odunpazarı",
+          "osb_id": "TR-Y-26-010-OSB-SRC-30149"
+        }
+      ]
+    },
+    {
+      "province_id": "TR-P-70",
+      "province_name": "Karaman",
+      "source_name": "Manuel Kaynak",
+      "source_label": "Manuel Kaynak",
+      "format": "local_kml",
+      "source_feature_count": 292,
+      "matched_count": 292,
+      "unmatched": [],
+      "ambiguous": [],
+      "skipped": [],
+      "osb_areas": [
+        {
+          "raw_name": "Organize Sanayii Bölgesi",
+          "district_id": "TR-D-70-004",
+          "district_name": "Karaman",
+          "osb_id": "TR-Y-70-004-OSB-SRC-90216"
+        }
+      ]
+    },
+    {
+      "province_id": "TR-P-51",
+      "province_name": "Niğde",
+      "source_name": "Manuel Kaynak",
+      "source_label": "Manuel Kaynak",
+      "format": "local_kml",
+      "source_feature_count": 240,
+      "matched_count": 240,
+      "unmatched": [],
+      "ambiguous": [],
+      "skipped": [],
+      "osb_areas": [
+        {
+          "raw_name": "Organize Sanayi Bölgesi",
+          "district_id": "TR-D-51-002",
+          "district_name": "Bor",
+          "osb_id": "TR-Y-51-002-OSB-SRC-98720"
+        }
+      ]
+    },
+    {
+      "province_id": "TR-P-68",
+      "province_name": "Aksaray",
+      "source_name": "Manuel Kaynak",
+      "source_label": "Manuel Kaynak",
+      "format": "local_kml",
+      "source_feature_count": 335,
+      "matched_count": 335,
+      "unmatched": [],
+      "ambiguous": [],
+      "skipped": [],
+      "osb_areas": [
+        {
+          "raw_name": "Erenler Osb",
+          "district_id": "TR-D-68-002",
+          "district_name": "Aksaray",
+          "osb_id": "TR-Y-68-002-OSB-SRC-89995"
+        },
+        {
+          "raw_name": "Kırımlı Osb",
+          "district_id": "TR-D-68-002",
+          "district_name": "Aksaray",
+          "osb_id": "TR-Y-68-002-OSB-SRC-487116"
+        }
+      ]
+    },
+    {
+      "province_id": "TR-P-50",
+      "province_name": "Nevşehir",
+      "source_name": "Manuel Kaynak",
+      "source_label": "Manuel Kaynak",
+      "format": "local_kml",
+      "source_feature_count": 278,
+      "matched_count": 278,
+      "unmatched": [],
+      "ambiguous": [],
+      "skipped": [],
+      "osb_areas": [
+        {
+          "raw_name": "Organize Sanayi Bölgesi",
+          "district_id": "TR-D-50-001",
+          "district_name": "Acıgöl",
+          "osb_id": "TR-Y-50-001-OSB-SRC-99978"
+        }
+      ]
+    },
+    {
+      "province_id": "TR-P-71",
+      "province_name": "Kırıkkale",
+      "source_name": "Manuel Kaynak",
+      "source_label": "Manuel Kaynak",
+      "format": "local_kml",
+      "source_feature_count": 270,
+      "matched_count": 270,
+      "unmatched": [],
+      "ambiguous": [],
+      "skipped": [],
+      "osb_areas": []
+    },
+    {
+      "province_id": "TR-P-66",
+      "province_name": "Yozgat",
+      "source_name": "Manuel Kaynak",
+      "source_label": "Manuel Kaynak",
+      "format": "local_kml",
+      "source_feature_count": 792,
+      "matched_count": 792,
+      "unmatched": [],
+      "ambiguous": [],
+      "skipped": [],
+      "osb_areas": []
+    },
+    {
+      "province_id": "TR-P-11",
+      "province_name": "Bilecik",
+      "source_name": "Manuel Kaynak",
+      "source_label": "Manuel Kaynak",
+      "format": "local_geojson",
+      "source_feature_count": 310,
+      "matched_count": 307,
+      "unmatched": [],
+      "ambiguous": [],
+      "skipped": [
+        {
+          "raw_name": "Bilecik Kayı Osb",
+          "district_id": "TR-D-11-001",
+          "district_name": "Bilecik",
+          "reason": "özel alan; mahalle/köy katmanına dahil edilmedi"
+        },
+        {
+          "raw_name": "Hürriyet 1. Osb",
+          "district_id": "TR-D-11-001",
+          "district_name": "Bilecik",
+          "reason": "özel alan; mahalle/köy katmanına dahil edilmedi"
+        },
+        {
+          "raw_name": "Pamucak Osb",
+          "district_id": "TR-D-11-006",
+          "district_name": "Pazaryeri",
+          "reason": "özel alan; mahalle/köy katmanına dahil edilmedi"
+        }
+      ],
+      "osb_areas": [
+        {
+          "raw_name": "Bilecik Kayı Osb",
+          "district_id": "TR-D-11-001",
+          "district_name": "Bilecik",
+          "osb_id": "TR-Y-11-001-OSB-SRC-100188"
+        },
+        {
+          "raw_name": "Hürriyet 1. Osb",
+          "district_id": "TR-D-11-001",
+          "district_name": "Bilecik",
+          "osb_id": "TR-Y-11-001-OSB-SRC-10620"
+        },
+        {
+          "raw_name": "Pamucak Osb",
+          "district_id": "TR-D-11-006",
+          "district_name": "Pazaryeri",
+          "osb_id": "TR-Y-11-006-OSB-SRC-10661"
+        }
+      ]
+    },
+    {
+      "province_id": "TR-P-30",
+      "province_name": "Hakkari",
+      "source_name": "Manuel Kaynak",
+      "source_label": "Manuel Kaynak",
+      "format": "local_geojson",
+      "source_feature_count": 199,
+      "matched_count": 198,
+      "unmatched": [],
+      "ambiguous": [],
+      "skipped": [
+        {
+          "raw_name": "Otluca Osb",
+          "district_id": "TR-D-30-002",
+          "district_name": "Hakkari",
+          "reason": "özel alan; type osb olarak ayrı yayımlandı ve mülki idare yerleşim sayımına katılmadı"
+        }
+      ],
+      "osb_areas": [
+        {
+          "raw_name": "Otluca Osb",
+          "district_id": "TR-D-30-002",
+          "district_name": "Hakkari",
+          "osb_id": "TR-Y-30-002-OSB-SRC-38202"
+        }
+      ],
+      "notes": [
+        "Five user-confirmed village/mahalle pairs were merged into single mahalle geometries.",
+        "Beşpınar was merged into Karlı per user confirmation.",
+        "Source records use the canonical district label Hakkari."
+      ]
+    },
+    {
+      "province_id": "TR-P-73",
+      "province_name": "Şırnak",
+      "source_name": "Manuel Kaynak",
+      "source_label": "Manuel Kaynak",
+      "format": "local_geojson",
+      "source_feature_count": 340,
+      "matched_count": 339,
+      "unmatched": [],
+      "ambiguous": [],
+      "skipped": [
+        {
+          "raw_name": "Cizre Osb",
+          "district_id": "TR-D-73-002",
+          "district_name": "Cizre",
+          "reason": "özel alan; type osb olarak ayrı yayımlandı ve mülki idare yerleşim sayımına katılmadı"
+        }
+      ],
+      "osb_areas": [
+        {
+          "raw_name": "Cizre Osb",
+          "district_id": "TR-D-73-002",
+          "district_name": "Cizre",
+          "osb_id": "TR-Y-73-002-OSB-SRC-139966"
+        }
+      ],
+      "source_only_features": [
+        {
+          "raw_name": "Ozan Köyü",
+          "name": "Ozan",
+          "type": "koy",
+          "district_id": "TR-D-73-004",
+          "district_name": "İdil",
+          "id": "TR-Y-73-004-K-SRC-2035890",
+          "user_confirmed": true
+        }
+      ],
+      "notes": [
+        "User-confirmed name and type decisions applied.",
+        "Silopi Başak north polygon is village and south polygon is mahalle.",
+        "Şırnak Çadırlı larger polygon is village; smaller polygon is Kumçatı - Çadırlı mahalle.",
+        "Pınarönü two-part geometry and Cizre Dicle / Silopi Cudi low-vertex geometries were confirmed correct by the user.",
+        "Central district is labeled Şırnak."
+      ]
+    },
+    {
+      "province_id": "TR-P-65",
+      "province_name": "Van",
+      "source_name": "Manuel Kaynak",
+      "source_label": "Manuel Kaynak",
+      "format": "local_geojson",
+      "source_feature_count": 697,
+      "matched_count": 696,
+      "unmatched": [],
+      "ambiguous": [],
+      "skipped": [
+        {
+          "raw_name": "Şemsibey Osb",
+          "district_id": "TR-D-65-013",
+          "district_name": "Tuşba",
+          "reason": "özel alan; type osb olarak ayrı yayımlandı ve mülki idare yerleşim sayımına katılmadı"
+        }
+      ],
+      "osb_areas": [
+        {
+          "raw_name": "Şemsibey Osb",
+          "district_id": "TR-D-65-013",
+          "district_name": "Tuşba",
+          "osb_id": "TR-Y-65-013-OSB-SRC-80573"
+        }
+      ],
+      "notes": [
+        "All 46 source/reference name mappings were user-confirmed and applied.",
+        "Tuşba / Ayanıs small polygon is inside Özyurt; removed from Ayanıs; Özyurt remains one Polygon.",
+        "The source report provider label is Açık Kaynak; publication source label is Manuel Kaynak."
+      ]
+    },
+    {
+      "province_id": "TR-P-62",
+      "province_name": "Tunceli",
+      "source_name": "Manuel Kaynak",
+      "source_label": "Manuel Kaynak",
+      "format": "local_geojson",
+      "source_feature_count": 410,
+      "matched_count": 409,
+      "unmatched": [],
+      "ambiguous": [],
+      "skipped": [
+        {
+          "raw_name": "İsmet İnönü Osb",
+          "district_id": "TR-D-62-008",
+          "district_name": "Tunceli",
+          "reason": "özel alan; type osb olarak ayrı yayımlandı ve mülki idare yerleşim sayımına katılmadı"
+        }
+      ],
+      "osb_areas": [
+        {
+          "raw_name": "İsmet İnönü Osb",
+          "district_id": "TR-D-62-008",
+          "district_name": "Tunceli",
+          "osb_id": "TR-Y-62-008-OSB-SRC-139745"
+        }
+      ],
+      "source_only_features": [],
+      "notes": [
+        "Mazgirt / Yeni source feature kullanıcı onayıyla Yenimahalle resmi kaydına eşleştirildi.",
+        "Merkez ilçe haritada Tunceli olarak adlandırılır."
+      ]
+    },
+    {
+      "province_id": "TR-P-60",
+      "province_name": "Tokat",
+      "source_name": "Manuel Kaynak",
+      "source_label": "Manuel Kaynak",
+      "format": "local_kml",
+      "source_feature_count": 943,
+      "matched_count": 943,
+      "unmatched": [],
+      "ambiguous": [],
+      "skipped": [],
+      "osb_areas": [
+        {
+          "raw_name": "Kelkit Osb",
+          "district_id": "TR-D-60-004",
+          "district_name": "Erbaa",
+          "osb_id": "TR-Y-60-004-OSB-KELKITOSB"
+        },
+        {
+          "raw_name": "Niksar Osb",
+          "district_id": "TR-D-60-005",
+          "district_name": "Niksar",
+          "osb_id": "TR-Y-60-005-OSB-NIKSAROSB"
+        },
+        {
+          "raw_name": "Bedestenlioğlu Osb",
+          "district_id": "TR-D-60-009",
+          "district_name": "Tokat",
+          "osb_id": "TR-Y-60-009-OSB-BEDESTENLIOGLUOSB"
+        },
+        {
+          "raw_name": "Organize Sanayi Bölgesi",
+          "district_id": "TR-D-60-010",
+          "district_name": "Turhal",
+          "osb_id": "TR-Y-60-010-OSB-ORGANIZESANAYIBOLGESI"
+        }
+      ],
+      "source_only_count": 61
+    },
+    {
+      "province_id": "TR-P-63",
+      "province_name": "Şanlıurfa",
+      "source_name": "Manuel Kaynak",
+      "source_label": "Manuel Kaynak",
+      "format": "local_kml",
+      "source_feature_count": 1469,
+      "matched_count": 1469,
+      "unmatched": [],
+      "ambiguous": [],
+      "skipped": [],
+      "osb_areas": [
+        {
+          "raw_name": "Koçören Osb",
+          "district_id": "TR-D-63-005",
+          "district_name": "Eyyübiye",
+          "osb_id": "TR-Y-63-005-OSB-KOCORENOSB"
+        }
+      ]
+    },
+    {
+      "province_id": "TR-P-23",
+      "province_name": "Elazığ",
+      "source_name": "Manuel Kaynak",
+      "source_label": "Manuel Kaynak",
+      "format": "local_geojson",
+      "source_feature_count": 706,
+      "matched_count": 706,
+      "reference_settlement_count": 704,
+      "matched_settlement_count": 703,
+      "unmatched": [],
+      "ambiguous": [],
+      "skipped": [
+        {
+          "id": "TR-Y-23-005-K-0083",
+          "name": "Kuşluyazı",
+          "district_id": "TR-D-23-005",
+          "status": "missing_geometry"
+        }
+      ],
+      "osb_areas": [
+        {
+          "raw_name": "Hayvan Ürünleri OSB",
+          "district_id": "TR-D-23-005",
+          "district_name": "Elazığ",
+          "osb_id": "TR-Y-23-005-OSB-HAYVANURUNLERIOSB"
+        },
+        {
+          "raw_name": "Sanayi OSB",
+          "district_id": "TR-D-23-005",
+          "district_name": "Elazığ",
+          "osb_id": "TR-Y-23-005-OSB-SANAYIOSB"
+        },
+        {
+          "raw_name": "Teknova OSB",
+          "district_id": "TR-D-23-005",
+          "district_name": "Elazığ",
+          "osb_id": "TR-Y-23-005-OSB-TEKNOVAOSB"
+        }
+      ]
+    },
+    {
+      "province_id": "TR-P-24",
+      "province_name": "Erzincan",
+      "source_name": "Manuel Kaynak",
+      "source_label": "Manuel Kaynak",
+      "format": "local_geojson",
+      "source_feature_count": 683,
+      "matched_count": 682,
+      "reference_settlement_count": 682,
+      "matched_settlement_count": 682,
+      "unmatched": [],
+      "ambiguous": [],
+      "skipped": [],
+      "source_only_count": 1,
+      "source_only_features": [
+        {
+          "id": "TR-Y-24-008-K-SRC-YAMANLAR",
+          "name": "Yamanlar",
+          "type": "koy",
+          "district_id": "TR-D-24-008",
+          "district_name": "Tercan"
+        }
+      ],
+      "osb_areas": []
+    },
+    {
+      "province_id": "TR-P-36",
+      "province_name": "Kars",
+      "source_name": "Manuel Kaynak",
+      "source_label": "Manuel Kaynak",
+      "format": "local_geojson",
+      "source_feature_count": 441,
+      "matched_count": 441,
+      "reference_settlement_count": 439,
+      "matched_settlement_count": 439,
+      "unmatched": [],
+      "ambiguous": [],
+      "skipped": [],
+      "osb_areas": [
+        {
+          "raw_name": "Kaleiçi OSB",
+          "district_id": "TR-D-36-005",
+          "district_name": "Kars",
+          "osb_id": "TR-Y-36-005-OSB-KALEICIOSB"
+        },
+        {
+          "raw_name": "Paşaçayırı OSB",
+          "district_id": "TR-D-36-005",
+          "district_name": "Kars",
+          "osb_id": "TR-Y-36-005-OSB-PASACAYIRIOSB"
+        }
+      ]
+    },
+    {
+      "province_id": "TR-P-75",
+      "province_name": "Ardahan",
+      "source_name": "Manuel Kaynak",
+      "source_label": "Manuel Kaynak",
+      "format": "local_geojson",
+      "source_feature_count": 266,
+      "matched_count": 259,
+      "reference_settlement_count": 260,
+      "matched_settlement_count": 259,
+      "unmatched": [],
+      "ambiguous": [],
+      "skipped": [
+        {
+          "id": "TR-Y-75-002-M-0002",
+          "name": "Çıldır Merkez",
+          "district_id": "TR-D-75-002",
+          "status": "missing_geometry"
+        }
+      ],
+      "source_only_count": 7,
+      "source_only_features": [
+        {
+          "id": "TR-Y-75-002-M-SRC-CANKAYA",
+          "name": "Çankaya",
+          "type": "mahalle",
+          "district_id": "TR-D-75-002",
+          "district_name": "Çıldır"
+        },
+        {
+          "id": "TR-Y-75-002-M-SRC-CAY",
+          "name": "Çay",
+          "type": "mahalle",
+          "district_id": "TR-D-75-002",
+          "district_name": "Çıldır"
+        },
+        {
+          "id": "TR-Y-75-002-M-SRC-DEDEKORKUT",
+          "name": "Dedekorkut",
+          "type": "mahalle",
+          "district_id": "TR-D-75-002",
+          "district_name": "Çıldır"
+        },
+        {
+          "id": "TR-Y-75-002-M-SRC-SUHARA",
+          "name": "Suhara",
+          "type": "mahalle",
+          "district_id": "TR-D-75-002",
+          "district_name": "Çıldır"
+        },
+        {
+          "id": "TR-Y-75-002-M-SRC-UFUKTEPE",
+          "name": "Ufuktepe",
+          "type": "mahalle",
+          "district_id": "TR-D-75-002",
+          "district_name": "Çıldır"
+        },
+        {
+          "id": "TR-Y-75-002-M-SRC-YAKINSU",
+          "name": "Yakınsu",
+          "type": "mahalle",
+          "district_id": "TR-D-75-002",
+          "district_name": "Çıldır"
+        },
+        {
+          "id": "TR-Y-75-002-M-SRC-YENI",
+          "name": "Yeni",
+          "type": "mahalle",
+          "district_id": "TR-D-75-002",
+          "district_name": "Çıldır"
+        }
+      ],
+      "osb_areas": []
+    },
+    {
+      "province_id": "TR-P-76",
+      "province_name": "Iğdır",
+      "source_name": "Manuel Kaynak",
+      "source_label": "Manuel Kaynak",
+      "format": "local_geojson",
+      "source_feature_count": 200,
+      "matched_count": 200,
+      "reference_settlement_count": 200,
+      "matched_settlement_count": 200,
+      "unmatched": [],
+      "ambiguous": [],
+      "skipped": [],
+      "osb_areas": []
+    },
+    {
+      "province_id": "TR-P-55",
+      "province_name": "Samsun",
+      "source_name": "Manuel Kaynak",
+      "source_label": "Manuel Kaynak",
+      "format": "local_geojson",
+      "source_feature_count": 1258,
+      "matched_count": 1258,
+      "reference_settlement_count": 1253,
+      "matched_settlement_count": 1253,
+      "unmatched": [],
+      "ambiguous": [],
+      "skipped": [],
+      "osb_areas": [
+        {
+          "raw_name": "Yeni Cami OSB",
+          "district_id": "TR-D-55-011",
+          "district_name": "Kavak",
+          "osb_id": "TR-Y-55-011-OSB-YENICAMIOSB"
+        },
+        {
+          "raw_name": "19 Mayıs OSB",
+          "district_id": "TR-D-55-014",
+          "district_name": "Tekkeköy",
+          "osb_id": "TR-Y-55-014-OSB-19MAYISOSB"
+        },
+        {
+          "raw_name": "Çiftlik OSB",
+          "district_id": "TR-D-55-014",
+          "district_name": "Tekkeköy",
+          "osb_id": "TR-Y-55-014-OSB-CIFTLIKOSB"
+        },
+        {
+          "raw_name": "Kerimbey OSB",
+          "district_id": "TR-D-55-014",
+          "district_name": "Tekkeköy",
+          "osb_id": "TR-Y-55-014-OSB-KERIMBEYOSB"
+        },
+        {
+          "raw_name": "Şabanoğlu OSB",
+          "district_id": "TR-D-55-014",
+          "district_name": "Tekkeköy",
+          "osb_id": "TR-Y-55-014-OSB-SABANOGLUOSB"
+        }
+      ]
+    },
+    {
+      "province_id": "TR-P-37",
+      "province_name": "Kastamonu",
+      "source_name": "Manuel Kaynak",
+      "source_label": "Manuel Kaynak",
+      "format": "local_geojson",
+      "source_feature_count": 1228,
+      "matched_count": 1228,
+      "reference_settlement_count": 1228,
+      "matched_settlement_count": 1227,
+      "unmatched": [],
+      "ambiguous": [],
+      "skipped": [
+        {
+          "id": "TR-Y-37-020-M-0023",
+          "name": "Yeni Suluca",
+          "district_id": "TR-D-37-020",
+          "status": "missing_geometry"
+        }
+      ],
+      "osb_areas": [
+        {
+          "raw_name": "Merkez OSB",
+          "district_id": "TR-D-37-017",
+          "district_name": "Seydiler",
+          "osb_id": "TR-Y-37-017-OSB-MERKEZOSB"
+        }
+      ]
+    },
+    {
+      "province_id": "TR-P-21",
+      "province_name": "Diyarbakır",
+      "source_name": "Manuel Kaynak",
+      "source_label": "Manuel Kaynak",
+      "format": "local_geojson",
+      "source_feature_count": 1057,
+      "matched_count": 1057,
+      "reference_settlement_count": 1057,
+      "matched_settlement_count": 1056,
+      "unmatched": [],
+      "ambiguous": [],
+      "skipped": [
+        {
+          "id": "TR-Y-21-015-M-0027",
+          "name": "Çiftliçevre",
+          "district_id": "TR-D-21-015",
+          "status": "missing_geometry"
+        }
+      ],
+      "osb_areas": [
+        {
+          "raw_name": "Oyalı OSB",
+          "district_id": "TR-D-21-007",
+          "district_name": "Eğil",
+          "osb_id": "TR-Y-21-007-OSB-OYALIOSB"
+        }
+      ]
+    },
+    {
+      "province_id": "TR-P-04",
+      "province_name": "Ağrı",
+      "source_name": "Manuel Kaynak",
+      "source_label": "Manuel Kaynak",
+      "format": "local_geojson",
+      "source_feature_count": 664,
+      "matched_count": 664,
+      "reference_settlement_count": 665,
+      "matched_settlement_count": 664,
+      "unmatched": [],
+      "ambiguous": [],
+      "skipped": [
+        {
+          "id": "TR-Y-04-005-M-0004",
+          "name": "Merkez",
+          "district_id": "TR-D-04-005",
+          "status": "missing_geometry"
+        }
+      ],
+      "osb_areas": []
+    },
+    {
+      "province_id": "TR-P-05",
+      "province_name": "Amasya",
+      "source_name": "Manuel Kaynak",
+      "source_label": "Manuel Kaynak",
+      "format": "local_geojson",
+      "source_feature_count": 480,
+      "matched_count": 479,
+      "reference_settlement_count": 479,
+      "matched_settlement_count": 478,
+      "unmatched": [],
+      "ambiguous": [],
+      "skipped": [
+        {
+          "id": "TR-Y-05-001-M-0034",
+          "name": "Soğukpınar",
+          "district_id": "TR-D-05-001",
+          "status": "missing_geometry"
+        }
+      ],
+      "source_only_count": 1,
+      "source_only_features": [
+        {
+          "id": "TR-Y-05-001-M-SRC-ASAGI",
+          "name": "Aşağı",
+          "type": "mahalle",
+          "district_id": "TR-D-05-001",
+          "district_name": "Amasya"
+        }
+      ],
+      "osb_areas": [
+        {
+          "raw_name": "Kümbethatun OSB",
+          "district_id": "TR-D-05-005",
+          "district_name": "Merzifon",
+          "osb_id": "TR-Y-05-005-OSB-KUMBETHATUNOSB"
+        }
+      ]
+    },
+    {
+      "province_id": "TR-P-08",
+      "province_name": "Artvin",
+      "source_name": "Manuel Kaynak",
+      "source_label": "Manuel Kaynak",
+      "format": "local_geojson",
+      "source_feature_count": 366,
+      "matched_count": 364,
+      "reference_settlement_count": 364,
+      "matched_settlement_count": 364,
+      "unmatched": [],
+      "ambiguous": [],
+      "skipped": [],
+      "source_only_count": 2,
+      "source_only_features": [
+        {
+          "id": "TR-Y-08-004-M-SRC-KUCUKKOY",
+          "name": "Küçük Köy",
+          "type": "mahalle",
+          "district_id": "TR-D-08-004",
+          "district_name": "Borçka"
+        },
+        {
+          "id": "TR-Y-08-009-M-SRC-AHALT",
+          "name": "Ahalt",
+          "type": "mahalle",
+          "district_id": "TR-D-08-009",
+          "district_name": "Yusufeli"
+        }
+      ],
+      "osb_areas": []
+    },
+    {
+      "province_id": "TR-P-12",
+      "province_name": "Bingöl",
+      "source_name": "Manuel Kaynak",
+      "source_label": "Manuel Kaynak",
+      "format": "local_geojson",
+      "source_feature_count": 394,
+      "matched_count": 394,
+      "reference_settlement_count": 401,
+      "matched_settlement_count": 394,
+      "unmatched": [],
+      "ambiguous": [],
+      "skipped": [
+        {
+          "id": "TR-Y-12-002-M-0004",
+          "name": "Çay",
+          "district_id": "TR-D-12-002",
+          "status": "missing_geometry"
+        },
+        {
+          "id": "TR-Y-12-002-M-0010",
+          "name": "İçpınar",
+          "district_id": "TR-D-12-002",
+          "status": "missing_geometry"
+        },
+        {
+          "id": "TR-Y-12-002-M-0012",
+          "name": "Ilıca",
+          "district_id": "TR-D-12-002",
+          "status": "missing_geometry"
+        },
+        {
+          "id": "TR-Y-12-002-M-0016",
+          "name": "Kamışlı",
+          "district_id": "TR-D-12-002",
+          "status": "missing_geometry"
+        },
+        {
+          "id": "TR-Y-12-002-M-0020",
+          "name": "Kılıçlı",
+          "district_id": "TR-D-12-002",
+          "status": "missing_geometry"
+        },
+        {
+          "id": "TR-Y-12-002-M-0031",
+          "name": "Uzundere",
+          "district_id": "TR-D-12-002",
+          "status": "missing_geometry"
+        },
+        {
+          "id": "TR-Y-12-005-M-0001",
+          "name": "Abar",
+          "district_id": "TR-D-12-005",
+          "status": "missing_geometry"
+        }
+      ],
+      "osb_areas": []
+    },
+    {
+      "province_id": "TR-P-13",
+      "province_name": "Bitlis",
+      "source_name": "Manuel Kaynak",
+      "source_label": "Manuel Kaynak",
+      "format": "local_geojson",
+      "source_feature_count": 479,
+      "matched_count": 477,
+      "reference_settlement_count": 479,
+      "matched_settlement_count": 477,
+      "unmatched": [],
+      "ambiguous": [],
+      "skipped": [
+        {
+          "id": "TR-Y-13-001-M-0008",
+          "name": "Evrenpaşa",
+          "district_id": "TR-D-13-001",
+          "status": "missing_geometry"
+        },
+        {
+          "id": "TR-Y-13-007-K-0039",
+          "name": "Oruçlu",
+          "district_id": "TR-D-13-007",
+          "status": "missing_geometry"
+        }
+      ],
+      "source_only_count": 2,
+      "source_only_features": [
+        {
+          "id": "TR-Y-13-001-M-SRC-SELCUKLU",
+          "name": "Selçuklu",
+          "type": "mahalle",
+          "district_id": "TR-D-13-001",
+          "district_name": "Adilcevaz"
+        },
+        {
+          "id": "TR-Y-13-007-K-SRC-KOLBASI",
+          "name": "Kolbaşı",
+          "type": "koy",
+          "district_id": "TR-D-13-007",
+          "district_name": "Tatvan"
+        }
+      ],
+      "osb_areas": []
+    },
+    {
+      "province_id": "TR-P-28",
+      "province_name": "Giresun",
+      "source_name": "Manuel Kaynak",
+      "source_label": "Manuel Kaynak",
+      "format": "local_geojson",
+      "source_feature_count": 761,
+      "matched_count": 756,
+      "reference_settlement_count": 756,
+      "matched_settlement_count": 756,
+      "unmatched": [],
+      "ambiguous": [],
+      "skipped": [],
+      "source_only_count": 5,
+      "source_only_features": [
+        {
+          "id": "TR-Y-28-002-M-SRC-PAZARSUYU",
+          "name": "Pazarsuyu",
+          "type": "mahalle",
+          "district_id": "TR-D-28-002",
+          "district_name": "Bulancak"
+        },
+        {
+          "id": "TR-Y-28-004-K-SRC-YESILVADI",
+          "name": "Yeşilvadi",
+          "type": "koy",
+          "district_id": "TR-D-28-004",
+          "district_name": "Çanakçı"
+        },
+        {
+          "id": "TR-Y-28-012-M-SRC-CAGLAYANKARABULDUK",
+          "name": "Çağlayan Karabulduk",
+          "type": "mahalle",
+          "district_id": "TR-D-28-012",
+          "district_name": "Keşap"
+        },
+        {
+          "id": "TR-Y-28-012-M-SRC-KARSIYAKAKARABULDUK",
+          "name": "Karşıyaka Karabulduk",
+          "type": "mahalle",
+          "district_id": "TR-D-28-012",
+          "district_name": "Keşap"
+        },
+        {
+          "id": "TR-Y-28-012-M-SRC-ORTAKARABULDUK",
+          "name": "Orta Karabulduk",
+          "type": "mahalle",
+          "district_id": "TR-D-28-012",
+          "district_name": "Keşap"
+        }
+      ],
+      "osb_areas": [
+        {
+          "raw_name": "Giresun OSB",
+          "district_id": "TR-D-28-009",
+          "district_name": "Giresun",
+          "osb_id": "TR-Y-28-009-OSB-GIRESUNOSB"
+        }
+      ]
+    },
+    {
+      "province_id": "TR-P-29",
+      "province_name": "Gümüşhane",
+      "source_name": "Manuel Kaynak",
+      "source_label": "Manuel Kaynak",
+      "format": "local_geojson",
+      "source_feature_count": 397,
+      "matched_count": 396,
+      "reference_settlement_count": 396,
+      "matched_settlement_count": 396,
+      "unmatched": [],
+      "ambiguous": [],
+      "skipped": [],
+      "source_only_count": 0,
+      "source_only_features": [],
+      "osb_areas": []
+    },
+    {
+      "province_id": "TR-P-49",
+      "province_name": "Muş",
+      "source_name": "Manuel Kaynak",
+      "source_label": "Manuel Kaynak",
+      "format": "local_geojson",
+      "source_feature_count": 494,
+      "matched_count": 494,
+      "reference_settlement_count": 493,
+      "matched_settlement_count": 493,
+      "unmatched": [],
+      "ambiguous": [],
+      "skipped": [],
+      "osb_areas": [
+        {
+          "raw_name": "Muş OSB",
+          "district_id": "TR-D-49-005",
+          "district_name": "Muş",
+          "osb_id": "TR-Y-49-005-OSB-MUSOSB"
+        }
+      ]
+    },
+    {
+      "province_id": "TR-P-53",
+      "province_name": "Rize",
+      "source_name": "Manuel Kaynak",
+      "source_label": "Manuel Kaynak",
+      "format": "local_geojson",
+      "source_feature_count": 559,
+      "matched_count": 559,
+      "reference_settlement_count": 558,
+      "matched_settlement_count": 558,
+      "unmatched": [],
+      "ambiguous": [],
+      "skipped": [],
+      "osb_areas": [
+        {
+          "raw_name": "Aksu OSB",
+          "district_id": "TR-D-53-010",
+          "district_name": "Kalkandere",
+          "osb_id": "TR-Y-53-010-OSB-AKSUOSB"
+        }
+      ]
+    },
+    {
+      "province_id": "TR-P-56",
+      "province_name": "Siirt",
+      "source_name": "Manuel Kaynak",
+      "source_label": "Manuel Kaynak",
+      "format": "local_geojson",
+      "source_feature_count": 346,
+      "matched_count": 345,
+      "reference_settlement_count": 345,
+      "matched_settlement_count": 345,
+      "unmatched": [],
+      "ambiguous": [],
+      "skipped": [],
+      "source_only_count": 1,
+      "source_only_features": [
+        {
+          "id": "TR-Y-56-002-K-SRC-BAGGOZEDADAKLI",
+          "name": "Bağgöze Dadaklı",
+          "type": "koy",
+          "district_id": "TR-D-56-002",
+          "district_name": "Eruh"
+        }
+      ],
+      "osb_areas": []
+    },
+    {
+      "province_id": "TR-P-57",
+      "province_name": "Sinop",
+      "source_name": "Manuel Kaynak",
+      "source_label": "Manuel Kaynak",
+      "format": "local_geojson",
+      "source_feature_count": 517,
+      "matched_count": 516,
+      "reference_settlement_count": 517,
+      "matched_settlement_count": 516,
+      "unmatched": [],
+      "ambiguous": [],
+      "skipped": [
+        {
+          "id": "TR-Y-57-008-M-0004",
+          "name": "Eskicuma",
+          "district_id": "TR-D-57-008",
+          "status": "missing_geometry"
+        }
+      ],
+      "source_only_count": 1,
+      "source_only_features": [
+        {
+          "id": "TR-Y-57-007-K-SRC-FAKILI",
+          "name": "Fakılı",
+          "type": "koy",
+          "district_id": "TR-D-57-007",
+          "district_name": "Saraydüzü"
+        }
+      ],
+      "osb_areas": []
+    },
+    {
+      "province_id": "TR-P-69",
+      "province_name": "Bayburt",
+      "source_name": "Manuel Kaynak",
+      "source_label": "Manuel Kaynak",
+      "format": "local_geojson",
+      "source_feature_count": 199,
+      "matched_count": 198,
+      "reference_settlement_count": 198,
+      "matched_settlement_count": 198,
+      "unmatched": [],
+      "ambiguous": [],
+      "skipped": [],
+      "source_only_count": 1,
+      "source_only_features": [
+        {
+          "id": "TR-Y-69-001-M-SRC-AYDINTEPEYAYLASI",
+          "name": "Aydıntepe Yaylası",
+          "type": "mahalle",
+          "district_id": "TR-D-69-001",
+          "district_name": "Aydıntepe"
+        }
+      ],
+      "osb_areas": []
+    },
+    {
+      "province_id": "TR-P-72",
+      "province_name": "Batman",
+      "source_name": "Manuel Kaynak",
+      "source_label": "Manuel Kaynak",
+      "format": "local_geojson",
+      "source_feature_count": 432,
+      "matched_count": 430,
+      "reference_settlement_count": 430,
+      "matched_settlement_count": 430,
+      "unmatched": [],
+      "ambiguous": [],
+      "skipped": [],
+      "source_only_count": 2,
+      "source_only_features": [
+        {
+          "id": "TR-Y-72-004-M-SRC-BAHCELIEVLER",
+          "name": "Bahçelievler",
+          "type": "mahalle",
+          "district_id": "TR-D-72-004",
+          "district_name": "Hasankeyf"
+        },
+        {
+          "id": "TR-Y-72-004-M-SRC-KALE",
+          "name": "Kale",
+          "type": "mahalle",
+          "district_id": "TR-D-72-004",
+          "district_name": "Hasankeyf"
+        }
+      ],
+      "osb_areas": []
+    },
+    {
+      "province_id": "TR-P-74",
+      "province_name": "Bartın",
+      "source_name": "Manuel Kaynak",
+      "source_label": "Manuel Kaynak",
+      "format": "local_geojson",
+      "source_feature_count": 313,
+      "matched_count": 313,
+      "reference_settlement_count": 313,
+      "matched_settlement_count": 313,
+      "unmatched": [],
+      "ambiguous": [],
+      "skipped": [],
+      "osb_areas": []
+    },
+    {
+      "province_id": "TR-P-78",
+      "province_name": "Karabük",
+      "source_name": "Manuel Kaynak",
+      "source_label": "Manuel Kaynak",
+      "format": "local_geojson",
+      "source_feature_count": 358,
+      "matched_count": 358,
+      "reference_settlement_count": 358,
+      "matched_settlement_count": 358,
+      "unmatched": [],
+      "ambiguous": [],
+      "skipped": [],
+      "osb_areas": []
+    },
+    {
+      "province_id": "TR-P-79",
+      "province_name": "Kilis",
+      "source_name": "Manuel Kaynak",
+      "source_label": "Manuel Kaynak",
+      "format": "local_geojson",
+      "source_feature_count": 230,
+      "matched_count": 230,
+      "reference_settlement_count": 229,
+      "matched_settlement_count": 229,
+      "unmatched": [],
+      "ambiguous": [],
+      "skipped": [],
+      "osb_areas": [
+        {
+          "raw_name": "Kilis OSB",
+          "district_id": "TR-D-79-002",
+          "district_name": "Kilis",
+          "osb_id": "TR-Y-79-002-OSB-KILISOSB"
+        }
+      ]
+    }
+  ]
+}

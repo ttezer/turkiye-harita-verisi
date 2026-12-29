@@ -1,0 +1,607 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Türkiye Haritası İndir | Tüm İl, İlçe ve Mahalleler, 18 Format</title>
+    <meta name="description" content="Tüm Türkiye haritası: 81 ilin ve 973 ilçenin tamamı, her ilçede mahalle verisi. GeoJSON, KML, Shapefile, DXF, CSV ve toplam 18 formatta ücretsiz indirin.">
+    <link rel="canonical" href="https://ttezer.github.io/turkiye-harita-verisi/">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="tr_TR">
+    <meta property="og:site_name" content="Türkiye Harita Verisi">
+    <meta property="og:title" content="Türkiye Haritası İndir | Tüm İl, İlçe ve Mahalleler, 18 Format">
+    <meta property="og:description" content="Tüm Türkiye haritası: 81 ilin ve 973 ilçenin tamamı, her ilçede mahalle verisi. GeoJSON, KML, Shapefile, DXF, CSV ve toplam 18 formatta ücretsiz indirin.">
+    <meta property="og:url" content="https://ttezer.github.io/turkiye-harita-verisi/">
+    <meta property="og:image" content="https://ttezer.github.io/turkiye-harita-verisi/assets/onizleme.jpg">
+    <meta property="og:image:width" content="1280">
+    <meta property="og:image:height" content="800">
+    <meta property="og:image:alt" content="Türkiye Harita Verisi sitesinde İzmir mahalle haritası">
+    <meta name="twitter:card" content="summary_large_image">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Dataset",
+      "name": "Türkiye Harita Verisi",
+      "alternateName": "Turkey administrative boundaries (regions, provinces, districts, neighborhoods)",
+      "description": "Tüm Türkiye haritası: 81 ilin ve 973 ilçenin tamamı, her ilçede mahalle verisi. GeoJSON, KML, Shapefile, DXF, CSV ve toplam 18 formatta ücretsiz indirin. Administrative boundaries of Turkey at region, province, district and neighborhood level, downloadable as GeoJSON, KML, Shapefile and more.",
+      "url": "https://ttezer.github.io/turkiye-harita-verisi/",
+      "sameAs": "https://github.com/ttezer/turkiye-harita-verisi",
+      "license": "https://github.com/ttezer/turkiye-harita-verisi/blob/master/LICENSE.md",
+      "creator": {
+        "@type": "Person",
+        "name": "Tacettin TEZER",
+        "url": "https://github.com/ttezer"
+      },
+      "isAccessibleForFree": true,
+      "inLanguage": "tr",
+      "keywords": [
+        "Türkiye haritası",
+        "il sınırları",
+        "ilçe sınırları",
+        "mahalle sınırları",
+        "GeoJSON",
+        "KML",
+        "Shapefile",
+        "Turkey map",
+        "administrative boundaries"
+      ],
+      "spatialCoverage": {
+        "@type": "Place",
+        "name": "Türkiye"
+      },
+      "distribution": [
+        {
+          "@type": "DataDownload",
+          "name": "Bölgeler",
+          "encodingFormat": "application/geo+json",
+          "contentUrl": "https://ttezer.github.io/turkiye-harita-verisi/dist/geojson/regions.geojson"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "İller",
+          "encodingFormat": "application/geo+json",
+          "contentUrl": "https://ttezer.github.io/turkiye-harita-verisi/dist/geojson/provinces.geojson"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "İlçeler",
+          "encodingFormat": "application/geo+json",
+          "contentUrl": "https://ttezer.github.io/turkiye-harita-verisi/dist/geojson/districts.geojson"
+        }
+      ]
+    }
+    </script>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-H9QM1EV95K"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'G-H9QM1EV95K');
+    </script>
+    <link rel="stylesheet" href="./styles.css?v=ui-revision-8">
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="topbar">
+        <a class="brand" href="#" aria-label="Türkiye Harita Verisi">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 42 42">
+              <path d="M7 9.5 14 6l7 4 7-3 7 5-2 8 3 6-7 3-5 7-8-3-7 2-2-8-4-6 4-6z"/>
+              <circle cx="21" cy="21" r="4.2"/>
+            </svg>
+          </span>
+          <span class="brand-copy">
+            <strong>Türkiye Harita Verisi</strong>
+          </span>
+        </a>
+
+        <div class="header-title" aria-label="Ürün açıklaması">
+          <span>İstediğiniz Formatta</span>
+          <strong>
+            <span class="header-main">Türkiye'mizin Bölge, İl, İlçe ve Mahalle Haritaları</span>
+            <span class="patriot-slogan">
+              <span class="turkish-flag flag-wave" aria-hidden="true"><span class="flag-star"></span></span>
+              <span class="patriot-text">Her şey Vatan İçin</span>
+              <span class="turkish-flag flag-wave flag-wave-alt" aria-hidden="true"><span class="flag-star"></span></span>
+            </span>
+          </strong>
+        </div>
+
+        <button class="theme-toggle" id="themeToggle" type="button" aria-label="Koyu moda geç" title="Görünümü değiştir">
+          <svg class="theme-sun" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.64 5.64l2.12 2.12M16.24 16.24l2.12 2.12M18.36 5.64l-2.12 2.12M7.76 16.24l-2.12 2.12"/>
+            <circle cx="12" cy="12" r="4"/>
+          </svg>
+          <svg class="theme-moon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M20 15.5A8.5 8.5 0 0 1 8.5 4a8.5 8.5 0 1 0 11.5 11.5Z"/>
+          </svg>
+          <span class="theme-label">Koyu</span>
+        </button>
+
+        <a class="github-link" href="https://github.com/ttezer/turkiye-harita-verisi"
+           target="_blank" rel="noopener" aria-label="GitHub reposuna git" title="GitHub reposuna git">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 .9a11.2 11.2 0 0 0-3.54 21.82c.56.1.76-.24.76-.54v-1.92c-3.12.68-3.78-1.33-3.78-1.33-.51-1.3-1.25-1.64-1.25-1.64-1.02-.7.08-.69.08-.69 1.13.08 1.73 1.16 1.73 1.16 1 1.72 2.63 1.22 3.27.93.1-.73.4-1.22.71-1.5-2.49-.28-5.11-1.24-5.11-5.53 0-1.22.44-2.22 1.16-3-.12-.28-.5-1.42.11-2.96 0 0 .95-.3 3.1 1.15a10.75 10.75 0 0 1 5.65 0c2.15-1.45 3.1-1.15 3.1-1.15.61 1.54.23 2.68.11 2.96.72.78 1.16 1.78 1.16 3 0 4.3-2.63 5.25-5.13 5.53.4.35.76 1.03.76 2.08v3.08c0 .3.2.65.77.54A11.2 11.2 0 0 0 12 .9z"/>
+          </svg>
+          <span>GitHub</span>
+        </a>
+      </header>
+
+      <main class="workspace" id="interactive-map">
+        <aside class="left-panel panel">
+          <div class="left-scroll-body">
+          <div class="panel-title">
+            <span class="step">1</span>
+            <div>
+              <h2>Kapsam ve Detay</h2>
+              <p>Neresi ve hangi idari seviyede?</p>
+            </div>
+          </div>
+
+          <div class="selector-grid">
+            <label class="field">
+              <span>Kapsam</span>
+              <select id="scopeSelect">
+                <option value="turkey">Türkiye</option>
+                <option value="region">Bölge</option>
+                <option value="province">İl</option>
+              </select>
+            </label>
+
+            <label class="field">
+              <span>Detay</span>
+              <select id="detailSelect">
+                <option value="region">Bölge</option>
+                <option value="province">İl</option>
+                <option value="district">İlçe</option>
+                <option value="mahalle">Mahalle</option>
+              </select>
+            </label>
+          </div>
+
+          <label class="field is-hidden">
+            <span>Bölge filtresi</span>
+            <select id="regionSelect">
+              <option value="">Tüm Türkiye</option>
+            </select>
+          </label>
+
+          <div class="selector-grid filter-grid">
+          <label class="field is-hidden">
+            <span>İl filtresi</span>
+            <select id="provinceSelect">
+              <option value="">Tüm Türkiye</option>
+            </select>
+          </label>
+
+          <label class="field is-hidden">
+            <span>İlçe filtresi</span>
+            <select id="districtSelect">
+              <option value="">Tüm ilçeler</option>
+            </select>
+          </label>
+          </div>
+
+          <div class="mahalle-note">
+            <strong>Mahalle katmanı</strong>
+            <span>Yalnızca yayımlanabilir veri kaynağı bulunan alanlarda kullanılabilir.</span>
+          </div>
+
+          <section class="formats" id="formatlar">
+            <div class="panel-title compact">
+              <span class="step">2</span>
+              <div>
+                <h2>Format Seçimi</h2>
+                <p>18 hazır çıktı formatı</p>
+              </div>
+            </div>
+
+            <div class="hero-format-strip" aria-label="Dosya formatları">
+              <button class="hero-format-chip is-active" type="button" data-format="geojson"><span class="hero-format-title">GeoJSON</span><span class="hero-format-meta">Vektör</span></button>
+              <button class="hero-format-chip" type="button" data-format="json"><span class="hero-format-title">JSON</span><span class="hero-format-meta">Veri</span></button>
+              <button class="hero-format-chip" type="button" data-format="topojson"><span class="hero-format-title">TopoJSON</span><span class="hero-format-meta">Topo</span></button>
+              <button class="hero-format-chip" type="button" data-format="csv"><span class="hero-format-title">CSV</span><span class="hero-format-meta">Tablo</span></button>
+              <button class="hero-format-chip" type="button" data-format="xlsx"><span class="hero-format-title">XLSX</span><span class="hero-format-meta">Excel</span></button>
+              <button class="hero-format-chip" type="button" data-format="sql"><span class="hero-format-title">SQL</span><span class="hero-format-meta">Sorgu</span></button>
+              <button class="hero-format-chip" type="button" data-format="wkt"><span class="hero-format-title">WKT</span><span class="hero-format-meta">Metin</span></button>
+              <button class="hero-format-chip" type="button" data-format="kml"><span class="hero-format-title">KML</span><span class="hero-format-meta">Harita</span></button>
+              <button class="hero-format-chip" type="button" data-format="kmz"><span class="hero-format-title">KMZ</span><span class="hero-format-meta">Sıkışık</span></button>
+              <button class="hero-format-chip" type="button" data-format="gml"><span class="hero-format-title">GML</span><span class="hero-format-meta">OGC</span></button>
+              <button class="hero-format-chip" type="button" data-format="osm"><span class="hero-format-title">OSM XML</span><span class="hero-format-meta">OSM XML</span></button>
+              <button class="hero-format-chip" type="button" data-format="gpkg"><span class="hero-format-title">GeoPackage</span><span class="hero-format-meta">GIS Paket</span></button>
+              <button class="hero-format-chip" type="button" data-format="shp"><span class="hero-format-title">Shapefile</span><span class="hero-format-meta">Shapefile</span></button>
+              <button class="hero-format-chip" type="button" data-format="dxf"><span class="hero-format-title">DXF</span><span class="hero-format-meta">CAD</span></button>
+              <button class="hero-format-chip" type="button" data-format="svg"><span class="hero-format-title">SVG</span><span class="hero-format-meta">Vektör</span></button>
+              <button class="hero-format-chip" type="button" data-format="png"><span class="hero-format-title">PNG</span><span class="hero-format-meta">Görsel</span></button>
+              <button class="hero-format-chip" type="button" data-format="pdf"><span class="hero-format-title">PDF</span><span class="hero-format-meta">Belge</span></button>
+              <button class="hero-format-chip" type="button" data-format="react-component"><span class="hero-format-title">React</span><span class="hero-format-meta">Kod</span></button>
+            </div>
+
+            <select id="formatSelect" class="logic-only" aria-hidden="true" tabindex="-1">
+              <option value="geojson">GeoJSON</option>
+              <option value="json">JSON</option>
+              <option value="topojson">TopoJSON</option>
+              <option value="csv">CSV</option>
+              <option value="xlsx">XLSX</option>
+              <option value="sql">SQL</option>
+              <option value="wkt">WKT</option>
+              <option value="kml">KML</option>
+              <option value="kmz">KMZ</option>
+              <option value="gml">GML</option>
+              <option value="osm">OSM XML (.osm)</option>
+              <option value="gpkg">GeoPackage (.gpkg)</option>
+              <option value="shp">Shapefile (.shp)</option>
+              <option value="dxf">DXF (.dxf)</option>
+              <option value="svg">SVG</option>
+              <option value="png">PNG</option>
+              <option value="pdf">PDF</option>
+              <option value="react-component">React (.jsx)</option>
+              <option value="eps">EPS · Planlanan</option>
+              <option value="obj">OBJ · Planlanan</option>
+              <option value="stl">STL · Planlanan</option>
+              <option value="glb">GLB · Planlanan</option>
+              <option value="gltf">GLTF · Planlanan</option>
+            </select>
+          </section>
+
+          </div>
+
+        </aside>
+
+        <section class="center-column">
+          <section class="map-card panel">
+            <div class="map-toolbar">
+              <label class="search-field">
+                <span aria-hidden="true">⌕</span>
+                <input id="searchInput" type="search" placeholder="İl, ilçe veya mahalle ara…">
+              </label>
+              <div id="mapClickHint" class="click-hint">
+                <strong>Haritadan seçin</strong>
+                <span>Detayı açmak için bir alana tıklayın</span>
+              </div>
+              <div id="mahallePreviewNotice" class="click-hint mahalle-preview-notice is-hidden" role="status">
+                <strong>Kısmi mahalle gösterimi</strong>
+                <span>Bir bölge veya il seçin.</span>
+              </div>
+            </div>
+
+            <div class="map-stage">
+              <svg id="mapSvg" viewBox="0 0 1200 760" role="img" aria-label="Türkiye idari sınırları"></svg>
+              <div id="mapOverlay" class="map-overlay">Bölge görünümü</div>
+
+              <label class="basemap-control">
+                <span>Altlık</span>
+                <select id="baseLayerSelect" aria-label="Harita altlığı">
+                  <option value="none">Sade</option>
+                  <option value="osm-light">OSM Hafif</option>
+                  <option value="osm-medium">OSM Orta</option>
+                  <option value="osm-strong">OSM Belirgin</option>
+                </select>
+              </label>
+
+              <a id="baseMapAttribution" class="basemap-attribution is-hidden"
+                 href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">
+                © OpenStreetMap contributors
+              </a>
+
+              <div id="mapLoadStatus" class="map-load-status" aria-live="polite">
+                <span id="mapLoadText" class="map-load-text">Veri yükleniyor…</span>
+                <span class="map-load-track" aria-hidden="true">
+                  <span id="mapLoadBar" class="map-load-bar"></span>
+                </span>
+              </div>
+
+              <button id="qualityButton" class="quality-button is-hidden" type="button" aria-expanded="false">
+                Bilinen kalite notu yok
+              </button>
+              <div id="qualityPanel" class="quality-panel is-hidden"></div>
+            </div>
+          </section>
+        </section>
+
+        <aside class="right-panel">
+          <section class="settings panel">
+            <div class="panel-title">
+              <span class="step">3</span>
+              <div>
+                <h2>Alanlar ve Format Ayarları</h2>
+                <p>Seçenekler dosya türüne göre değişir.</p>
+              </div>
+            </div>
+
+            <div class="field" id="fieldsField">
+              <span>Alanlar</span>
+              <div id="fieldChecklist" class="field-checklist"></div>
+            </div>
+
+            <div class="field is-hidden format-info-note" id="shpFieldsNote">
+              <span>Shapefile Alanları</span>
+              <div class="field-note">
+                Bu sürümde Shapefile paketi <strong>.dbf</strong> öznitelik şemasını sabit üretir.
+                Alan seçimi desteklenmediği için yanıltıcı seçenek gösterilmez.
+              </div>
+            </div>
+
+            <div class="field is-hidden format-info-note" id="dxfFieldsNote">
+              <span>DXF Alanları</span>
+              <div class="field-note">
+                DXF bir CAD çizimidir; alan seçimi gerekmez. Sınırlar Netcad uyumlu tabakalara,
+                bölge/il/ilçe/mahalle adları ise merkez noktaya <strong>TEXT</strong> etiketi olarak yazılır.
+              </div>
+            </div>
+
+            <label class="field is-hidden" id="gpkgCrsField">
+              <span>GeoPackage CRS</span>
+              <select id="gpkgCrsSelect">
+                <option value="EPSG:4326">EPSG:4326 · WGS 84</option>
+                <option value="EPSG:3857">EPSG:3857 · Web Mercator</option>
+                <option value="EPSG:32635">EPSG:32635 · WGS 84 / UTM zone 35N</option>
+                <option value="EPSG:32636">EPSG:32636 · WGS 84 / UTM zone 36N</option>
+                <option value="EPSG:5254">EPSG:5254 · Türkiye yerel</option>
+              </select>
+            </label>
+
+            <label class="field is-hidden" id="gpkgGeometryField">
+              <span>GeoPackage geometri tipi</span>
+              <select id="gpkgGeometrySelect">
+                <option value="auto">Otomatik (kaynağı koru)</option>
+                <option value="polygon">Polygon</option>
+                <option value="multiPolygon">MultiPolygon</option>
+              </select>
+            </label>
+
+            <div class="field is-hidden field-note-card" id="gpkgEncodingField">
+              <span>Kodlama</span>
+              <div class="field-note">UTF-8 (sabit). Bu sürümde encoding seçimi yoktur.</div>
+            </div>
+
+            <label class="field is-hidden" id="styleField">
+              <span>Stil</span>
+              <select id="styleSelect">
+                <option value="filled">Dolgulu</option>
+                <option value="transparent">Transparan</option>
+                <option value="outline-only">Sadece sınır</option>
+                <option value="dark">Koyu</option>
+                <option value="light">Açık</option>
+              </select>
+            </label>
+
+            <label class="field is-hidden" id="colorModeField">
+              <span>Renk modu</span>
+              <select id="colorModeSelect">
+                <option value="single">Tek renk</option>
+                <option value="auto">Otomatik renk</option>
+                <option value="palette">Palet</option>
+              </select>
+            </label>
+
+            <label class="field is-hidden" id="paletteField">
+              <span>Palet</span>
+              <select id="paletteSelect">
+                <option value="blue">Mavi</option>
+                <option value="violet">Mor</option>
+                <option value="turquoise">Turkuaz</option>
+                <option value="pastel">Pastel</option>
+                <option value="contrast">Kontrast</option>
+              </select>
+            </label>
+
+            <label class="field is-hidden" id="resolutionField">
+              <span>Çözünürlük</span>
+              <select id="resolutionSelect">
+                <option value="1920x1080">1920x1080</option>
+                <option value="2048x2048">2048x2048</option>
+                <option value="300dpi">300dpi</option>
+              </select>
+            </label>
+
+            <label class="field is-hidden" id="csvDelimiterField">
+              <span>CSV ayırıcı</span>
+              <select id="csvDelimiterSelect">
+                <option value=",">Virgül (,)</option>
+                <option value=";">Noktalı virgül (;)</option>
+              </select>
+            </label>
+          </section>
+
+          <section class="detail-card panel">
+            <div class="panel-title compact">
+              <span class="step">4</span>
+              <div>
+                <h2>Seçilen Alan</h2>
+                <p>Harita öğesi bilgisi</p>
+              </div>
+            </div>
+            <section class="detail-panel" id="detailPanel">
+              <p class="detail-empty">Haritada bir öğe seç.</p>
+            </section>
+          </section>
+
+          <section class="download-summary-card embedded-summary panel">
+            <div class="panel-title compact">
+              <span class="step">5</span>
+              <div>
+                <h2>İndirme Özeti</h2>
+                <p>Seçiminize göre tarayıcıda hazırlanır.</p>
+              </div>
+            </div>
+            <div class="summary-main">
+              <div>
+                <div class="ready-row">
+                  <span id="formatStatus" class="status-pill">Hazır</span>
+                  <strong id="downloadTitle">GeoJSON hazır</strong>
+                  <span id="estimatedSize" class="size-badge"></span>
+                </div>
+                <p id="downloadSummary">Türkiye için bölge geometrisi indirilebilir.</p>
+              </div>
+              <div class="action-row">
+                <button id="resetButton" class="reset-button" type="button">Sıfırla</button>
+                <button id="downloadButton" class="download-link" type="button"><span class="download-arrow" aria-hidden="true">↓</span><span>İndir</span></button>
+              </div>
+            </div>
+          </section>
+
+          <section class="contact-card panel" aria-label="İletişim">
+            <div class="contact-icon" aria-hidden="true">@</div>
+            <div class="contact-copy">
+              <span>İletişim</span>
+              <strong>Tacettin TEZER</strong>
+              <a href="mailto:ttezer@gmail.com">ttezer@gmail.com</a>
+            </div>
+          </section>
+        </aside>
+
+        <footer class="status-footer panel">
+          <article>
+            <strong id="regionCount">0</strong>
+            <span>Bölge</span>
+          </article>
+          <article>
+            <strong id="provinceCount">0</strong>
+            <span>İl</span>
+          </article>
+          <article>
+            <strong id="districtCount">0</strong>
+            <span>İlçe</span>
+          </article>
+          <article class="visible">
+            <strong id="visibleCount">0</strong>
+            <span>Görünür geometri</span>
+          </article>
+          <button class="coverage-button" id="coverageButton" type="button" onclick="document.getElementById('coverageDialog').showModal()">Tüm il ve ilçeler %100</button>
+          <p class="footer-license"><a href="https://github.com/ttezer/turkiye-harita-verisi/blob/master/LICENSE.md">RESMÎ KAYNAK DEĞİLDİR. SORUMLULUK REDDİ VE KULLANIM LİSANSI</a></p>
+        </footer>
+      </main>
+    </div>
+
+    <dialog class="coverage-dialog" id="coverageDialog" aria-labelledby="coverageTitle">
+      <form method="dialog"><button class="coverage-close" aria-label="Kapat">×</button></form>
+      <h2 id="coverageTitle">Tüm Türkiye: il, ilçe ve mahalle haritaları</h2>
+      <p>81 ilin ve 973 ilçenin tamamı var. 973 ilçenin her birinde mahalle verisi bulunur; toplam 50.723 mahalle, köy ve OSB. Hepsi 18 formatta indirilebilir.</p>
+      <ul class="coverage-stats">
+        <li><strong>%100</strong> İl (81/81)</li>
+        <li><strong>%100</strong> İlçe (973/973)</li>
+        <li><strong>973/973</strong> ilçede mahalle verisi</li>
+      </ul>
+      <dl class="coverage-list">
+        <div><dt>Adana</dt><dd>Aladağ, Ceyhan, Çukurova, Feke, İmamoğlu, Karaisalı, Karataş, Kozan, Pozantı, Saimbeyli, Sarıçam, Seyhan, Tufanbeyli, Yumurtalık, Yüreğir</dd></div>
+        <div><dt>Adıyaman</dt><dd>Adıyaman, Besni, Çelikhan, Gerger, Gölbaşı, Kâhta, Samsat, Sincik, Tut</dd></div>
+        <div><dt>Afyonkarahisar</dt><dd>Afyonkarahisar, Başmakçı, Bayat, Bolvadin, Çay, Çobanlar, Dazkırı, Dinar, Emirdağ, Evciler, Hocalar, İhsaniye, İscehisar, Kızılören, Sandıklı, Sinanpaşa, Sultandağı, Şuhut</dd></div>
+        <div><dt>Ağrı</dt><dd>Ağrı, Diyadin, Doğubayazıt, Eleşkirt, Hamur, Patnos, Taşlıçay, Tutak</dd></div>
+        <div><dt>Aksaray</dt><dd>Ağaçören, Aksaray, Eskil, Gülağaç, Güzelyurt, Ortaköy, Sarıyahşi, Sultanhanı</dd></div>
+        <div><dt>Amasya</dt><dd>Amasya, Göynücek, Gümüşhacıköy, Hamamözü, Merzifon, Suluova, Taşova</dd></div>
+        <div><dt>Ankara</dt><dd>Akyurt, Altındağ, Ayaş, Bala, Beypazarı, Çamlıdere, Çankaya, Çubuk, Elmadağ, Etimesgut, Evren, Gölbaşı, Güdül, Haymana, Kahramankazan, Kalecik, Keçiören, Kızılcahamam, Mamak, Nallıhan, Polatlı, Pursaklar, Sincan, Şereflikoçhisar, Yenimahalle</dd></div>
+        <div><dt>Antalya</dt><dd>Akseki, Aksu, Alanya, Demre, Döşemealtı, Elmalı, Finike, Gazipaşa, Gündoğmuş, İbradı, Kaş, Kemer, Kepez, Konyaaltı, Korkuteli, Kumluca, Manavgat, Muratpaşa, Serik</dd></div>
+        <div><dt>Ardahan</dt><dd>Ardahan, Çıldır, Damal, Göle, Hanak, Posof</dd></div>
+        <div><dt>Artvin</dt><dd>Ardanuç, Arhavi, Artvin, Borçka, Hopa, Kemalpaşa, Murgul, Şavşat, Yusufeli</dd></div>
+        <div><dt>Aydın</dt><dd>Bozdoğan, Buharkent, Çine, Didim, Efeler, Germencik, İncirliova, Karacasu, Karpuzlu, Koçarlı, Köşk, Kuşadası, Kuyucak, Nazilli, Söke, Sultanhisar, Yenipazar</dd></div>
+        <div><dt>Balıkesir</dt><dd>Altıeylül, Ayvalık, Balya, Bandırma, Bigadiç, Burhaniye, Dursunbey, Edremit, Erdek, Gömeç, Gönen, Havran, İvrindi, Karesi, Kepsut, Manyas, Marmara, Savaştepe, Sındırgı, Susurluk</dd></div>
+        <div><dt>Bartın</dt><dd>Amasra, Bartın, Kurucaşile, Ulus</dd></div>
+        <div><dt>Batman</dt><dd>Batman, Beşiri, Gercüş, Hasankeyf, Kozluk, Sason</dd></div>
+        <div><dt>Bayburt</dt><dd>Aydıntepe, Bayburt, Demirözü</dd></div>
+        <div><dt>Bilecik</dt><dd>Bilecik, Bozüyük, Gölpazarı, İnhisar, Osmaneli, Pazaryeri, Söğüt, Yenipazar</dd></div>
+        <div><dt>Bingöl</dt><dd>Adaklı, Bingöl, Genç, Karlıova, Kiğı, Solhan, Yayladere, Yedisu</dd></div>
+        <div><dt>Bitlis</dt><dd>Adilcevaz, Ahlat, Bitlis, Güroymak, Hizan, Mutki, Tatvan</dd></div>
+        <div><dt>Bolu</dt><dd>Bolu, Dörtdivan, Gerede, Göynük, Kıbrıscık, Mengen, Mudurnu, Seben, Yeniçağa</dd></div>
+        <div><dt>Burdur</dt><dd>Ağlasun, Altınyayla, Bucak, Burdur, Çavdır, Çeltikçi, Gölhisar, Karamanlı, Kemer, Tefenni, Yeşilova</dd></div>
+        <div><dt>Bursa</dt><dd>Büyükorhan, Gemlik, Gürsu, Harmancık, İnegöl, İznik, Karacabey, Keles, Kestel, Mudanya, Mustafakemalpaşa, Nilüfer, Orhaneli, Orhangazi, Osmangazi, Yenişehir, Yıldırım</dd></div>
+        <div><dt>Çanakkale</dt><dd>Ayvacık, Bayramiç, Biga, Bozcaada, Çan, Çanakkale, Eceabat, Ezine, Gelibolu, Gökçeada, Lâpseki, Yenice</dd></div>
+        <div><dt>Çankırı</dt><dd>Atkaracalar, Bayramören, Çankırı, Çerkeş, Eldivan, Ilgaz, Kızılırmak, Korgun, Kurşunlu, Orta, Şabanözü, Yapraklı</dd></div>
+        <div><dt>Çorum</dt><dd>Alaca, Bayat, Boğazkale, Çorum, Dodurga, İskilip, Kargı, Lâçin, Mecitözü, Oğuzlar, Ortaköy, Osmancık, Sungurlu, Uğurludağ</dd></div>
+        <div><dt>Denizli</dt><dd>Acıpayam, Babadağ, Baklan, Bekilli, Beyağaç, Bozkurt, Buldan, Çal, Çameli, Çardak, Çivril, Güney, Honaz, Kale, Merkezefendi, Pamukkale, Sarayköy, Serinhisar, Tavas</dd></div>
+        <div><dt>Diyarbakır</dt><dd>Bağlar, Bismil, Çermik, Çınar, Çüngüş, Dicle, Eğil, Ergani, Hani, Hazro, Kayapınar, Kocaköy, Kulp, Lice, Silvan, Sur, Yenişehir</dd></div>
+        <div><dt>Düzce</dt><dd>Akçakoca, Cumayeri, Çilimli, Düzce, Gölyaka, Gümüşova, Kaynaşlı, Yığılca</dd></div>
+        <div><dt>Edirne</dt><dd>Edirne, Enez, Havsa, İpsala, Keşan, Lalapaşa, Meriç, Süloğlu, Uzunköprü</dd></div>
+        <div><dt>Elazığ</dt><dd>Ağın, Alacakaya, Arıcak, Baskil, Elazığ, Karakoçan, Keban, Kovancılar, Maden, Palu, Sivrice</dd></div>
+        <div><dt>Erzincan</dt><dd>Çayırlı, Erzincan, İliç, Kemah, Kemaliye, Otlukbeli, Refahiye, Tercan, Üzümlü</dd></div>
+        <div><dt>Erzurum</dt><dd>Aşkale, Aziziye, Çat, Hınıs, Horasan, İspir, Karaçoban, Karayazı, Köprüköy, Narman, Oltu, Olur, Palandöken, Pasinler, Pazaryolu, Şenkaya, Tekman, Tortum, Uzundere, Yakutiye</dd></div>
+        <div><dt>Eskişehir</dt><dd>Alpu, Beylikova, Çifteler, Günyüzü, Han, İnönü, Mahmudiye, Mihalgazi, Mihalıççık, Odunpazarı, Sarıcakaya, Seyitgazi, Sivrihisar, Tepebaşı</dd></div>
+        <div><dt>Gaziantep</dt><dd>Araban, İslahiye, Karkamış, Nizip, Nurdağı, Oğuzeli, Şahinbey, Şehitkamil, Yavuzeli</dd></div>
+        <div><dt>Giresun</dt><dd>Alucra, Bulancak, Çamoluk, Çanakçı, Dereli, Doğankent, Espiye, Eynesil, Giresun, Görele, Güce, Keşap, Piraziz, Şebinkarahisar, Tirebolu, Yağlıdere</dd></div>
+        <div><dt>Gümüşhane</dt><dd>Gümüşhane, Kelkit, Köse, Kürtün, Şiran, Torul</dd></div>
+        <div><dt>Hakkari</dt><dd>Çukurca, Derecik, Hakkari, Şemdinli, Yüksekova</dd></div>
+        <div><dt>Hatay</dt><dd>Altınözü, Antakya, Arsuz, Belen, Defne, Dörtyol, Erzin, Hassa, İskenderun, Kırıkhan, Kumlu, Payas, Reyhanlı, Samandağ, Yayladağı</dd></div>
+        <div><dt>Iğdır</dt><dd>Aralık, Iğdır, Karakoyunlu, Tuzluca</dd></div>
+        <div><dt>Isparta</dt><dd>Aksu, Atabey, Eğirdir, Gelendost, Gönen, Isparta, Keçiborlu, Senirkent, Sütçüler, Şarkikaraağaç, Uluborlu, Yalvaç, Yenişarbademli</dd></div>
+        <div><dt>İstanbul</dt><dd>Adalar, Arnavutköy, Ataşehir, Avcılar, Bağcılar, Bahçelievler, Bakırköy, Başakşehir, Bayrampaşa, Beşiktaş, Beykoz, Beylikdüzü, Beyoğlu, Büyükçekmece, Çatalca, Çekmeköy, Esenler, Esenyurt, Eyüpsultan, Fatih, Gazi Osmanpaşa, Güngören, Kadıköy, Kağıthane, Kartal, Küçükçekmece, Maltepe, Pendik, Sancaktepe, Sarıyer, Silivri, Sultanbeyli, Sultangazi, Şile, Şişli, Tuzla, Ümraniye, Üsküdar, Zeytinburnu</dd></div>
+        <div><dt>İzmir</dt><dd>Aliağa, Balçova, Bayındır, Bayraklı, Bergama, Beydağ, Bornova, Buca, Çeşme, Çiğli, Dikili, Foça, Gaziemir, Güzelbahçe, Karabağlar, Karaburun, Karşıyaka, Kemalpaşa, Kınık, Kiraz, Konak, Menderes, Menemen, Narlıdere, Ödemiş, Seferihisar, Selçuk, Tire, Torbalı, Urla</dd></div>
+        <div><dt>Kahramanmaraş</dt><dd>Afşin, Andırın, Çağlayancerit, Dulkadiroğlu, Ekinözü, Elbistan, Göksun, Nurhak, Oniki Şubat, Pazarcık, Türkoğlu</dd></div>
+        <div><dt>Karabük</dt><dd>Eflani, Eskipazar, Karabük, Ovacık, Safranbolu, Yenice</dd></div>
+        <div><dt>Karaman</dt><dd>Ayrancı, Başyayla, Ermenek, Karaman, Kazımkarabekir, Sarıveliler</dd></div>
+        <div><dt>Kars</dt><dd>Akyaka, Arpaçay, Digor, Kağızman, Kars, Sarıkamış, Selim, Susuz</dd></div>
+        <div><dt>Kastamonu</dt><dd>Abana, Ağlı, Araç, Azdavay, Bozkurt, Cide, Çatalzeytin, Daday, Devrekâni, Doğanyurt, Hanönü, İhsangazi, İnebolu, Kastamonu, Küre, Pınarbaşı, Seydiler, Şenpazar, Taşköprü, Tosya</dd></div>
+        <div><dt>Kayseri</dt><dd>Akkışla, Bünyan, Develi, Felahiye, Hacılar, İncesu, Kocasinan, Melikgazi, Özvatan, Pınarbaşı, Sarıoğlan, Sarız, Talas, Tomarza, Yahyalı, Yeşilhisar</dd></div>
+        <div><dt>Kırıkkale</dt><dd>Bahşili, Balışeyh, Çelebi, Delice, Karakeçili, Keskin, Kırıkkale, Sulakyurt, Yahşihan</dd></div>
+        <div><dt>Kırklareli</dt><dd>Babaeski, Demirköy, Kırklareli, Kofçaz, Lüleburgaz, Pehlivanköy, Pınarhisar, Vize</dd></div>
+        <div><dt>Kırşehir</dt><dd>Akçakent, Akpınar, Boztepe, Çiçekdağı, Kaman, Kırşehir, Mucur</dd></div>
+        <div><dt>Kilis</dt><dd>Elbeyli, Kilis, Musabeyli, Polateli</dd></div>
+        <div><dt>Kocaeli</dt><dd>Başiskele, Çayırova, Darıca, Derince, Dilovası, Gebze, Gölcük, İzmit, Kandıra, Karamürsel, Kartepe, Körfez</dd></div>
+        <div><dt>Konya</dt><dd>Ahırlı, Akören, Akşehir, Altınekin, Beyşehir, Bozkır, Cihanbeyli, Çeltik, Çumra, Derbent, Derebucak, Doğanhisar, Emirgazi, Ereğli, Güneysınır, Hadim, Halkapınar, Hüyük, Ilgın, Kadınhanı, Karapınar, Karatay, Kulu, Meram, Sarayönü, Selçuklu, Seydişehir, Taşkent, Tuzlukçu, Yalıhüyük, Yunak</dd></div>
+        <div><dt>Kütahya</dt><dd>Altıntaş, Aslanapa, Çavdarhisar, Domaniç, Dumlupınar, Emet, Gediz, Hisarcık, Kütahya, Pazarlar, Simav, Şaphane, Tavşanlı</dd></div>
+        <div><dt>Malatya</dt><dd>Akçadağ, Arapgir, Arguvan, Battalgazi, Darende, Doğanşehir, Doğanyol, Hekimhan, Kale, Kuluncak, Pütürge, Yazıhan, Yeşilyurt</dd></div>
+        <div><dt>Manisa</dt><dd>Ahmetli, Akhisar, Alaşehir, Demirci, Gölmarmara, Gördes, Kırkağaç, Köprübaşı, Kula, Salihli, Sarıgöl, Saruhanlı, Selendi, Soma, Şehzadeler, Turgutlu, Yunusemre</dd></div>
+        <div><dt>Mardin</dt><dd>Artuklu, Dargeçit, Derik, Kızıltepe, Mazıdağı, Midyat, Nusaybin, Ömerli, Savur, Yeşilli</dd></div>
+        <div><dt>Mersin</dt><dd>Akdeniz, Anamur, Aydıncık, Bozyazı, Çamlıyayla, Erdemli, Gülnar, Mezitli, Mut, Silifke, Tarsus, Toroslar, Yenişehir</dd></div>
+        <div><dt>Muğla</dt><dd>Bodrum, Dalaman, Datça, Fethiye, Kavaklıdere, Köyceğiz, Marmaris, Menteşe, Milas, Ortaca, Seydikemer, Ula, Yatağan</dd></div>
+        <div><dt>Muş</dt><dd>Bulanık, Hasköy, Korkut, Malazgirt, Muş, Varto</dd></div>
+        <div><dt>Nevşehir</dt><dd>Acıgöl, Avanos, Derinkuyu, Gülşehir, Hacıbektaş, Kozaklı, Nevşehir, Ürgüp</dd></div>
+        <div><dt>Niğde</dt><dd>Altunhisar, Bor, Çamardı, Çiftlik, Niğde, Ulukışla</dd></div>
+        <div><dt>Ordu</dt><dd>Akkuş, Altınordu, Aybastı, Çamaş, Çatalpınar, Çaybaşı, Fatsa, Gölköy, Gülyalı, Gürgentepe, İkizce, Kabadüz, Kabataş, Korgan, Kumru, Mesudiye, Perşembe, Ulubey, Ünye</dd></div>
+        <div><dt>Osmaniye</dt><dd>Bahçe, Düziçi, Hasanbeyli, Kadirli, Osmaniye, Sumbas, Toprakkale</dd></div>
+        <div><dt>Rize</dt><dd>Ardeşen, Çamlıhemşin, Çayeli, Derepazarı, Fındıklı, Güneysu, Hemşin, İkizdere, İyidere, Kalkandere, Pazar, Rize</dd></div>
+        <div><dt>Sakarya</dt><dd>Adapazarı, Akyazı, Arifiye, Erenler, Ferizli, Geyve, Hendek, Karapürçek, Karasu, Kaynarca, Kocaali, Pamukova, Sapanca, Serdivan, Söğütlü, Taraklı</dd></div>
+        <div><dt>Samsun</dt><dd>19 Mayıs, Alaçam, Asarcık, Atakum, Ayvacık, Bafra, Canik, Çarşamba, Havza, İlkadım, Kavak, Ladik, Salıpazarı, Tekkeköy, Terme, Vezirköprü, Yakakent</dd></div>
+        <div><dt>Siirt</dt><dd>Baykan, Eruh, Kurtalan, Pervari, Siirt, Şirvan, Tillo</dd></div>
+        <div><dt>Sinop</dt><dd>Ayancık, Boyabat, Dikmen, Durağan, Erfelek, Gerze, Saraydüzü, Sinop, Türkeli</dd></div>
+        <div><dt>Sivas</dt><dd>Akıncılar, Altınyayla, Divriği, Doğanşar, Gemerek, Gölova, Gürün, Hafik, İmranlı, Kangal, Koyulhisar, Sivas, Suşehri, Şarkışla, Ulaş, Yıldızeli, Zara</dd></div>
+        <div><dt>Şanlıurfa</dt><dd>Akçakale, Birecik, Bozova, Ceylanpınar, Eyyübiye, Halfeti, Haliliye, Harran, Hilvan, Karaköprü, Siverek, Suruç, Viranşehir</dd></div>
+        <div><dt>Şırnak</dt><dd>Beytüşşebap, Cizre, Güçlükonak, İdil, Silopi, Şırnak, Uludere</dd></div>
+        <div><dt>Tekirdağ</dt><dd>Çerkezköy, Çorlu, Ergene, Hayrabolu, Kapaklı, Malkara, Marmara Ereğlisi, Muratlı, Saray, Süleymanpaşa, Şarköy</dd></div>
+        <div><dt>Tokat</dt><dd>Almus, Artova, Başçiftlik, Erbaa, Niksar, Pazar, Reşadiye, Sulusaray, Tokat, Turhal, Yeşilyurt, Zile</dd></div>
+        <div><dt>Trabzon</dt><dd>Akçaabat, Araklı, Arsin, Beşikdüzü, Çarşıbaşı, Çaykara, Dernekpazarı, Düzköy, Hayrat, Köprübaşı, Maçka, Of, Ortahisar, Sürmene, Şalpazarı, Tonya, Vakfıkebir, Yomra</dd></div>
+        <div><dt>Tunceli</dt><dd>Çemişgezek, Hozat, Mazgirt, Nazımiye, Ovacık, Pertek, Pülümür, Tunceli</dd></div>
+        <div><dt>Uşak</dt><dd>Banaz, Eşme, Karahallı, Sivaslı, Ulubey, Uşak</dd></div>
+        <div><dt>Van</dt><dd>Bahçesaray, Başkale, Çaldıran, Çatak, Edremit, Erciş, Gevaş, Gürpınar, İpekyolu, Muradiye, Özalp, Saray, Tuşba</dd></div>
+        <div><dt>Yalova</dt><dd>Altınova, Armutlu, Çınarcık, Çiftlikköy, Termal, Yalova</dd></div>
+        <div><dt>Yozgat</dt><dd>Akdağmadeni, Aydıncık, Boğazlıyan, Çandır, Çayıralan, Çekerek, Kadışehri, Saraykent, Sarıkaya, Sorgun, Şefaatli, Yenifakılı, Yerköy, Yozgat</dd></div>
+        <div><dt>Zonguldak</dt><dd>Alaplı, Çaycuma, Devrek, Ereğli, Gökçebey, Kilimli, Kozlu, Zonguldak</dd></div>
+      </dl>
+    </dialog>
+
+    <script>
+      (() => {
+        const storageKey = 'turkiye-harita-verisi-theme';
+        const saved = localStorage.getItem(storageKey);
+        const preferredDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+        const initialTheme = saved || (preferredDark ? 'dark' : 'light');
+        document.documentElement.dataset.theme = initialTheme;
+
+        window.addEventListener('DOMContentLoaded', () => {
+          const toggle = document.getElementById('themeToggle');
+          if (!toggle) return;
+
+          const syncToggle = () => {
+            const dark = document.documentElement.dataset.theme === 'dark';
+            toggle.setAttribute('aria-label', dark ? 'Açık moda geç' : 'Koyu moda geç');
+            const label = toggle.querySelector('.theme-label');
+            if (label) label.textContent = dark ? 'Açık' : 'Koyu';
+          };
+
+          syncToggle();
+          toggle.addEventListener('click', () => {
+            const next = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+            document.documentElement.dataset.theme = next;
+            localStorage.setItem(storageKey, next);
+            syncToggle();
+          });
+        });
+      })();
+    </script>
+
+    <script src="https://cdn.jsdelivr.net/npm/d3-array@3/dist/d3-array.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/d3-geo@3/dist/d3-geo.min.js"></script>
+    <script type="module" src="./app.js?v=47"></script>
+  </body>
+</html>
